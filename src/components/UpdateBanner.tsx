@@ -1,3 +1,4 @@
+import { Capacitor } from '@capacitor/core';
 import { useEffect, useState } from 'react';
 import { getLastUpdatedAt } from '../services/songStorage';
 import {
@@ -92,14 +93,26 @@ export function UpdateBanner({ onCatalogueUpdated }: UpdateBannerProps) {
           )}
         </div>
 
-        <button
-          type="button"
-          onClick={handleCheckUpdates}
-          disabled={checking || downloading}
-          className="rounded-full bg-surface-container px-3 py-1 font-semibold text-on-surface transition-all duration-200 hover:bg-surface-container-high active:scale-95 disabled:opacity-50"
-        >
-          {checking ? 'Checking...' : 'Check for Updates'}
-        </button>
+        <div className="flex items-center gap-2">
+          {!Capacitor.isNativePlatform() && (
+            <a
+              href="https://github.com/CFI-Sahil/Chordkey/releases/latest/download/app-debug.apk"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full bg-primary px-3 py-1 font-semibold text-on-primary shadow-sm transition-all duration-200 hover:bg-primary-container active:scale-95"
+            >
+              Download App
+            </a>
+          )}
+          <button
+            type="button"
+            onClick={handleCheckUpdates}
+            disabled={checking || downloading}
+            className="rounded-full bg-surface-container px-3 py-1 font-semibold text-on-surface transition-all duration-200 hover:bg-surface-container-high active:scale-95 disabled:opacity-50"
+          >
+            {checking ? 'Checking...' : 'Check for Updates'}
+          </button>
+        </div>
       </div>
 
       {checkResult?.status === 'ok' && checkResult.updatesAvailable > 0 && (

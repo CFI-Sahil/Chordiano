@@ -11,7 +11,7 @@ import {
   type ManifestSongEntry,
 } from './songStorage';
 
-const DEFAULT_UPDATE_BASE_URL = 'https://chordkey.vercel.app';
+const DEFAULT_UPDATE_BASE_URL = 'https://chordkey-song.vercel.app';
 
 export function getUpdateBaseUrl(): string {
   const envUrl = import.meta.env.VITE_UPDATE_BASE_URL as string | undefined;
