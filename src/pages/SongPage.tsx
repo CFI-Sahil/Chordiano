@@ -207,11 +207,13 @@ export function SongPage() {
           </div>
         )}
 
-        <ChordSheet
-          lines={activeLines}
-          transposeOffset={effectiveOffset}
-          targetKey={chordTargetKey}
-        />
+        <div key={scriptMode} className="animate-[fadeSlideIn_220ms_ease-out]">
+          <ChordSheet
+            lines={activeLines}
+            transposeOffset={effectiveOffset}
+            targetKey={chordTargetKey}
+          />
+        </div>
       </main>
 
       <TransposeControls

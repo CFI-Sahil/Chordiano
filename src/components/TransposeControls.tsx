@@ -96,7 +96,7 @@ export function TransposeControls({
         {/* Bottom Row: Transpose & Capo Steppers */}
         <div className="grid grid-cols-2 gap-2">
           <div className="flex items-center justify-between rounded-full border border-outline-variant bg-surface-container-low px-2.5 py-1">
-            <span className="text-xs font-semibold text-on-surface-variant">Transpose</span>
+            <span className="text-xs font-semibold text-on-surface-variant">Transp</span>
             <div className="flex items-center gap-1">
               <button
                 type="button"
