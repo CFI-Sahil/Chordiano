@@ -1,0 +1,3949 @@
+[
+  {
+    "id": "aa-prabhu-yeshu-aa",
+    "title": "Aa Prabhu Yeshu Aa",
+    "romanTitle": "आ प्रभु यीशु आ",
+    "normalizedTitles": [
+      "aa prabhu yeshu aa",
+      "आ प्रभु यीशु आ"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "hindi/aa-prabhu-yeshu-aa.cho"
+  },
+  {
+    "id": "aadi-aur-ant-tu-hi-hai",
+    "title": "Aadi Aur Ant Tu Hi Hai",
+    "romanTitle": "आदि और अन्त तु ही है",
+    "normalizedTitles": [
+      "aadi aur ant tu hi hai",
+      "आदि और अन्त तु ही है"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/aadi-aur-ant-tu-hi-hai.cho"
+  },
+  {
+    "id": "aaj-ka-din-yahovah-ne-banaya",
+    "title": "Aaj Ka Din Yahovah Ne Banaya",
+    "normalizedTitles": [
+      "aaj ka din yahovah ne banaya"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "D",
+    "filePath": "hindi/aaj-ka-din-yahovah-ne-banaya.cho"
+  },
+  {
+    "id": "aaj-ka-ye-din",
+    "title": "Aaj Ka Ye Din",
+    "romanTitle": "आज का ये दिन",
+    "normalizedTitles": [
+      "aaj ka ye din",
+      "आज का ये दिन"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/aaj-ka-ye-din.cho"
+  },
+  {
+    "id": "aao-hum-milke-karein-aradhana",
+    "title": "Aao Hum Milke Karein Aradhana",
+    "romanTitle": "आओ हम मिलके करें आराधना",
+    "normalizedTitles": [
+      "aao hum milke karein aradhana",
+      "आओ हम मिलके करें आराधना"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G#m",
+    "filePath": "hindi/aao-hum-milke-karein-aradhana.cho"
+  },
+  {
+    "id": "aao-milke-stuthi-karenge",
+    "title": "Aao Milke Stuthi Karenge",
+    "normalizedTitles": [
+      "aao milke stuthi karenge"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "Em",
+    "filePath": "hindi/aao-milke-stuthi-karenge.cho"
+  },
+  {
+    "id": "aao-stuti-karen-naachen-aur-gaaye",
+    "title": "Aao Stuti Karen Naachen Aur Gaaye",
+    "romanTitle": "आओ स्तुति करें नाचें और गाएँ",
+    "normalizedTitles": [
+      "aao stuti karen naachen aur gaaye",
+      "आओ स्तुति करें नाचें और गाएँ"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/aao-stuti-karen-naachen-aur-gaaye.cho"
+  },
+  {
+    "id": "aaradhana-ke-yogya-hai",
+    "title": "Aaradhana Ke Yogya Hai",
+    "romanTitle": "आराधना के योग्य है",
+    "normalizedTitles": [
+      "aaradhana ke yogya hai",
+      "आराधना के योग्य है"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/aaradhana-ke-yogya-hai.cho"
+  },
+  {
+    "id": "aaradhana-mein-hai-chhutkara",
+    "title": "Aaradhana Mein Hai Chhutkara",
+    "romanTitle": "आराधना में है छुटकारा",
+    "normalizedTitles": [
+      "aaradhana mein hai chhutkara",
+      "आराधना में है छुटकारा"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "hindi/aaradhana-mein-hai-chhutkara.cho"
+  },
+  {
+    "id": "aaradhana-teri-aaradhana",
+    "title": "Aaradhana Teri Aaradhana",
+    "romanTitle": "आराधना तेरी आराधना",
+    "normalizedTitles": [
+      "aaradhana teri aaradhana",
+      "आराधना तेरी आराधना"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "hindi/aaradhana-teri-aaradhana.cho"
+  },
+  {
+    "id": "aaradhna-hum-karte-hain",
+    "title": "Aaradhna Hum Karte Hain",
+    "normalizedTitles": [
+      "aaradhna hum karte hain"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "hindi/aaradhna-hum-karte-hain.cho"
+  },
+  {
+    "id": "aasha-meri",
+    "title": "Aasha Meri",
+    "romanTitle": "आशा मेरी",
+    "normalizedTitles": [
+      "aasha meri",
+      "आशा मेरी"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "B",
+    "filePath": "hindi/aasha-meri.cho"
+  },
+  {
+    "id": "aashiq-tera",
+    "title": "Aashiq Tera",
+    "romanTitle": "आशिक़ तेरा",
+    "normalizedTitles": [
+      "aashiq tera",
+      "आशिक़ तेरा"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "Em",
+    "filePath": "hindi/aashiq-tera.cho"
+  },
+  {
+    "id": "aasman-ke-neeche",
+    "title": "Aasman Ke Neeche",
+    "romanTitle": "आसमान के नीचे",
+    "normalizedTitles": [
+      "aasman ke neeche",
+      "आसमान के नीचे"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/aasman-ke-neeche.cho"
+  },
+  {
+    "id": "aatma-mandrata",
+    "title": "Aatma Mandrata",
+    "normalizedTitles": [
+      "aatma mandrata"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "A",
+    "filePath": "hindi/aatma-mandrata.cho"
+  },
+  {
+    "id": "aatma-se-bhar-de-mujhe",
+    "title": "Aatma Se Bhar De Mujhe",
+    "romanTitle": "आत्मा से भर दे मुझे",
+    "normalizedTitles": [
+      "aatma se bhar de mujhe",
+      "आत्मा से भर दे मुझे"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "F",
+    "filePath": "hindi/aatma-se-bhar-de-mujhe.cho"
+  },
+  {
+    "id": "abraham-ka-prabhu",
+    "title": "Abraham Ka Prabhu",
+    "romanTitle": "अब्राहम का प्रभु",
+    "normalizedTitles": [
+      "abraham ka prabhu",
+      "अब्राहम का प्रभु"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "hindi/abraham-ka-prabhu.cho"
+  },
+  {
+    "id": "alpha-or-omega-aadi-or-anat",
+    "title": "Alpha Or Omega Aadi Or Anat",
+    "normalizedTitles": [
+      "alpha or omega aadi or anat"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Am",
+    "filePath": "hindi/alpha-or-omega-aadi-or-anat.cho"
+  },
+  {
+    "id": "anand-hi-anand",
+    "title": "Anand Hi Anand",
+    "normalizedTitles": [
+      "anand hi anand"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/anand-hi-anand.cho"
+  },
+  {
+    "id": "anand-ki-bharpuri",
+    "title": "Anand Ki Bharpuri",
+    "normalizedTitles": [
+      "anand ki bharpuri"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "hindi/anand-ki-bharpuri.cho"
+  },
+  {
+    "id": "apne-haathon-se",
+    "title": "Apne Haathon Se",
+    "romanTitle": "अपने हाथों से",
+    "normalizedTitles": [
+      "apne haathon se",
+      "अपने हाथों से"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/apne-haathon-se.cho"
+  },
+  {
+    "id": "aya-hun-main-tere-dar-par",
+    "title": "Aya Hun Main Tere Dar Par",
+    "romanTitle": "आया हूँ मैं तेरे दर पर",
+    "normalizedTitles": [
+      "aya hun main tere dar par",
+      "आया हूँ मैं तेरे दर पर"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "B",
+    "filePath": "hindi/aya-hun-main-tere-dar-par.cho"
+  },
+  {
+    "id": "azaad-hoon",
+    "title": "Azaad Hoon",
+    "normalizedTitles": [
+      "azaad hoon"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "F",
+    "filePath": "hindi/azaad-hoon.cho"
+  },
+  {
+    "id": "bharosa-reenukumar",
+    "title": "Bharosa",
+    "romanTitle": "भरोसा",
+    "normalizedTitles": [
+      "bharosa",
+      "भरोसा"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "A",
+    "filePath": "hindi/bharosa-reenukumar.cho"
+  },
+  {
+    "id": "binti-meri",
+    "title": "Binti Meri",
+    "normalizedTitles": [
+      "binti meri"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "hindi/binti-meri.cho"
+  },
+  {
+    "id": "bolo-jai-milkar-jai",
+    "title": "Bolo Jai Milkar Jai",
+    "romanTitle": "बोलो जय मिलकर जय",
+    "normalizedTitles": [
+      "bolo jai milkar jai",
+      "बोलो जय मिलकर जय"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "B",
+    "filePath": "hindi/bolo-jai-milkar-jai.cho"
+  },
+  {
+    "id": "chahe-tum-ko-dilse",
+    "title": "Chahe Tum Ko Dilse",
+    "normalizedTitles": [
+      "chahe tum ko dilse"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "E",
+    "filePath": "hindi/chahe-tum-ko-dilse.cho"
+  },
+  {
+    "id": "chala-main-tha",
+    "title": "Chala Main Tha",
+    "romanTitle": "चला मैं था",
+    "normalizedTitles": [
+      "chala main tha",
+      "चला मैं था"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/chala-main-tha.cho"
+  },
+  {
+    "id": "changa-tu-changa-karta-hai",
+    "title": "Tu Changa Karta Hai",
+    "romanTitle": "तू चंगा करता है",
+    "normalizedTitles": [
+      "tu changa karta hai",
+      "तू चंगा करता है"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "B",
+    "filePath": "hindi/changa-tu-changa-karta-hai.cho"
+  },
+  {
+    "id": "chattan",
+    "title": "Chattan",
+    "romanTitle": "चट्टान",
+    "normalizedTitles": [
+      "chattan",
+      "चट्टान"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G#m",
+    "filePath": "hindi/chattan.cho"
+  },
+  {
+    "id": "chhoo-mujhe-chhoo",
+    "title": "Chhoo Mujhe Chhoo",
+    "romanTitle": "छू मुझे छू",
+    "normalizedTitles": [
+      "chhoo mujhe chhoo",
+      "छू मुझे छू"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "hindi/chhoo-mujhe-chhoo.cho"
+  },
+  {
+    "id": "chillakar-gaoonga",
+    "title": "Chillakar Gaoonga",
+    "romanTitle": "चिल्लाकर गाऊँगा",
+    "normalizedTitles": [
+      "chillakar gaoonga",
+      "चिल्लाकर गाऊँगा"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "A",
+    "filePath": "hindi/chillakar-gaoonga.cho"
+  },
+  {
+    "id": "dhanya-dhanya-yeshu-naam",
+    "title": "Dhanya Dhanya Yeshu Naam",
+    "romanTitle": "धन्य धन्य येशु नाम",
+    "normalizedTitles": [
+      "dhanya dhanya yeshu naam",
+      "धन्य धन्य येशु नाम"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/dhanya-dhanya-yeshu-naam.cho"
+  },
+  {
+    "id": "dhanya-hai-prabhu-ka-naam",
+    "title": "Dhanya Hai Prabhu Ka Naam",
+    "romanTitle": "धन्य है प्रभु का नाम",
+    "normalizedTitles": [
+      "dhanya hai prabhu ka naam",
+      "धन्य है प्रभु का नाम"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/dhanya-hai-prabhu-ka-naam.cho"
+  },
+  {
+    "id": "dhanya-tera-naam",
+    "title": "Dhanya Tera Naam",
+    "romanTitle": "धन्य तेरा नाम",
+    "normalizedTitles": [
+      "dhanya tera naam",
+      "धन्य तेरा नाम"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/dhanya-tera-naam.cho"
+  },
+  {
+    "id": "dhanyawad-ke-saath-stuti-gaoonga",
+    "title": "Dhanyawad Ke Saath Stuti Gaoonga",
+    "romanTitle": "धन्यवाद के साथ स्तुति गाऊँगा",
+    "normalizedTitles": [
+      "dhanyawad ke saath stuti gaoonga",
+      "धन्यवाद के साथ स्तुति गाऊँगा"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "hindi/dhanyawad-ke-saath-stuti-gaoonga.cho"
+  },
+  {
+    "id": "dhanyawad-ke-saath",
+    "title": "Dhanyawad Ke Saath",
+    "normalizedTitles": [
+      "dhanyawad ke saath"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "hindi/dhanyawad-ke-saath.cho"
+  },
+  {
+    "id": "dil-se-aradhana-karu-main",
+    "title": "Dil Se Aradhana Karu Main",
+    "romanTitle": "दिल से आराधना करूँ मैं",
+    "normalizedTitles": [
+      "dil se aradhana karu main",
+      "दिल से आराधना करूँ मैं"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "hindi/dil-se-aradhana-karu-main.cho"
+  },
+  {
+    "id": "do-dhanyawad",
+    "title": "Do Dhanyawad (Give Thanks)",
+    "romanTitle": "दो धन्यवाद",
+    "normalizedTitles": [
+      "do dhanyawad (give thanks)",
+      "दो धन्यवाद"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "F",
+    "filePath": "hindi/do-dhanyawad.cho"
+  },
+  {
+    "id": "eh-prabhu-yeshu",
+    "title": "Eh Prabhu Yeshu",
+    "romanTitle": "ऐ प्रभु यीशु",
+    "normalizedTitles": [
+      "eh prabhu yeshu",
+      "ऐ प्रभु यीशु"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "hindi/eh-prabhu-yeshu.cho"
+  },
+  {
+    "id": "fir-se-vo-aag-barsa-de",
+    "title": "Fir Se Vo Aag Barsa De",
+    "normalizedTitles": [
+      "fir se vo aag barsa de"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "hindi/fir-se-vo-aag-barsa-de.cho"
+  },
+  {
+    "id": "gao-hallelujah",
+    "title": "Gao Hallelujah",
+    "romanTitle": "गाओ हालेलुयाह",
+    "normalizedTitles": [
+      "gao hallelujah",
+      "गाओ हालेलुयाह"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/gao-hallelujah.cho"
+  },
+  {
+    "id": "gawahi",
+    "title": "Gawahi",
+    "romanTitle": "गवाही",
+    "normalizedTitles": [
+      "gawahi",
+      "गवाही"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "Bb",
+    "filePath": "hindi/gawahi.cho"
+  },
+  {
+    "id": "gehre-pyar-se",
+    "title": "Gehre Pyar Se",
+    "normalizedTitles": [
+      "gehre pyar se"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Dm",
+    "filePath": "hindi/gehre-pyar-se.cho"
+  },
+  {
+    "id": "gin-gin-ke-stuti-karu",
+    "title": "Gin Gin Ke Stuti Karu",
+    "romanTitle": "गिन गिन के स्तुति करूँ",
+    "normalizedTitles": [
+      "gin gin ke stuti karu",
+      "गिन गिन के स्तुति करूँ"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/gin-gin-ke-stuti-karu.cho"
+  },
+  {
+    "id": "hai-javeda",
+    "title": "Hai Javeda",
+    "normalizedTitles": [
+      "hai javeda"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "hindi/hai-javeda.cho"
+  },
+  {
+    "id": "hai-tu",
+    "title": "Hai Tu",
+    "romanTitle": "है तू",
+    "normalizedTitles": [
+      "hai tu",
+      "है तू"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/hai-tu.cho"
+  },
+  {
+    "id": "hallelujah-sthuthi",
+    "title": "Hallelujah Sthuthi",
+    "romanTitle": "हालेलुयाह स्तुति",
+    "normalizedTitles": [
+      "hallelujah sthuthi",
+      "हालेलुयाह स्तुति"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "F#m",
+    "filePath": "hindi/hallelujah-sthuthi.cho"
+  },
+  {
+    "id": "hallelujah-stuti-karenge",
+    "title": "Hallelujah Stuti Karenge",
+    "romanTitle": "हालेलुयाह स्तुति करेंगे",
+    "normalizedTitles": [
+      "hallelujah stuti karenge",
+      "हालेलुयाह स्तुति करेंगे"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "Em",
+    "filePath": "hindi/hallelujah-stuti-karenge.cho"
+  },
+  {
+    "id": "hazaaron-zubane",
+    "title": "Hazaaron Zubane",
+    "romanTitle": "हज़ारों ज़ुबाने",
+    "normalizedTitles": [
+      "hazaaron zubane",
+      "हज़ारों ज़ुबाने"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "A",
+    "filePath": "hindi/hazaaron-zubane.cho"
+  },
+  {
+    "id": "hazir-hai-tu",
+    "title": "Hazir Hai Tu",
+    "romanTitle": "हाज़िर है तू",
+    "normalizedTitles": [
+      "hazir hai tu",
+      "हाज़िर है तू"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/hazir-hai-tu.cho"
+  },
+  {
+    "id": "ho-jai-jaikar",
+    "title": "Ho Jai Jaikar",
+    "romanTitle": "हो जय जयकार",
+    "normalizedTitles": [
+      "ho jai jaikar",
+      "हो जय जयकार"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "Em",
+    "filePath": "hindi/ho-jai-jaikar.cho"
+  },
+  {
+    "id": "ho-mahima",
+    "title": "Ho Mahima",
+    "normalizedTitles": [
+      "ho mahima"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "E",
+    "filePath": "hindi/ho-mahima.cho"
+  },
+  {
+    "id": "ho-teri-stuti-aur-aradhana",
+    "title": "Ho Teri Stuti Aur Aradhana",
+    "normalizedTitles": [
+      "ho teri stuti aur aradhana"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Am",
+    "filePath": "hindi/ho-teri-stuti-aur-aradhana.cho"
+  },
+  {
+    "id": "hosanna-gaye-sabhi",
+    "title": "Hosanna Hosanna Gaye Sabhi",
+    "normalizedTitles": [
+      "hosanna hosanna gaye sabhi"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "Dm",
+    "filePath": "hindi/hosanna-gaye-sabhi.cho"
+  },
+  {
+    "id": "humse-barni-na-jaaye",
+    "title": "Humse Barni Na Jaaye",
+    "romanTitle": "हमसे बरनी ना जाए",
+    "normalizedTitles": [
+      "humse barni na jaaye",
+      "हमसे बरनी ना जाए"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "F#",
+    "filePath": "hindi/humse-barni-na-jaaye.cho"
+  },
+  {
+    "id": "ibadat-karo",
+    "title": "Ibadat Karo",
+    "romanTitle": "इबादत करो",
+    "normalizedTitles": [
+      "ibadat karo",
+      "इबादत करो"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "Am",
+    "filePath": "hindi/ibadat-karo.cho"
+  },
+  {
+    "id": "jai-bolo",
+    "title": "Jai Bolo",
+    "normalizedTitles": [
+      "jai bolo"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "E",
+    "filePath": "hindi/jai-bolo.cho"
+  },
+  {
+    "id": "jai-jai-naam",
+    "title": "Jai Jai Naam",
+    "romanTitle": "जय जय नाम",
+    "normalizedTitles": [
+      "jai jai naam",
+      "जय जय नाम"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "D",
+    "filePath": "hindi/jai-jai-naam.cho"
+  },
+  {
+    "id": "jai-jai-prabhu-yeshu-ki",
+    "title": "Jai Jai Prabhu Yeshu Ki",
+    "normalizedTitles": [
+      "jai jai prabhu yeshu ki"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "A",
+    "filePath": "hindi/jai-jai-prabhu-yeshu-ki.cho"
+  },
+  {
+    "id": "jaise-paani-prithvi-ko-ghere",
+    "title": "Jaise Paani Prithvi Ko Ghere",
+    "romanTitle": "जैसे पानी पृथ्वी को घेरे",
+    "normalizedTitles": [
+      "jaise paani prithvi ko ghere",
+      "जैसे पानी पृथ्वी को घेरे"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "hindi/jaise-paani-prithvi-ko-ghere.cho"
+  },
+  {
+    "id": "jeetenge-hum",
+    "title": "Jeetenge Hum",
+    "normalizedTitles": [
+      "jeetenge hum"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "F#m",
+    "filePath": "hindi/jeetenge-hum.cho"
+  },
+  {
+    "id": "jeevan-se-bhi-uttam-teri-karuna",
+    "title": "Jeevan Se Bhi Uttam Teri Karuna",
+    "romanTitle": "जीवन से भी उत्तम तेरी करुणा",
+    "normalizedTitles": [
+      "jeevan se bhi uttam teri karuna",
+      "जीवन से भी उत्तम तेरी करुणा"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "hindi/jeevan-se-bhi-uttam-teri-karuna.cho"
+  },
+  {
+    "id": "kaisa-anokha-tera-pyar-hai",
+    "title": "Kaisa Anokha Tera Pyar Hai",
+    "normalizedTitles": [
+      "kaisa anokha tera pyar hai"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Am",
+    "filePath": "hindi/kaisa-anokha-tera-pyar-hai.cho"
+  },
+  {
+    "id": "karte-hai-teri-hum-stuti",
+    "title": "Karte Hai Teri Hum Stuti",
+    "normalizedTitles": [
+      "karte hai teri hum stuti"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "hindi/karte-hai-teri-hum-stuti.cho"
+  },
+  {
+    "id": "karu-tera-dhanyawad",
+    "title": "Karu Tera Dhanyawad",
+    "romanTitle": "करूँ तेरा धन्यवाद",
+    "normalizedTitles": [
+      "karu tera dhanyawad",
+      "करूँ तेरा धन्यवाद"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "B",
+    "filePath": "hindi/karu-tera-dhanyawad.cho"
+  },
+  {
+    "id": "kaun-hai",
+    "title": "Kaun Hai",
+    "romanTitle": "कौन है",
+    "normalizedTitles": [
+      "kaun hai",
+      "कौन है"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "E",
+    "filePath": "hindi/kaun-hai.cho"
+  },
+  {
+    "id": "khuda-ke-ghar-mein",
+    "title": "Khuda Ke Ghar Mein",
+    "romanTitle": "खुदा के घर में",
+    "normalizedTitles": [
+      "khuda ke ghar mein",
+      "खुदा के घर में"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "D",
+    "filePath": "hindi/khuda-ke-ghar-mein.cho"
+  },
+  {
+    "id": "kitna-mahaan-parmeshwar",
+    "title": "Kitna Mahaan Parmeshwar",
+    "normalizedTitles": [
+      "kitna mahaan parmeshwar"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/kitna-mahaan-parmeshwar.cho"
+  },
+  {
+    "id": "kitna-mai-chahoon",
+    "title": "Kitna Mai Chahoon",
+    "romanTitle": "कितना मैं चाहूँ",
+    "normalizedTitles": [
+      "kitna mai chahoon",
+      "कितना मैं चाहूँ"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "hindi/kitna-mai-chahoon.cho"
+  },
+  {
+    "id": "kripa",
+    "title": "Kripa",
+    "romanTitle": "कृपा",
+    "normalizedTitles": [
+      "kripa",
+      "कृपा"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Bbm",
+    "filePath": "hindi/kripa.cho"
+  },
+  {
+    "id": "kroos-par-hai-ye-kaun",
+    "title": "Kroos Par Hai Ye Kaun",
+    "romanTitle": "क्रूस पर है ये कौन",
+    "normalizedTitles": [
+      "kroos par hai ye kaun",
+      "क्रूस पर है ये कौन"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "hindi/kroos-par-hai-ye-kaun.cho"
+  },
+  {
+    "id": "krus-par-jaan-usne-apni-di",
+    "title": "Krus Par Jaan Usne Apni Di",
+    "romanTitle": "क्रूस पर जान उसने अपनी दी",
+    "normalizedTitles": [
+      "krus par jaan usne apni di",
+      "क्रूस पर जान उसने अपनी दी"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "hindi/krus-par-jaan-usne-apni-di.cho"
+  },
+  {
+    "id": "kuch-nahi-chahiye",
+    "title": "Kuch Nahi Chahiye",
+    "romanTitle": "कुछ नहीं चाहिए",
+    "normalizedTitles": [
+      "kuch nahi chahiye",
+      "कुछ नहीं चाहिए"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "hindi/kuch-nahi-chahiye.cho"
+  },
+  {
+    "id": "kuch-naya",
+    "title": "Kuch Naya",
+    "romanTitle": "कुछ नया",
+    "normalizedTitles": [
+      "kuch naya",
+      "कुछ नया"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "hindi/kuch-naya.cho"
+  },
+  {
+    "id": "le-chal-muje",
+    "title": "Le Chal Muje",
+    "normalizedTitles": [
+      "le chal muje"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Em",
+    "filePath": "hindi/le-chal-muje.cho"
+  },
+  {
+    "id": "mahan-tu-hai-mahan",
+    "title": "Mahan Tu Hai Mahan",
+    "romanTitle": "महान तू है महान",
+    "normalizedTitles": [
+      "mahan tu hai mahan",
+      "महान तू है महान"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "F",
+    "filePath": "hindi/mahan-tu-hai-mahan.cho"
+  },
+  {
+    "id": "mahima-mahima-ho-teri",
+    "title": "Mahima Mahima Ho Teri",
+    "romanTitle": "महिमा महिमा हो तेरी",
+    "normalizedTitles": [
+      "mahima mahima ho teri",
+      "महिमा महिमा हो तेरी"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Am",
+    "filePath": "hindi/mahima-mahima-ho-teri.cho"
+  },
+  {
+    "id": "main-hoon-yeshu-ka",
+    "title": "Main Hoon Yeshu Ka",
+    "romanTitle": "मैं हूँ यीशु का",
+    "normalizedTitles": [
+      "main hoon yeshu ka",
+      "मैं हूँ यीशु का"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "F#",
+    "filePath": "hindi/main-hoon-yeshu-ka.cho"
+  },
+  {
+    "id": "man-mandir-mein-yeshu-aaya",
+    "title": "Man Mandir Mein Yeshu Aaya",
+    "romanTitle": "मन मंदिर में यीशु आया",
+    "normalizedTitles": [
+      "man mandir mein yeshu aaya",
+      "मन मंदिर में यीशु आया"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/man-mandir-mein-yeshu-aaya.cho"
+  },
+  {
+    "id": "mera-dil-bane-tera-sinhasan",
+    "title": "Mera Dil Bane Tera Sinhasan",
+    "romanTitle": "मेरा दिल बने तेरा सिंहासन",
+    "normalizedTitles": [
+      "mera dil bane tera sinhasan",
+      "मेरा दिल बने तेरा सिंहासन"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "hindi/mera-dil-bane-tera-sinhasan.cho"
+  },
+  {
+    "id": "mera-jeevan-mera-tan-man",
+    "title": "Mera Jeevan Mera Tan Man",
+    "romanTitle": "मेरा जीवन मेरा तन मन",
+    "normalizedTitles": [
+      "mera jeevan mera tan man",
+      "मेरा जीवन मेरा तन मन"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Em",
+    "filePath": "hindi/mera-jeevan-mera-tan-man.cho"
+  },
+  {
+    "id": "mera-tu-khuda-hai",
+    "title": "Mera Tu Khuda Hai",
+    "romanTitle": "मेरा तू खुदा है",
+    "normalizedTitles": [
+      "mera tu khuda hai",
+      "मेरा तू खुदा है"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "hindi/mera-tu-khuda-hai.cho"
+  },
+  {
+    "id": "mera-yeshu-hai-kamaal-ka",
+    "title": "Mera Yeshu Hai Kamaal Ka",
+    "normalizedTitles": [
+      "mera yeshu hai kamaal ka"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "A",
+    "filePath": "hindi/mera-yeshu-hai-kamaal-ka.cho"
+  },
+  {
+    "id": "mera-yeshu-hai-mujhko-bhala",
+    "title": "Mera Yeshu Hai Mujhko Bhala",
+    "romanTitle": "मेरा यीशु है मुझको भला",
+    "normalizedTitles": [
+      "mera yeshu hai mujhko bhala",
+      "मेरा यीशु है मुझको भला"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/mera-yeshu-hai-mujhko-bhala.cho"
+  },
+  {
+    "id": "mera-yeshu-vijayi-hai",
+    "title": "Mera Yeshu Vijayi Hai",
+    "normalizedTitles": [
+      "mera yeshu vijayi hai"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/mera-yeshu-vijayi-hai.cho"
+  },
+  {
+    "id": "mera-yeshu-zinda-hai",
+    "title": "Mera Yeshu Zinda Hai",
+    "romanTitle": "मेरा यीशु ज़िन्दा है",
+    "normalizedTitles": [
+      "mera yeshu zinda hai",
+      "मेरा यीशु ज़िन्दा है"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/mera-yeshu-zinda-hai.cho"
+  },
+  {
+    "id": "mere-jeevan-mein-naya-kaam-kar-de-prabhu",
+    "title": "Mere Jeevan Mein Naya Kaam Kar De Prabhu",
+    "romanTitle": "मेरे जीवन में नया काम कर दे प्रभु",
+    "normalizedTitles": [
+      "mere jeevan mein naya kaam kar de prabhu",
+      "मेरे जीवन में नया काम कर दे प्रभु"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "hindi/mere-jeevan-mein-naya-kaam-kar-de-prabhu.cho"
+  },
+  {
+    "id": "mere-jeevan-mein-yeshu-tera-naam",
+    "title": "Mere Jeevan Mein Yeshu Tera Naam",
+    "romanTitle": "मेरे जीवन में यीशु तेरा नाम",
+    "normalizedTitles": [
+      "mere jeevan mein yeshu tera naam",
+      "मेरे जीवन में यीशु तेरा नाम"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/mere-jeevan-mein-yeshu-tera-naam.cho"
+  },
+  {
+    "id": "mere-jeevan-mein",
+    "title": "Mere Jeevan Mein",
+    "normalizedTitles": [
+      "mere jeevan mein"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "hindi/mere-jeevan-mein.cho"
+  },
+  {
+    "id": "mile-aadar-or-mahima-tujhe",
+    "title": "Mile Aadar Or Mahima Tujhe",
+    "normalizedTitles": [
+      "mile aadar or mahima tujhe"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/mile-aadar-or-mahima-tujhe.cho"
+  },
+  {
+    "id": "muje-teri-zaroorat-hai",
+    "title": "Muje Teri Zaroorat Hai",
+    "romanTitle": "मुझे तेरी ज़रूरत है",
+    "normalizedTitles": [
+      "muje teri zaroorat hai",
+      "मुझे तेरी ज़रूरत है"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Gm",
+    "filePath": "hindi/muje-teri-zaroorat-hai.cho"
+  },
+  {
+    "id": "mujhe-naya-jeevan-mil-gaya",
+    "title": "Mujhe Naya Jeevan Mil Gaya",
+    "romanTitle": "मुझे नया जीवन मिल गया",
+    "normalizedTitles": [
+      "mujhe naya jeevan mil gaya",
+      "मुझे नया जीवन मिल गया"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/mujhe-naya-jeevan-mil-gaya.cho"
+  },
+  {
+    "id": "naam-liyo-re",
+    "title": "Naam Liyo Re",
+    "normalizedTitles": [
+      "naam liyo re"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "E",
+    "filePath": "hindi/naam-liyo-re.cho"
+  },
+  {
+    "id": "naare-lagao-aur-gao-re",
+    "title": "Naare Lagao Aur Gao Re",
+    "romanTitle": "नारे लगाओ और गाओ रे",
+    "normalizedTitles": [
+      "naare lagao aur gao re",
+      "नारे लगाओ और गाओ रे"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/naare-lagao-aur-gao-re.cho"
+  },
+  {
+    "id": "nachoonga-gaoonga",
+    "title": "Nachoonga Gaoonga",
+    "romanTitle": "नाचूँगा गाऊँगा",
+    "normalizedTitles": [
+      "nachoonga gaoonga",
+      "नाचूँगा गाऊँगा"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "D",
+    "filePath": "hindi/nachoonga-gaoonga.cho"
+  },
+  {
+    "id": "naya-jeevan",
+    "title": "Naya Jeevan",
+    "romanTitle": "नया जीवन",
+    "normalizedTitles": [
+      "naya jeevan",
+      "नया जीवन"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "D",
+    "filePath": "hindi/naya-jeevan.cho"
+  },
+  {
+    "id": "neele-aasman-ke-paar-jayenge",
+    "title": "Neele Aasman Ke Paar Jayenge",
+    "romanTitle": "नीले आसमान के पार जाएंगे",
+    "normalizedTitles": [
+      "neele aasman ke paar jayenge",
+      "नीले आसमान के पार जाएंगे"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "D",
+    "filePath": "hindi/neele-aasman-ke-paar-jayenge.cho"
+  },
+  {
+    "id": "papa-bridge-music",
+    "title": "Papa (Bridge Music)",
+    "romanTitle": "पापा",
+    "normalizedTitles": [
+      "papa (bridge music)",
+      "पापा"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "C#",
+    "filePath": "hindi/papa-bridge-music.cho"
+  },
+  {
+    "id": "parameshwar-pitah",
+    "title": "Parameshwar Pitah",
+    "normalizedTitles": [
+      "parameshwar pitah"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "hindi/parameshwar-pitah.cho"
+  },
+  {
+    "id": "pavitra-aatma-aa",
+    "title": "Pavitra Aatma Aa",
+    "romanTitle": "पवित्र आत्मा आ",
+    "normalizedTitles": [
+      "pavitra aatma aa",
+      "पवित्र आत्मा आ"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/pavitra-aatma-aa.cho"
+  },
+  {
+    "id": "prabhu-ka-dhanyawad-karunga",
+    "title": "Prabhu Ka Dhanyawad Karunga",
+    "romanTitle": "प्रभु का धन्यवाद करूँगा",
+    "normalizedTitles": [
+      "prabhu ka dhanyawad karunga",
+      "प्रभु का धन्यवाद करूँगा"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "E",
+    "filePath": "hindi/prabhu-ka-dhanyawad-karunga.cho"
+  },
+  {
+    "id": "prabhu-mera-jeevan-tune",
+    "title": "Prabhu Mera Jeevan Tune",
+    "romanTitle": "प्रभु मेरा जीवन तुने",
+    "normalizedTitles": [
+      "prabhu mera jeevan tune",
+      "प्रभु मेरा जीवन तुने"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/prabhu-mera-jeevan-tune.cho"
+  },
+  {
+    "id": "prabhu-tera-naam-hai-mahan",
+    "title": "Prabhu Tera Naam Hai Mahan",
+    "romanTitle": "प्रभु तेरा नाम है महान",
+    "normalizedTitles": [
+      "prabhu tera naam hai mahan",
+      "प्रभु तेरा नाम है महान"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/prabhu-tera-naam-hai-mahan.cho"
+  },
+  {
+    "id": "prabhu-tu-hai-mahan",
+    "title": "Prabhu Tu Hai Mahan",
+    "romanTitle": "प्रभु तु है महान",
+    "normalizedTitles": [
+      "prabhu tu hai mahan",
+      "प्रभु तु है महान"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "D",
+    "filePath": "hindi/prabhu-tu-hai-mahan.cho"
+  },
+  {
+    "id": "prarthna-kare-aradhna-kare",
+    "title": "Prarthna Kare Aradhna Kare",
+    "normalizedTitles": [
+      "prarthna kare aradhna kare"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "D",
+    "filePath": "hindi/prarthna-kare-aradhna-kare.cho"
+  },
+  {
+    "id": "pravesh-karu-param-pavitra-staan-main",
+    "title": "Pravesh Karu Param-Pavitra Staan Main",
+    "normalizedTitles": [
+      "pravesh karu param-pavitra staan main"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Em",
+    "filePath": "hindi/pravesh-karu-param-pavitra-staan-main.cho"
+  },
+  {
+    "id": "rajao-ka-raja-hai",
+    "title": "Rajao Ka Raja Hai",
+    "romanTitle": "राजाओं का राजा है",
+    "normalizedTitles": [
+      "rajao ka raja hai",
+      "राजाओं का राजा है"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "C#m",
+    "filePath": "hindi/rajao-ka-raja-hai.cho"
+  },
+  {
+    "id": "rajaon-ka-raja-yeshu-raja",
+    "title": "Rajaon Ka Raja Yeshu Raja",
+    "romanTitle": "राजाओं का राजा यीशु राजा",
+    "normalizedTitles": [
+      "rajaon ka raja yeshu raja",
+      "राजाओं का राजा यीशु राजा"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/rajaon-ka-raja-yeshu-raja.cho"
+  },
+  {
+    "id": "raktam-jayam",
+    "title": "Raktam Jayam",
+    "romanTitle": "रक्तम जयम् रक्तम जयम्",
+    "normalizedTitles": [
+      "raktam jayam",
+      "रक्तम जयम् रक्तम जयम्"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/raktam-jayam.cho"
+  },
+  {
+    "id": "rooh-e-paak-khudawanda",
+    "title": "Rooh E Paak Khudawanda",
+    "romanTitle": "रूहे पाक खुदावंदा",
+    "normalizedTitles": [
+      "rooh e paak khudawanda",
+      "रूहे पाक खुदावंदा"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "A",
+    "filePath": "hindi/rooh-e-paak-khudawanda.cho"
+  },
+  {
+    "id": "sada-main-stuti-karunga",
+    "title": "Sada Main Stuti Karunga",
+    "romanTitle": "सदा मैं स्तुति करूँगा",
+    "normalizedTitles": [
+      "sada main stuti karunga",
+      "सदा मैं स्तुति करूँगा"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "Bm",
+    "filePath": "hindi/sada-main-stuti-karunga.cho"
+  },
+  {
+    "id": "sagar-se-bhi-gehra",
+    "title": "Sagar Se Bhi Gehra",
+    "normalizedTitles": [
+      "sagar se bhi gehra"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/sagar-se-bhi-gehra.cho"
+  },
+  {
+    "id": "sajda-karu",
+    "title": "Sajda Karu",
+    "romanTitle": "सजदा करूँ",
+    "normalizedTitles": [
+      "sajda karu",
+      "सजदा करूँ"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Bm",
+    "filePath": "hindi/sajda-karu.cho"
+  },
+  {
+    "id": "samarth-hai-tere-lahu-mein",
+    "title": "Samarth Hai Tere Lahu Mein",
+    "romanTitle": "सामर्थ है तेरे लहू में",
+    "normalizedTitles": [
+      "samarth hai tere lahu mein",
+      "सामर्थ है तेरे लहू में"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Am",
+    "filePath": "hindi/samarth-hai-tere-lahu-mein.cho"
+  },
+  {
+    "id": "samarth-hai",
+    "title": "Samarth Hai",
+    "romanTitle": "सामर्थ है",
+    "normalizedTitles": [
+      "samarth hai",
+      "सामर्थ है"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "C#m",
+    "filePath": "hindi/samarth-hai.cho"
+  },
+  {
+    "id": "sang-tere",
+    "title": "Sang Tere",
+    "romanTitle": "संग तेरे",
+    "normalizedTitles": [
+      "sang tere",
+      "संग तेरे"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "D",
+    "filePath": "hindi/sang-tere.cho"
+  },
+  {
+    "id": "senao-ka-yahowa",
+    "title": "Senao Ka Yahowa",
+    "normalizedTitles": [
+      "senao ka yahowa"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "Em",
+    "filePath": "hindi/senao-ka-yahowa.cho"
+  },
+  {
+    "id": "shaadman-saare-jahan-me",
+    "title": "Shaadman (Saare Jahan Me)",
+    "romanTitle": "शादमान (सारे जहाँ में)",
+    "normalizedTitles": [
+      "shaadman (saare jahan me)",
+      "शादमान (सारे जहाँ में)"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "E",
+    "filePath": "hindi/shaadman-saare-jahan-me.cho"
+  },
+  {
+    "id": "sharon-ka-gulab",
+    "title": "Sharon Ka Gulab",
+    "romanTitle": "शारोन का गुलाब",
+    "normalizedTitles": [
+      "sharon ka gulab",
+      "शारोन का गुलाब"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "hindi/sharon-ka-gulab.cho"
+  },
+  {
+    "id": "shoonya-se-leke",
+    "title": "Shoonya Se Leke",
+    "normalizedTitles": [
+      "shoonya se leke"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "hindi/shoonya-se-leke.cho"
+  },
+  {
+    "id": "shor-duniya-mein",
+    "title": "Shor Duniya Mein",
+    "romanTitle": "शोर दुनिया में",
+    "normalizedTitles": [
+      "shor duniya mein",
+      "शोर दुनिया में"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "Em",
+    "filePath": "hindi/shor-duniya-mein.cho"
+  },
+  {
+    "id": "shukriya",
+    "title": "Shukriya",
+    "normalizedTitles": [
+      "shukriya"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "hindi/shukriya.cho"
+  },
+  {
+    "id": "srishti-karta",
+    "title": "Srishti Karta",
+    "romanTitle": "सृष्टि कर्ता",
+    "normalizedTitles": [
+      "srishti karta",
+      "सृष्टि कर्ता"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "A",
+    "filePath": "hindi/srishti-karta.cho"
+  },
+  {
+    "id": "stuti-aradhana-upar-jaati-hai",
+    "title": "Stuti Aradhana Upar Jaati Hai",
+    "romanTitle": "स्तुति आराधना ऊपर जाती है",
+    "normalizedTitles": [
+      "stuti aradhana upar jaati hai",
+      "स्तुति आराधना ऊपर जाती है"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "E",
+    "filePath": "hindi/stuti-aradhana-upar-jaati-hai.cho"
+  },
+  {
+    "id": "stuti-karu-mai",
+    "title": "Stuti Karu Mai",
+    "romanTitle": "स्तुति करूँ मैं",
+    "normalizedTitles": [
+      "stuti karu mai",
+      "स्तुति करूँ मैं"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/stuti-karu-mai.cho"
+  },
+  {
+    "id": "swarg-se-aaya-yeshu",
+    "title": "Swarg Se Aaya Yeshu",
+    "romanTitle": "स्वर्ग से आया यीशु",
+    "normalizedTitles": [
+      "swarg se aaya yeshu",
+      "स्वर्ग से आया यीशु"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "Am",
+    "filePath": "hindi/swarg-se-aaya-yeshu.cho"
+  },
+  {
+    "id": "tera-lahu-bada-kimti-hai",
+    "title": "Tera Lahu Bada Kimti Hai",
+    "romanTitle": "तेरा लहू बड़ा कीमती है",
+    "normalizedTitles": [
+      "tera lahu bada kimti hai",
+      "तेरा लहू बड़ा कीमती है"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Am",
+    "filePath": "hindi/tera-lahu-bada-kimti-hai.cho"
+  },
+  {
+    "id": "tera-pyar-hai-mahan",
+    "title": "Tera Pyar Hai Mahan",
+    "normalizedTitles": [
+      "tera pyar hai mahan"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "hindi/tera-pyar-hai-mahan.cho"
+  },
+  {
+    "id": "tere-bin",
+    "title": "Tere Bin",
+    "normalizedTitles": [
+      "tere bin"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/tere-bin.cho"
+  },
+  {
+    "id": "tere-bina-yeshua",
+    "title": "Tere Bina Yeshua",
+    "romanTitle": "तेरे बिना येशुआ",
+    "normalizedTitles": [
+      "tere bina yeshua",
+      "तेरे बिना येशुआ"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/tere-bina-yeshua.cho"
+  },
+  {
+    "id": "tere-jaisa-kaun-hai",
+    "title": "Tere Jaisa Kaun Hai",
+    "romanTitle": "तेरे जैसा कौन है",
+    "normalizedTitles": [
+      "tere jaisa kaun hai",
+      "तेरे जैसा कौन है"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "hindi/tere-jaisa-kaun-hai.cho"
+  },
+  {
+    "id": "tere-lahu-ke-wasile",
+    "title": "Tere Lahu Ke Wasile",
+    "romanTitle": "तेरे लहू के वसीले",
+    "normalizedTitles": [
+      "tere lahu ke wasile",
+      "तेरे लहू के वसीले"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "hindi/tere-lahu-ke-wasile.cho"
+  },
+  {
+    "id": "tere-naam-ke-liye-jiye-hum",
+    "title": "Tere Naam Ke Liye Jiye Hum",
+    "normalizedTitles": [
+      "tere naam ke liye jiye hum"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "hindi/tere-naam-ke-liye-jiye-hum.cho"
+  },
+  {
+    "id": "tere-pass-aata-hu",
+    "title": "Tere Pass Aata Hu",
+    "normalizedTitles": [
+      "tere pass aata hu"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "hindi/tere-pass-aata-hu.cho"
+  },
+  {
+    "id": "tere-sharan-me-aaya-hoon",
+    "title": "Tere Sharan Me Aaya Hoon",
+    "romanTitle": "तेरे शरण में आया हूँ",
+    "normalizedTitles": [
+      "tere sharan me aaya hoon",
+      "तेरे शरण में आया हूँ"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/tere-sharan-me-aaya-hoon.cho"
+  },
+  {
+    "id": "teri-mahima-ke-badal",
+    "title": "Teri Mahima Ke Badal",
+    "romanTitle": "तेरी महिमा के बादल",
+    "normalizedTitles": [
+      "teri mahima ke badal",
+      "तेरी महिमा के बादल"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "A",
+    "filePath": "hindi/teri-mahima-ke-badal.cho"
+  },
+  {
+    "id": "teri-marzi",
+    "title": "Teri Marzi",
+    "romanTitle": "तेरी मर्ज़ी",
+    "normalizedTitles": [
+      "teri marzi",
+      "तेरी मर्ज़ी"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "B",
+    "filePath": "hindi/teri-marzi.cho"
+  },
+  {
+    "id": "teri-panha-mein",
+    "title": "Teri Panha Mein",
+    "romanTitle": "तेरी पनाह में",
+    "normalizedTitles": [
+      "teri panha mein",
+      "तेरी पनाह में"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "hindi/teri-panha-mein.cho"
+  },
+  {
+    "id": "teri-stuti-prashansa-ho",
+    "title": "Teri stuti prashansa ho",
+    "normalizedTitles": [
+      "teri stuti prashansa ho"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "hindi/teri-stuti-prashansa-ho.cho"
+  },
+  {
+    "id": "tu-baahon-mein-sambhaalta",
+    "title": "Tu Baahon Mein Sambhaalta",
+    "romanTitle": "तू बाहों में संभालता",
+    "normalizedTitles": [
+      "tu baahon mein sambhaalta",
+      "तू बाहों में संभालता"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "hindi/tu-baahon-mein-sambhaalta.cho"
+  },
+  {
+    "id": "tu-hi-hai-mera",
+    "title": "Tu Hi Hai Mera",
+    "romanTitle": "तू ही है मेरा",
+    "normalizedTitles": [
+      "tu hi hai mera",
+      "तू ही है मेरा"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "hindi/tu-hi-hai-mera.cho"
+  },
+  {
+    "id": "tu-hi-khuda-hai",
+    "title": "Tu Hi Khuda Hai",
+    "romanTitle": "तू ही खुदा है",
+    "normalizedTitles": [
+      "tu hi khuda hai",
+      "तू ही खुदा है"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "E",
+    "filePath": "hindi/tu-hi-khuda-hai.cho"
+  },
+  {
+    "id": "tu-hi-marg-hai",
+    "title": "Tu Hi Marg Hai",
+    "normalizedTitles": [
+      "tu hi marg hai"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Am",
+    "filePath": "hindi/tu-hi-marg-hai.cho"
+  },
+  {
+    "id": "tu-hi-rab-hai",
+    "title": "Tu Hi Rab Hai",
+    "romanTitle": "तू ही रब है",
+    "normalizedTitles": [
+      "tu hi rab hai",
+      "तू ही रब है"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "D",
+    "filePath": "hindi/tu-hi-rab-hai.cho"
+  },
+  {
+    "id": "tu-hi-yogya-hai",
+    "title": "Tu Hi Yogya Hai",
+    "romanTitle": "तू ही योग्य है",
+    "normalizedTitles": [
+      "tu hi yogya hai",
+      "तू ही योग्य है"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "A",
+    "filePath": "hindi/tu-hi-yogya-hai.cho"
+  },
+  {
+    "id": "tu-kabhi-na-chode-mujhko",
+    "title": "Tu Kabhi Na Chode Mujhko",
+    "romanTitle": "तू कभी ना छोड़े मुझको",
+    "normalizedTitles": [
+      "tu kabhi na chode mujhko",
+      "तू कभी ना छोड़े मुझको"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "B",
+    "filePath": "hindi/tu-kabhi-na-chode-mujhko.cho"
+  },
+  {
+    "id": "tu-mera-bal-hai-prabhu",
+    "title": "Tu Mera Bal Hai Prabhu",
+    "romanTitle": "तू मेरा बल है प्रभु",
+    "normalizedTitles": [
+      "tu mera bal hai prabhu",
+      "तू मेरा बल है प्रभु"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Eb",
+    "filePath": "hindi/tu-mera-bal-hai-prabhu.cho"
+  },
+  {
+    "id": "tu-mera-raaja-tu-mera-raaja",
+    "title": "Tu Mera Raaja",
+    "romanTitle": "तू मेरा राजा",
+    "normalizedTitles": [
+      "tu mera raaja",
+      "तू मेरा राजा"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "C",
+    "filePath": "hindi/tu-mera-raaja-tu-mera-raaja.cho"
+  },
+  {
+    "id": "tu-mujhe-kheench-le",
+    "title": "Tu Mujhe Kheench Le",
+    "romanTitle": "तू मुझे खींच ले",
+    "normalizedTitles": [
+      "tu mujhe kheench le",
+      "तू मुझे खींच ले"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "C#m",
+    "filePath": "hindi/tu-mujhe-kheench-le.cho"
+  },
+  {
+    "id": "tu-pavitra-karte-hai-tujhko-sajda",
+    "title": "Tu Pavitra",
+    "romanTitle": "तू पवित्र",
+    "normalizedTitles": [
+      "tu pavitra",
+      "तू पवित्र"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Em",
+    "filePath": "hindi/tu-pavitra-karte-hai-tujhko-sajda.cho"
+  },
+  {
+    "id": "tu-pavitra-pavitra-hai",
+    "title": "Tu Pavitra Pavitra Hai",
+    "romanTitle": "तू पवित्र पवित्र है",
+    "normalizedTitles": [
+      "tu pavitra pavitra hai",
+      "तू पवित्र पवित्र है"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Em",
+    "filePath": "hindi/tu-pavitra-pavitra-hai.cho"
+  },
+  {
+    "id": "tu-pyar-ka-sagar",
+    "title": "Tu Pyar Ka Sagar",
+    "normalizedTitles": [
+      "tu pyar ka sagar"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "hindi/tu-pyar-ka-sagar.cho"
+  },
+  {
+    "id": "tu-raj-kare",
+    "title": "Tu Raj Kare",
+    "romanTitle": "तू राज करे",
+    "normalizedTitles": [
+      "tu raj kare",
+      "तू राज करे"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "B",
+    "filePath": "hindi/tu-raj-kare.cho"
+  },
+  {
+    "id": "tumsa-koi-nahi",
+    "title": "Tumsa Koi Nahi",
+    "normalizedTitles": [
+      "tumsa koi nahi"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "B",
+    "filePath": "hindi/tumsa-koi-nahi.cho"
+  },
+  {
+    "id": "tumsa-yeshua",
+    "title": "Tumsa",
+    "romanTitle": "तुमसा",
+    "normalizedTitles": [
+      "tumsa",
+      "तुमसा"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "hindi/tumsa-yeshua.cho"
+  },
+  {
+    "id": "utar-aa-ae-rohe-paak",
+    "title": "Utar Aa Ae Rohe Paak",
+    "romanTitle": "उतर आ ऐ रूहे पाक",
+    "normalizedTitles": [
+      "utar aa ae rohe paak",
+      "उतर आ ऐ रूहे पाक"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Em",
+    "filePath": "hindi/utar-aa-ae-rohe-paak.cho"
+  },
+  {
+    "id": "uthate-hain-tera-naam",
+    "title": "Uthate Hain Tera Naam",
+    "romanTitle": "उठाते हैं तेरा नाम",
+    "normalizedTitles": [
+      "uthate hain tera naam",
+      "उठाते हैं तेरा नाम"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Em",
+    "filePath": "hindi/uthate-hain-tera-naam.cho"
+  },
+  {
+    "id": "utho-jawano-tum",
+    "title": "Utho Jawano Tum",
+    "romanTitle": "उठो जवानों तुम",
+    "normalizedTitles": [
+      "utho jawano tum",
+      "उठो जवानों तुम"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "A",
+    "filePath": "hindi/utho-jawano-tum.cho"
+  },
+  {
+    "id": "vijay-hua-yeshu-mera-vijay-hua",
+    "title": "Vijay Hua Yeshu Mera Vijay Hua",
+    "normalizedTitles": [
+      "vijay hua yeshu mera vijay hua"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "D",
+    "filePath": "hindi/vijay-hua-yeshu-mera-vijay-hua.cho"
+  },
+  {
+    "id": "vijeta",
+    "title": "Vijeta",
+    "romanTitle": "विजेता",
+    "normalizedTitles": [
+      "vijeta",
+      "विजेता"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "Em",
+    "filePath": "hindi/vijeta.cho"
+  },
+  {
+    "id": "wafadar",
+    "title": "Wafadar",
+    "romanTitle": "वफ़ादार",
+    "normalizedTitles": [
+      "wafadar",
+      "वफ़ादार"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "hindi/wafadar.cho"
+  },
+  {
+    "id": "yahovah-ashish-de",
+    "title": "Yahovah Ashish De (The Blessing)",
+    "romanTitle": "यहोवा आशीष दे",
+    "normalizedTitles": [
+      "yahovah ashish de (the blessing)",
+      "यहोवा आशीष दे"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Db",
+    "filePath": "hindi/yahovah-ashish-de.cho"
+  },
+  {
+    "id": "yahowah-charwaha-mera",
+    "title": "Yahowah Charwaha Mera",
+    "romanTitle": "यहोवा चरवाहा मेरा",
+    "normalizedTitles": [
+      "yahowah charwaha mera",
+      "यहोवा चरवाहा मेरा"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/yahowah-charwaha-mera.cho"
+  },
+  {
+    "id": "ye-kaisa-pyaar-hai-tera",
+    "title": "Ye Kaisa Pyaar Hai Tera",
+    "normalizedTitles": [
+      "ye kaisa pyaar hai tera"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Bm",
+    "filePath": "hindi/ye-kaisa-pyaar-hai-tera.cho"
+  },
+  {
+    "id": "yeshu-aa-ashley-joseph",
+    "title": "Yeshu Aa (Ashley Joseph)",
+    "romanTitle": "यीशु आ",
+    "normalizedTitles": [
+      "yeshu aa (ashley joseph)",
+      "यीशु आ"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/yeshu-aa-ashley-joseph.cho"
+  },
+  {
+    "id": "yeshu-bula-raha",
+    "title": "Yeshu Bula Raha",
+    "romanTitle": "यीशु बुला रहा",
+    "normalizedTitles": [
+      "yeshu bula raha",
+      "यीशु बुला रहा"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/yeshu-bula-raha.cho"
+  },
+  {
+    "id": "yeshu-hai-mera-dhanya-nischay",
+    "title": "Yeshu Hai Mera Dhanya Nischay",
+    "romanTitle": "यीशु है मेरा धन्य निश्चय",
+    "normalizedTitles": [
+      "yeshu hai mera dhanya nischay",
+      "यीशु है मेरा धन्य निश्चय"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "hindi/yeshu-hai-mera-dhanya-nischay.cho"
+  },
+  {
+    "id": "yeshu-hai-sachcha-gadariya",
+    "title": "Yeshu Hai Sachcha Gadariya",
+    "normalizedTitles": [
+      "yeshu hai sachcha gadariya"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "E",
+    "filePath": "hindi/yeshu-hai-sachcha-gadariya.cho"
+  },
+  {
+    "id": "yeshu-ka-darbaar",
+    "title": "Yeshu Ka Darbaar",
+    "normalizedTitles": [
+      "yeshu ka darbaar"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "E",
+    "filePath": "hindi/yeshu-ka-darbaar.cho"
+  },
+  {
+    "id": "yeshu-ke-charno-mein",
+    "title": "Yeshu Ke Charno Mein",
+    "romanTitle": "यीशु के चरणों में",
+    "normalizedTitles": [
+      "yeshu ke charno mein",
+      "यीशु के चरणों में"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "hindi/yeshu-ke-charno-mein.cho"
+  },
+  {
+    "id": "yeshu-ke-naam-se",
+    "title": "Yeshu Ke Naam Se",
+    "romanTitle": "यीशु के नाम से",
+    "normalizedTitles": [
+      "yeshu ke naam se",
+      "यीशु के नाम से"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "C",
+    "filePath": "hindi/yeshu-ke-naam-se.cho"
+  },
+  {
+    "id": "yeshu-masih-bharosa-mera",
+    "title": "Yesu Masih Bharosa Mera",
+    "romanTitle": "यीशु मसीह भरोसा मेरा",
+    "normalizedTitles": [
+      "yesu masih bharosa mera",
+      "यीशु मसीह भरोसा मेरा"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "A",
+    "filePath": "hindi/yeshu-masih-bharosa-mera.cho"
+  },
+  {
+    "id": "yeshu-masih-deta-khushi",
+    "title": "Yeshu Masih Deta Khushi",
+    "romanTitle": "यीशु मसीह देता खुशी",
+    "normalizedTitles": [
+      "yeshu masih deta khushi",
+      "यीशु मसीह देता खुशी"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/yeshu-masih-deta-khushi.cho"
+  },
+  {
+    "id": "yeshu-masih-tere-jaisa-koi-nahi",
+    "title": "Yeshu Masih Tere Jaisa Koi Nahi",
+    "romanTitle": "यीशु मसीह तेरे जैसा है कोई नहीं",
+    "normalizedTitles": [
+      "yeshu masih tere jaisa koi nahi",
+      "यीशु मसीह तेरे जैसा है कोई नहीं"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/yeshu-masih-tere-jaisa-koi-nahi.cho"
+  },
+  {
+    "id": "yeshu-mera-raja",
+    "title": "Yeshu Mera Raja",
+    "romanTitle": "यीशु मेरा राजा",
+    "normalizedTitles": [
+      "yeshu mera raja",
+      "यीशु मेरा राजा"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Em",
+    "filePath": "hindi/yeshu-mera-raja.cho"
+  },
+  {
+    "id": "yeshu-milgaya",
+    "title": "Yeshu Milgaya",
+    "romanTitle": "यीशु मिल गया",
+    "normalizedTitles": [
+      "yeshu milgaya",
+      "यीशु मिल गया"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "D",
+    "filePath": "hindi/yeshu-milgaya.cho"
+  },
+  {
+    "id": "yeshu-ne-hame-chudaya-hai",
+    "title": "Yeshu Ne Hame Chudaya Hai",
+    "normalizedTitles": [
+      "yeshu ne hame chudaya hai"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/yeshu-ne-hame-chudaya-hai.cho"
+  },
+  {
+    "id": "yeshu-tera-naam-sabse-ooncha-hai",
+    "title": "Yeshu Tera Naam Sabse Ooncha Hai",
+    "romanTitle": "येशु तेरा नाम सबसे ऊँचा है",
+    "normalizedTitles": [
+      "yeshu tera naam sabse ooncha hai",
+      "येशु तेरा नाम सबसे ऊँचा है"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "A",
+    "filePath": "hindi/yeshu-tera-naam-sabse-ooncha-hai.cho"
+  },
+  {
+    "id": "yeshu-tera-naam",
+    "title": "Yeshu Tera Naam",
+    "romanTitle": "यीशु तेरा नाम",
+    "normalizedTitles": [
+      "yeshu tera naam",
+      "यीशु तेरा नाम"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "A",
+    "filePath": "hindi/yeshu-tera-naam.cho"
+  },
+  {
+    "id": "yeshu-tera-pyaar-kitna-mahaan",
+    "title": "Yeshu Tera Pyaar Kitna Mahaan",
+    "romanTitle": "येशु तेरा प्यार कितना महान",
+    "normalizedTitles": [
+      "yeshu tera pyaar kitna mahaan",
+      "येशु तेरा प्यार कितना महान"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "hindi/yeshu-tera-pyaar-kitna-mahaan.cho"
+  },
+  {
+    "id": "yeshu-tu-achha-hai",
+    "title": "Yeshu Tu Achha Hai",
+    "romanTitle": "यीशु तु अच्छा है",
+    "normalizedTitles": [
+      "yeshu tu achha hai",
+      "यीशु तु अच्छा है"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "F",
+    "filePath": "hindi/yeshu-tu-achha-hai.cho"
+  },
+  {
+    "id": "yeshu-tu-hai-mahaan",
+    "title": "Yeshu Tu Hai Mahaan",
+    "romanTitle": "यीशु तू है महान",
+    "normalizedTitles": [
+      "yeshu tu hai mahaan",
+      "यीशु तू है महान"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "C",
+    "filePath": "hindi/yeshu-tu-hai-mahaan.cho"
+  },
+  {
+    "id": "yeshua-rajadhi-raaja",
+    "title": "Yeshua Rajadhi Raaja",
+    "romanTitle": "येशुआ राजाधि राजा",
+    "normalizedTitles": [
+      "yeshua rajadhi raaja",
+      "येशुआ राजाधि राजा"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "hindi/yeshua-rajadhi-raaja.cho"
+  },
+  {
+    "id": "yeshuji-yeshuji",
+    "title": "Yeshuji Yeshuji",
+    "romanTitle": "यीशुजी यीशुजी",
+    "normalizedTitles": [
+      "yeshuji yeshuji",
+      "यीशुजी यीशुजी"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "hindi/yeshuji-yeshuji.cho"
+  },
+  {
+    "id": "yesu-ki-jai",
+    "title": "Yesu Ki Jai",
+    "romanTitle": "येशु की जय",
+    "normalizedTitles": [
+      "yesu ki jai",
+      "येशु की जय"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/yesu-ki-jai.cho"
+  },
+  {
+    "id": "yishu-tu-mera-raaja-hai",
+    "title": "Yishu Tu Mera Raaja Hai",
+    "romanTitle": "यीशु तू मेरा राजा है",
+    "normalizedTitles": [
+      "yishu tu mera raaja hai",
+      "यीशु तू मेरा राजा है"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "hindi/yishu-tu-mera-raaja-hai.cho"
+  },
+  {
+    "id": "zinda-khuda",
+    "title": "Zinda Khuda",
+    "normalizedTitles": [
+      "zinda khuda"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Em",
+    "filePath": "hindi/zinda-khuda.cho"
+  },
+  {
+    "id": "zindagi-tere-naam",
+    "title": "Zindagi Tere Naam",
+    "romanTitle": "ज़िन्दगी तेरे नाम",
+    "normalizedTitles": [
+      "zindagi tere naam",
+      "ज़िन्दगी तेरे नाम"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "hindi/zindagi-tere-naam.cho"
+  },
+  {
+    "id": "10000-reasons",
+    "title": "10,000 Reasons (Bless the Lord)",
+    "normalizedTitles": [
+      "10,000 reasons (bless the lord)"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/10000-reasons.cho"
+  },
+  {
+    "id": "a-mighty-fortress-is-our-god",
+    "title": "A Mighty Fortress Is Our God",
+    "normalizedTitles": [
+      "a mighty fortress is our god"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/a-mighty-fortress-is-our-god.cho"
+  },
+  {
+    "id": "above-all",
+    "title": "Above All",
+    "normalizedTitles": [
+      "above all"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/above-all.cho"
+  },
+  {
+    "id": "amazing-grace-my-chains-are-gone",
+    "title": "Amazing Grace (My Chains Are Gone)",
+    "normalizedTitles": [
+      "amazing grace (my chains are gone)"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/amazing-grace-my-chains-are-gone.cho"
+  },
+  {
+    "id": "amazing-grace",
+    "title": "Amazing Grace",
+    "normalizedTitles": [
+      "amazing grace"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/amazing-grace.cho"
+  },
+  {
+    "id": "as-the-deer",
+    "title": "As The Deer",
+    "normalizedTitles": [
+      "as the deer"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "english/as-the-deer.cho"
+  },
+  {
+    "id": "at-the-cross-love-ran-red",
+    "title": "At the Cross (Love Ran Red)",
+    "normalizedTitles": [
+      "at the cross (love ran red)"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/at-the-cross-love-ran-red.cho"
+  },
+  {
+    "id": "battle-belongs",
+    "title": "Battle Belongs",
+    "normalizedTitles": [
+      "battle belongs"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "C",
+    "filePath": "english/battle-belongs.cho"
+  },
+  {
+    "id": "be-thou-my-vision",
+    "title": "Be Thou My Vision",
+    "normalizedTitles": [
+      "be thou my vision"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "english/be-thou-my-vision.cho"
+  },
+  {
+    "id": "be-unto-your-name",
+    "title": "Be Unto Your Name",
+    "normalizedTitles": [
+      "be unto your name"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/be-unto-your-name.cho"
+  },
+  {
+    "id": "because-he-lives",
+    "title": "Because He Lives",
+    "normalizedTitles": [
+      "because he lives"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/because-he-lives.cho"
+  },
+  {
+    "id": "before-the-throne-of-god-above",
+    "title": "Before The Throne Of God Above",
+    "normalizedTitles": [
+      "before the throne of god above"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/before-the-throne-of-god-above.cho"
+  },
+  {
+    "id": "blessed-assurance",
+    "title": "Blessed Assurance",
+    "normalizedTitles": [
+      "blessed assurance"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "english/blessed-assurance.cho"
+  },
+  {
+    "id": "blessed-be-your-name",
+    "title": "Blessed Be Your Name",
+    "normalizedTitles": [
+      "blessed be your name"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "english/blessed-be-your-name.cho"
+  },
+  {
+    "id": "break-every-chain",
+    "title": "Break Every Chain",
+    "normalizedTitles": [
+      "break every chain"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "Em",
+    "filePath": "english/break-every-chain.cho"
+  },
+  {
+    "id": "broken-vessels",
+    "title": "Broken Vessels (Amazing Grace)",
+    "normalizedTitles": [
+      "broken vessels (amazing grace)"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/broken-vessels.cho"
+  },
+  {
+    "id": "build-my-life",
+    "title": "Build My Life",
+    "normalizedTitles": [
+      "build my life"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/build-my-life.cho"
+  },
+  {
+    "id": "christ-is-enough",
+    "title": "Christ Is Enough",
+    "normalizedTitles": [
+      "christ is enough"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/christ-is-enough.cho"
+  },
+  {
+    "id": "cornerstone",
+    "title": "Cornerstone",
+    "normalizedTitles": [
+      "cornerstone"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/cornerstone.cho"
+  },
+  {
+    "id": "crown-him-with-many-crowns",
+    "title": "Crown Him With Many Crowns",
+    "normalizedTitles": [
+      "crown him with many crowns"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "C",
+    "filePath": "english/crown-him-with-many-crowns.cho"
+  },
+  {
+    "id": "days-of-elijah",
+    "title": "Days of Elijah",
+    "normalizedTitles": [
+      "days of elijah"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "english/days-of-elijah.cho"
+  },
+  {
+    "id": "draw-me-close",
+    "title": "Draw Me Close",
+    "normalizedTitles": [
+      "draw me close"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/draw-me-close.cho"
+  },
+  {
+    "id": "egypt",
+    "title": "Egypt",
+    "normalizedTitles": [
+      "egypt"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "english/egypt.cho"
+  },
+  {
+    "id": "firm-foundation",
+    "title": "Firm Foundation (He Won't)",
+    "normalizedTitles": [
+      "firm foundation (he won't)"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/firm-foundation.cho"
+  },
+  {
+    "id": "forever-kari-jobe",
+    "title": "Forever (We Sing Hallelujah)",
+    "normalizedTitles": [
+      "forever (we sing hallelujah)"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/forever-kari-jobe.cho"
+  },
+  {
+    "id": "forever-reign",
+    "title": "Forever Reign",
+    "normalizedTitles": [
+      "forever reign"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/forever-reign.cho"
+  },
+  {
+    "id": "forever",
+    "title": "Forever",
+    "normalizedTitles": [
+      "forever"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "english/forever.cho"
+  },
+  {
+    "id": "from-the-inside-out",
+    "title": "From The Inside Out",
+    "normalizedTitles": [
+      "from the inside out"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/from-the-inside-out.cho"
+  },
+  {
+    "id": "give-thanks",
+    "title": "Give Thanks",
+    "normalizedTitles": [
+      "give thanks"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "F",
+    "filePath": "english/give-thanks.cho"
+  },
+  {
+    "id": "god-will-make-a-way",
+    "title": "God Will Make A Way",
+    "normalizedTitles": [
+      "god will make a way"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/god-will-make-a-way.cho"
+  },
+  {
+    "id": "good-good-father",
+    "title": "Good Good Father",
+    "normalizedTitles": [
+      "good good father"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "A",
+    "filePath": "english/good-good-father.cho"
+  },
+  {
+    "id": "goodness-of-god",
+    "title": "Goodness of God",
+    "normalizedTitles": [
+      "goodness of god"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/goodness-of-god.cho"
+  },
+  {
+    "id": "gratitude",
+    "title": "Gratitude",
+    "normalizedTitles": [
+      "gratitude"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/gratitude.cho"
+  },
+  {
+    "id": "graves-into-gardens",
+    "title": "Graves Into Gardens",
+    "normalizedTitles": [
+      "graves into gardens"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "english/graves-into-gardens.cho"
+  },
+  {
+    "id": "great-are-you-lord",
+    "title": "Great Are You Lord",
+    "normalizedTitles": [
+      "great are you lord"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/great-are-you-lord.cho"
+  },
+  {
+    "id": "great-is-thy-faithfulness",
+    "title": "Great Is Thy Faithfulness",
+    "normalizedTitles": [
+      "great is thy faithfulness"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/great-is-thy-faithfulness.cho"
+  },
+  {
+    "id": "heart-of-worship",
+    "title": "The Heart of Worship",
+    "normalizedTitles": [
+      "the heart of worship"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "english/heart-of-worship.cho"
+  },
+  {
+    "id": "here-i-am-to-worship",
+    "title": "Here I Am To Worship",
+    "normalizedTitles": [
+      "here i am to worship"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "english/here-i-am-to-worship.cho"
+  },
+  {
+    "id": "holy-forever",
+    "title": "Holy Forever",
+    "normalizedTitles": [
+      "holy forever"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/holy-forever.cho"
+  },
+  {
+    "id": "holy-holy-holy",
+    "title": "Holy, Holy, Holy",
+    "normalizedTitles": [
+      "holy, holy, holy"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/holy-holy-holy.cho"
+  },
+  {
+    "id": "holy-spirit",
+    "title": "Holy Spirit",
+    "normalizedTitles": [
+      "holy spirit"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "A",
+    "filePath": "english/holy-spirit.cho"
+  },
+  {
+    "id": "hosanna",
+    "title": "Hosanna",
+    "normalizedTitles": [
+      "hosanna"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "E",
+    "filePath": "english/hosanna.cho"
+  },
+  {
+    "id": "house-of-the-lord",
+    "title": "House of the Lord",
+    "normalizedTitles": [
+      "house of the lord"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "english/house-of-the-lord.cho"
+  },
+  {
+    "id": "how-deep-the-fathers-love-for-us",
+    "title": "How Deep The Father's Love For Us",
+    "normalizedTitles": [
+      "how deep the father's love for us"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "english/how-deep-the-fathers-love-for-us.cho"
+  },
+  {
+    "id": "how-great-is-our-god",
+    "title": "How Great Is Our God",
+    "normalizedTitles": [
+      "how great is our god"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "english/how-great-is-our-god.cho"
+  },
+  {
+    "id": "how-great-thou-art",
+    "title": "How Great Thou Art",
+    "normalizedTitles": [
+      "how great thou art"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/how-great-thou-art.cho"
+  },
+  {
+    "id": "how-he-loves",
+    "title": "How He Loves",
+    "normalizedTitles": [
+      "how he loves"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/how-he-loves.cho"
+  },
+  {
+    "id": "i-exalt-thee",
+    "title": "I Exalt Thee",
+    "normalizedTitles": [
+      "i exalt thee"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/i-exalt-thee.cho"
+  },
+  {
+    "id": "i-love-you-lord",
+    "title": "I Love You Lord",
+    "normalizedTitles": [
+      "i love you lord"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/i-love-you-lord.cho"
+  },
+  {
+    "id": "i-speak-jesus",
+    "title": "I Speak Jesus",
+    "normalizedTitles": [
+      "i speak jesus"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "english/i-speak-jesus.cho"
+  },
+  {
+    "id": "i-surrender-all",
+    "title": "I Surrender All",
+    "normalizedTitles": [
+      "i surrender all"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "english/i-surrender-all.cho"
+  },
+  {
+    "id": "i-surrender",
+    "title": "I Surrender",
+    "normalizedTitles": [
+      "i surrender"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "F",
+    "filePath": "english/i-surrender.cho"
+  },
+  {
+    "id": "in-christ-alone",
+    "title": "In Christ Alone",
+    "normalizedTitles": [
+      "in christ alone"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/in-christ-alone.cho"
+  },
+  {
+    "id": "in-the-garden",
+    "title": "In The Garden",
+    "normalizedTitles": [
+      "in the garden"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/in-the-garden.cho"
+  },
+  {
+    "id": "in-the-river",
+    "title": "In The River",
+    "normalizedTitles": [
+      "in the river"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "F",
+    "filePath": "english/in-the-river.cho"
+  },
+  {
+    "id": "it-is-well",
+    "title": "It Is Well With My Soul",
+    "normalizedTitles": [
+      "it is well with my soul"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/it-is-well.cho"
+  },
+  {
+    "id": "jesus-loves-me",
+    "title": "Jesus Loves Me",
+    "normalizedTitles": [
+      "jesus loves me"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/jesus-loves-me.cho"
+  },
+  {
+    "id": "jireh",
+    "title": "Jireh",
+    "normalizedTitles": [
+      "jireh"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/jireh.cho"
+  },
+  {
+    "id": "joyful-joyful-we-adore-thee",
+    "title": "Joyful, Joyful, We Adore Thee",
+    "normalizedTitles": [
+      "joyful, joyful, we adore thee"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "D",
+    "filePath": "english/joyful-joyful-we-adore-thee.cho"
+  },
+  {
+    "id": "king-of-kings",
+    "title": "King of Kings",
+    "normalizedTitles": [
+      "king of kings"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "english/king-of-kings.cho"
+  },
+  {
+    "id": "lion-and-the-lamb",
+    "title": "Lion and the Lamb",
+    "normalizedTitles": [
+      "lion and the lamb"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "english/lion-and-the-lamb.cho"
+  },
+  {
+    "id": "living-hope",
+    "title": "Living Hope",
+    "normalizedTitles": [
+      "living hope"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/living-hope.cho"
+  },
+  {
+    "id": "lord-i-lift-your-name-on-high",
+    "title": "Lord I Lift Your Name On High",
+    "normalizedTitles": [
+      "lord i lift your name on high"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "english/lord-i-lift-your-name-on-high.cho"
+  },
+  {
+    "id": "lord-i-need-you",
+    "title": "Lord I Need You",
+    "normalizedTitles": [
+      "lord i need you"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/lord-i-need-you.cho"
+  },
+  {
+    "id": "majesty",
+    "title": "Majesty",
+    "normalizedTitles": [
+      "majesty"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/majesty.cho"
+  },
+  {
+    "id": "mighty-to-save",
+    "title": "Mighty To Save",
+    "normalizedTitles": [
+      "mighty to save"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "A",
+    "filePath": "english/mighty-to-save.cho"
+  },
+  {
+    "id": "no-longer-slaves",
+    "title": "No Longer Slaves",
+    "normalizedTitles": [
+      "no longer slaves"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/no-longer-slaves.cho"
+  },
+  {
+    "id": "nothing-but-the-blood",
+    "title": "Nothing But The Blood of Jesus",
+    "normalizedTitles": [
+      "nothing but the blood of jesus"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/nothing-but-the-blood.cho"
+  },
+  {
+    "id": "nothing-else",
+    "title": "Nothing Else",
+    "normalizedTitles": [
+      "nothing else"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "A",
+    "filePath": "english/nothing-else.cho"
+  },
+  {
+    "id": "o-for-a-thousand-tongues",
+    "title": "O For A Thousand Tongues To Sing",
+    "normalizedTitles": [
+      "o for a thousand tongues to sing"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "english/o-for-a-thousand-tongues.cho"
+  },
+  {
+    "id": "o-praise-the-name",
+    "title": "O Praise The Name (Anastasis)",
+    "normalizedTitles": [
+      "o praise the name (anastasis)"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/o-praise-the-name.cho"
+  },
+  {
+    "id": "oceans",
+    "title": "Oceans (Where Feet May Fail)",
+    "normalizedTitles": [
+      "oceans (where feet may fail)"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "english/oceans.cho"
+  },
+  {
+    "id": "one-thing-remains",
+    "title": "One Thing Remains",
+    "normalizedTitles": [
+      "one thing remains"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/one-thing-remains.cho"
+  },
+  {
+    "id": "open-the-eyes-of-my-heart",
+    "title": "Open the Eyes of My Heart",
+    "normalizedTitles": [
+      "open the eyes of my heart"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "english/open-the-eyes-of-my-heart.cho"
+  },
+  {
+    "id": "our-god",
+    "title": "Our God",
+    "normalizedTitles": [
+      "our god"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "english/our-god.cho"
+  },
+  {
+    "id": "praise",
+    "title": "Praise",
+    "normalizedTitles": [
+      "praise"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "A",
+    "filePath": "english/praise.cho"
+  },
+  {
+    "id": "raise-a-hallelujah",
+    "title": "Raise A Hallelujah",
+    "normalizedTitles": [
+      "raise a hallelujah"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "C",
+    "filePath": "english/raise-a-hallelujah.cho"
+  },
+  {
+    "id": "reckless-love",
+    "title": "Reckless Love",
+    "normalizedTitles": [
+      "reckless love"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/reckless-love.cho"
+  },
+  {
+    "id": "run-to-the-father",
+    "title": "Run To The Father",
+    "normalizedTitles": [
+      "run to the father"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/run-to-the-father.cho"
+  },
+  {
+    "id": "same-god",
+    "title": "Same God",
+    "normalizedTitles": [
+      "same god"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/same-god.cho"
+  },
+  {
+    "id": "sanctuary",
+    "title": "Sanctuary (Lord Prepare Me)",
+    "normalizedTitles": [
+      "sanctuary (lord prepare me)"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "english/sanctuary.cho"
+  },
+  {
+    "id": "shine-jesus-shine",
+    "title": "Shine, Jesus, Shine",
+    "normalizedTitles": [
+      "shine, jesus, shine"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "english/shine-jesus-shine.cho"
+  },
+  {
+    "id": "shout-to-the-lord",
+    "title": "Shout To The Lord",
+    "normalizedTitles": [
+      "shout to the lord"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "A",
+    "filePath": "english/shout-to-the-lord.cho"
+  },
+  {
+    "id": "so-will-i",
+    "title": "So Will I (100 Billion X)",
+    "normalizedTitles": [
+      "so will i (100 billion x)"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "A",
+    "filePath": "english/so-will-i.cho"
+  },
+  {
+    "id": "thank-you-jesus-for-the-blood",
+    "title": "Thank You Jesus For The Blood",
+    "normalizedTitles": [
+      "thank you jesus for the blood"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/thank-you-jesus-for-the-blood.cho"
+  },
+  {
+    "id": "the-old-rugged-cross",
+    "title": "The Old Rugged Cross",
+    "normalizedTitles": [
+      "the old rugged cross"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/the-old-rugged-cross.cho"
+  },
+  {
+    "id": "this-is-amazing-grace",
+    "title": "This Is Amazing Grace",
+    "normalizedTitles": [
+      "this is amazing grace"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "C",
+    "filePath": "english/this-is-amazing-grace.cho"
+  },
+  {
+    "id": "tis-so-sweet-to-trust-in-jesus",
+    "title": "'Tis So Sweet To Trust In Jesus",
+    "normalizedTitles": [
+      "'tis so sweet to trust in jesus"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/tis-so-sweet-to-trust-in-jesus.cho"
+  },
+  {
+    "id": "to-god-be-the-glory",
+    "title": "To God Be The Glory",
+    "normalizedTitles": [
+      "to god be the glory"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "english/to-god-be-the-glory.cho"
+  },
+  {
+    "id": "tremble",
+    "title": "Tremble",
+    "normalizedTitles": [
+      "tremble"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/tremble.cho"
+  },
+  {
+    "id": "trust-in-god",
+    "title": "Trust In God",
+    "normalizedTitles": [
+      "trust in god"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/trust-in-god.cho"
+  },
+  {
+    "id": "turn-your-eyes-upon-jesus",
+    "title": "Turn Your Eyes Upon Jesus",
+    "normalizedTitles": [
+      "turn your eyes upon jesus"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "english/turn-your-eyes-upon-jesus.cho"
+  },
+  {
+    "id": "victory-in-jesus",
+    "title": "Victory In Jesus",
+    "normalizedTitles": [
+      "victory in jesus"
+    ],
+    "language": "English",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "english/victory-in-jesus.cho"
+  },
+  {
+    "id": "way-maker",
+    "title": "Way Maker",
+    "normalizedTitles": [
+      "way maker"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "english/way-maker.cho"
+  },
+  {
+    "id": "what-a-beautiful-name",
+    "title": "What A Beautiful Name",
+    "normalizedTitles": [
+      "what a beautiful name"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "english/what-a-beautiful-name.cho"
+  },
+  {
+    "id": "what-a-friend-we-have-in-jesus",
+    "title": "What A Friend We Have In Jesus",
+    "normalizedTitles": [
+      "what a friend we have in jesus"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/what-a-friend-we-have-in-jesus.cho"
+  },
+  {
+    "id": "who-you-say-i-am",
+    "title": "Who You Say I Am",
+    "normalizedTitles": [
+      "who you say i am"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/who-you-say-i-am.cho"
+  },
+  {
+    "id": "whom-shall-i-fear",
+    "title": "Whom Shall I Fear (God of Angel Armies)",
+    "normalizedTitles": [
+      "whom shall i fear (god of angel armies)"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/whom-shall-i-fear.cho"
+  },
+  {
+    "id": "you-are-my-all-in-all",
+    "title": "You Are My All In All",
+    "normalizedTitles": [
+      "you are my all in all"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "english/you-are-my-all-in-all.cho"
+  },
+  {
+    "id": "you-are-my-king",
+    "title": "You Are My King (Amazing Love)",
+    "normalizedTitles": [
+      "you are my king (amazing love)"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "english/you-are-my-king.cho"
+  },
+  {
+    "id": "aaj-dhanya-dhanya-mi-zalo",
+    "title": "Aaj Dhanya Dhanya Mi Zalo",
+    "romanTitle": "आज धन्य धन्य मी झालो",
+    "normalizedTitles": [
+      "aaj dhanya dhanya mi zalo",
+      "आज धन्य धन्य मी झालो"
+    ],
+    "language": "Marathi",
+    "category": "Praise",
+    "originalKey": "Bb",
+    "filePath": "marathi/aaj-dhanya-dhanya-mi-zalo.cho"
+  },
+  {
+    "id": "aalo-tujhya-darshanala-deva",
+    "title": "Aalo Tujhya Darshanala Deva",
+    "romanTitle": "आलो तुझ्या दर्शनाला देवा",
+    "normalizedTitles": [
+      "aalo tujhya darshanala deva",
+      "आलो तुझ्या दर्शनाला देवा"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "F",
+    "filePath": "marathi/aalo-tujhya-darshanala-deva.cho"
+  },
+  {
+    "id": "aami-abhari-re",
+    "title": "Aami Abhari Re",
+    "normalizedTitles": [
+      "aami abhari re"
+    ],
+    "language": "Marathi",
+    "category": "Praise",
+    "originalKey": "E",
+    "filePath": "marathi/aami-abhari-re.cho"
+  },
+  {
+    "id": "aradhana-ya-sarv-miluni",
+    "title": "Aradhana (Ya Sarv Miluni)",
+    "romanTitle": "आराधना",
+    "normalizedTitles": [
+      "aradhana (ya sarv miluni)",
+      "आराधना"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "marathi/aradhana-ya-sarv-miluni.cho"
+  },
+  {
+    "id": "aswana-kalena",
+    "title": "Aswana Kalena",
+    "romanTitle": "आसवांना कळेना",
+    "normalizedTitles": [
+      "aswana kalena",
+      "आसवांना कळेना"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "Cm",
+    "filePath": "marathi/aswana-kalena.cho"
+  },
+  {
+    "id": "avinashi-sukh-te-maj-pamarala",
+    "title": "Avinashi Sukh Te Maj Pamarala",
+    "romanTitle": "अविनाशी सुख तें मज पामराला",
+    "normalizedTitles": [
+      "avinashi sukh te maj pamarala",
+      "अविनाशी सुख तें मज पामराला"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "marathi/avinashi-sukh-te-maj-pamarala.cho"
+  },
+  {
+    "id": "dev-maza-mendhpal",
+    "title": "Dev Maza Mendhpal",
+    "romanTitle": "देव माझा मेंढपाळ",
+    "normalizedTitles": [
+      "dev maza mendhpal",
+      "देव माझा मेंढपाळ"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "marathi/dev-maza-mendhpal.cho"
+  },
+  {
+    "id": "deva-tujhya-charani-jamlo",
+    "title": "Deva Tujhya Charani Jamlo",
+    "romanTitle": "देवा तुझ्या चरणी जमलो",
+    "normalizedTitles": [
+      "deva tujhya charani jamlo",
+      "देवा तुझ्या चरणी जमलो"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "marathi/deva-tujhya-charani-jamlo.cho"
+  },
+  {
+    "id": "devacha-mahima-varanava",
+    "title": "Devacha Mahima Varanava",
+    "romanTitle": "देवाचा महिमा वर्णावा",
+    "normalizedTitles": [
+      "devacha mahima varanava",
+      "देवाचा महिमा वर्णावा"
+    ],
+    "language": "Marathi",
+    "category": "Praise",
+    "originalKey": "C",
+    "filePath": "marathi/devacha-mahima-varanava.cho"
+  },
+  {
+    "id": "devachi-satpriti-kiti-mahaniya",
+    "title": "Devachi Satpriti Kiti Mahaniya",
+    "romanTitle": "देवाची सत्प्रीती किती महानीय",
+    "normalizedTitles": [
+      "devachi satpriti kiti mahaniya",
+      "देवाची सत्प्रीती किती महानीय"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "marathi/devachi-satpriti-kiti-mahaniya.cho"
+  },
+  {
+    "id": "dhanyawad-yeshula",
+    "title": "Dhanyawad Yeshula",
+    "normalizedTitles": [
+      "dhanyawad yeshula"
+    ],
+    "language": "Marathi",
+    "category": "Praise",
+    "originalKey": "E",
+    "filePath": "marathi/dhanyawad-yeshula.cho"
+  },
+  {
+    "id": "gain-mi-upkar-tujhe-he-prabhuraya",
+    "title": "Gain Mi Upkar Tujhe He Prabhuraya",
+    "romanTitle": "गाईन मी उपकार तुझे हे प्रभूराया",
+    "normalizedTitles": [
+      "gain mi upkar tujhe he prabhuraya",
+      "गाईन मी उपकार तुझे हे प्रभूराया"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "marathi/gain-mi-upkar-tujhe-he-prabhuraya.cho"
+  },
+  {
+    "id": "he-yeshu-raja-hoto-tula-mi-samarpan",
+    "title": "He Yeshu Raja Hoto Tula Mi Samarpan",
+    "romanTitle": "हे येशू राजा येशू होतो तूला मी समर्पण",
+    "normalizedTitles": [
+      "he yeshu raja hoto tula mi samarpan",
+      "हे येशू राजा येशू होतो तूला मी समर्पण"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "Bbm",
+    "filePath": "marathi/he-yeshu-raja-hoto-tula-mi-samarpan.cho"
+  },
+  {
+    "id": "he-yeshu",
+    "title": "He Yeshu",
+    "romanTitle": "हे येशू",
+    "normalizedTitles": [
+      "he yeshu",
+      "हे येशू"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "Bbm",
+    "filePath": "marathi/he-yeshu.cho"
+  },
+  {
+    "id": "jagi-tarak-janma-aala",
+    "title": "Jagi Tarak Janma Aala",
+    "romanTitle": "जगी तारक जन्मा आला",
+    "normalizedTitles": [
+      "jagi tarak janma aala",
+      "जगी तारक जन्मा आला"
+    ],
+    "language": "Marathi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "marathi/jagi-tarak-janma-aala.cho"
+  },
+  {
+    "id": "jeevan-ghe-he-majhe-saare",
+    "title": "Jeevan Ghe He Majhe Saare",
+    "romanTitle": "जीवन घे हे माझे सारे",
+    "normalizedTitles": [
+      "jeevan ghe he majhe saare",
+      "जीवन घे हे माझे सारे"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "marathi/jeevan-ghe-he-majhe-saare.cho"
+  },
+  {
+    "id": "jivnat-mazhya-ye-na",
+    "title": "Jivnat Mazhya Ye Na",
+    "romanTitle": "जीवनात माझ्या ये ना",
+    "normalizedTitles": [
+      "jivnat mazhya ye na",
+      "जीवनात माझ्या ये ना"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "marathi/jivnat-mazhya-ye-na.cho"
+  },
+  {
+    "id": "khrist-maza-tho-sarvancha",
+    "title": "Khrist Maza Tho Sarvancha",
+    "romanTitle": "ख्रिस्त माझा तो सर्वांचा",
+    "normalizedTitles": [
+      "khrist maza tho sarvancha",
+      "ख्रिस्त माझा तो सर्वांचा"
+    ],
+    "language": "Marathi",
+    "category": "Praise",
+    "originalKey": "Em",
+    "filePath": "marathi/khrist-maza-tho-sarvancha.cho"
+  },
+  {
+    "id": "kiti-god-kiti-re-god-naam",
+    "title": "Kiti God Kiti Re God Naam",
+    "romanTitle": "किती गोड किती रे गोड नाम तव वाटे",
+    "normalizedTitles": [
+      "kiti god kiti re god naam",
+      "किती गोड किती रे गोड नाम तव वाटे"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "marathi/kiti-god-kiti-re-god-naam.cho"
+  },
+  {
+    "id": "maajha-yeshu-mark-tribhuvan",
+    "title": "Maajha Yeshu (Mark Tribhuvan)",
+    "romanTitle": "माझा येशू",
+    "normalizedTitles": [
+      "maajha yeshu (mark tribhuvan)",
+      "माझा येशू"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "marathi/maajha-yeshu-mark-tribhuvan.cho"
+  },
+  {
+    "id": "majhyach-sathi-yeshu",
+    "title": "Majhyach Sathi Yeshu",
+    "romanTitle": "माझ्याच साठी येशू",
+    "normalizedTitles": [
+      "majhyach sathi yeshu",
+      "माझ्याच साठी येशू"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "marathi/majhyach-sathi-yeshu.cho"
+  },
+  {
+    "id": "majhyavar-tujha-prem-ahe-yeshu",
+    "title": "Majhyavar Tujha Prem Ahe Yeshu",
+    "romanTitle": "माझ्यावर तुझं प्रेम आहे येशू",
+    "normalizedTitles": [
+      "majhyavar tujha prem ahe yeshu",
+      "माझ्यावर तुझं प्रेम आहे येशू"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "Cm",
+    "filePath": "marathi/majhyavar-tujha-prem-ahe-yeshu.cho"
+  },
+  {
+    "id": "mala-mukta-karnya-papatuni",
+    "title": "Mala Mukta Karnya Papatuni",
+    "romanTitle": "मला मुक्त करण्या पापातूनी",
+    "normalizedTitles": [
+      "mala mukta karnya papatuni",
+      "मला मुक्त करण्या पापातूनी"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "marathi/mala-mukta-karnya-papatuni.cho"
+  },
+  {
+    "id": "mi-vechile-fulana",
+    "title": "Mi Vechile Fulana",
+    "romanTitle": "मी वेचिले फुलांना",
+    "normalizedTitles": [
+      "mi vechile fulana",
+      "मी वेचिले फुलांना"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "Dm",
+    "filePath": "marathi/mi-vechile-fulana.cho"
+  },
+  {
+    "id": "namra-hoouni-prabhu",
+    "title": "Namra Hoouni Prabhu",
+    "romanTitle": "नम्र होऊनी प्रभु",
+    "normalizedTitles": [
+      "namra hoouni prabhu",
+      "नम्र होऊनी प्रभु"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "marathi/namra-hoouni-prabhu.cho"
+  },
+  {
+    "id": "prabhu-maza-tarnara",
+    "title": "Prabhu Maza Tarnara",
+    "romanTitle": "प्रभु माझा तारणारा",
+    "normalizedTitles": [
+      "prabhu maza tarnara",
+      "प्रभु माझा तारणारा"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "marathi/prabhu-maza-tarnara.cho"
+  },
+  {
+    "id": "prabhuji-tav-thor-namala",
+    "title": "Prabhuji Tav Thor Namala",
+    "romanTitle": "प्रभुजी तव थोर नामाला स्तवन वंदन करितो",
+    "normalizedTitles": [
+      "prabhuji tav thor namala",
+      "प्रभुजी तव थोर नामाला स्तवन वंदन करितो"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "marathi/prabhuji-tav-thor-namala.cho"
+  },
+  {
+    "id": "raja-yeshu-aala",
+    "title": "Raja Yeshu Aala",
+    "romanTitle": "राजा येशू आला",
+    "normalizedTitles": [
+      "raja yeshu aala",
+      "राजा येशू आला"
+    ],
+    "language": "Marathi",
+    "category": "Praise",
+    "originalKey": "E",
+    "filePath": "marathi/raja-yeshu-aala.cho"
+  },
+  {
+    "id": "shanti-de-bal-de-va-arogya-de",
+    "title": "Shanti De Bal De Va Arogya De",
+    "romanTitle": "शांती दे बळ दे व आरोग्य दे",
+    "normalizedTitles": [
+      "shanti de bal de va arogya de",
+      "शांती दे बळ दे व आरोग्य दे"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "marathi/shanti-de-bal-de-va-arogya-de.cho"
+  },
+  {
+    "id": "swargatun-to-mazyasathi",
+    "title": "Swargatun To Mazyasathi",
+    "romanTitle": "स्वर्गातून तो माझ्यासाठी",
+    "normalizedTitles": [
+      "swargatun to mazyasathi",
+      "स्वर्गातून तो माझ्यासाठी"
+    ],
+    "language": "Marathi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "marathi/swargatun-to-mazyasathi.cho"
+  },
+  {
+    "id": "tarak-to-samarthya-to",
+    "title": "Tarak To Samarthya To",
+    "romanTitle": "तारक तो सामर्थ्य तो",
+    "normalizedTitles": [
+      "tarak to samarthya to",
+      "तारक तो सामर्थ्य तो"
+    ],
+    "language": "Marathi",
+    "category": "Praise",
+    "originalKey": "Em",
+    "filePath": "marathi/tarak-to-samarthya-to.cho"
+  },
+  {
+    "id": "tu-kiti-kiti-re-sundar",
+    "title": "Tu Kiti Kiti Re Sundar",
+    "romanTitle": "तू किती किती रे सुंदर असशील ख्रिस्ता",
+    "normalizedTitles": [
+      "tu kiti kiti re sundar",
+      "तू किती किती रे सुंदर असशील ख्रिस्ता"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "C#m",
+    "filePath": "marathi/tu-kiti-kiti-re-sundar.cho"
+  },
+  {
+    "id": "tujhi-stuti-karto",
+    "title": "Tujhi Stuti Karto",
+    "romanTitle": "तुझी स्तुती करतो उपासना करतो",
+    "normalizedTitles": [
+      "tujhi stuti karto",
+      "तुझी स्तुती करतो उपासना करतो"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "marathi/tujhi-stuti-karto.cho"
+  },
+  {
+    "id": "tujhyavina-mala-koni-naahi",
+    "title": "Tujhyavina Mala Koni Naahi",
+    "romanTitle": "तुझ्याविना मला कोणी नाही",
+    "normalizedTitles": [
+      "tujhyavina mala koni naahi",
+      "तुझ्याविना मला कोणी नाही"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "marathi/tujhyavina-mala-koni-naahi.cho"
+  },
+  {
+    "id": "tuzhsa",
+    "title": "Tuzhsa Koni Naahi",
+    "romanTitle": "तुझसा कोणी नाही",
+    "normalizedTitles": [
+      "tuzhsa koni naahi",
+      "तुझसा कोणी नाही"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "marathi/tuzhsa.cho"
+  },
+  {
+    "id": "upakar-tuzhe-kase-visru-mi",
+    "title": "Upakar Tuzhe Kase Visru Mi",
+    "romanTitle": "उपकार तुझे कसे विसरू मी",
+    "normalizedTitles": [
+      "upakar tuzhe kase visru mi",
+      "उपकार तुझे कसे विसरू मी"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "marathi/upakar-tuzhe-kase-visru-mi.cho"
+  },
+  {
+    "id": "ved-lagla-yeshucha-premach",
+    "title": "Ved Lagla Yeshucha Premach",
+    "romanTitle": "वेड लागलं येशुच्या प्रेमाच",
+    "normalizedTitles": [
+      "ved lagla yeshucha premach",
+      "वेड लागलं येशुच्या प्रेमाच"
+    ],
+    "language": "Marathi",
+    "category": "Worship",
+    "originalKey": "C",
+    "filePath": "marathi/ved-lagla-yeshucha-premach.cho"
+  },
+  {
+    "id": "yeshu-majha-mendhpal",
+    "title": "Yeshu Majha Mendhpal",
+    "romanTitle": "येशू माझा मेंढपाळ",
+    "normalizedTitles": [
+      "yeshu majha mendhpal",
+      "येशू माझा मेंढपाळ"
+    ],
+    "language": "Marathi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "marathi/yeshu-majha-mendhpal.cho"
+  }
+]

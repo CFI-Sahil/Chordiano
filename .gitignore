@@ -1,0 +1,28 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+
+# Android build artifacts
+android/.gradle/
+android/build/
+android/app/build/
+android/captures/
+android/local.properties
+
+# Internal research / planning docs (not needed in web/app)
+PHASE_*.md
+PDF_INVENTORY.md
+PRD.md
+import-manifest.json

@@ -1,0 +1,4935 @@
+{
+  "catalogueVersion": "3ee2e80f742c",
+  "generatedAt": "2026-12-03T16:35:14.647Z",
+  "totalSongs": 327,
+  "songs": [
+    {
+      "id": "aa-prabhu-yeshu-aa",
+      "title": "Aa Prabhu Yeshu Aa",
+      "romanTitle": "आ प्रभु यीशु आ",
+      "normalizedTitles": [
+        "aa prabhu yeshu aa",
+        "आ प्रभु यीशु आ"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "hindi/aa-prabhu-yeshu-aa.cho",
+      "url": "/songs/hindi/aa-prabhu-yeshu-aa.cho",
+      "version": 1,
+      "checksum": "f52ea96426ee225494dcd5f0b7d873e840349e7b50e68de3740a829f62e28329"
+    },
+    {
+      "id": "aadi-aur-ant-tu-hi-hai",
+      "title": "Aadi Aur Ant Tu Hi Hai",
+      "romanTitle": "आदि और अन्त तु ही है",
+      "normalizedTitles": [
+        "aadi aur ant tu hi hai",
+        "आदि और अन्त तु ही है"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/aadi-aur-ant-tu-hi-hai.cho",
+      "url": "/songs/hindi/aadi-aur-ant-tu-hi-hai.cho",
+      "version": 1,
+      "checksum": "f5208c7052ec99aac6a48776fdbc554b9f19eaadd509f65263f8c0183f2e7173"
+    },
+    {
+      "id": "aaj-ka-din-yahovah-ne-banaya",
+      "title": "Aaj Ka Din Yahovah Ne Banaya",
+      "normalizedTitles": [
+        "aaj ka din yahovah ne banaya"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "D",
+      "filePath": "hindi/aaj-ka-din-yahovah-ne-banaya.cho",
+      "url": "/songs/hindi/aaj-ka-din-yahovah-ne-banaya.cho",
+      "version": 1,
+      "checksum": "635cb1f45aa2e6ab4cf520e336095e959237f0c34e0ba10aa62c752bece40850"
+    },
+    {
+      "id": "aaj-ka-ye-din",
+      "title": "Aaj Ka Ye Din",
+      "romanTitle": "आज का ये दिन",
+      "normalizedTitles": [
+        "aaj ka ye din",
+        "आज का ये दिन"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/aaj-ka-ye-din.cho",
+      "url": "/songs/hindi/aaj-ka-ye-din.cho",
+      "version": 1,
+      "checksum": "e70be2bbfe4ea0f115249b8eeab0a6e9f50ac16251bbff0e6b7bb0ce055434c6"
+    },
+    {
+      "id": "aao-hum-milke-karein-aradhana",
+      "title": "Aao Hum Milke Karein Aradhana",
+      "romanTitle": "आओ हम मिलके करें आराधना",
+      "normalizedTitles": [
+        "aao hum milke karein aradhana",
+        "आओ हम मिलके करें आराधना"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G#m",
+      "filePath": "hindi/aao-hum-milke-karein-aradhana.cho",
+      "url": "/songs/hindi/aao-hum-milke-karein-aradhana.cho",
+      "version": 1,
+      "checksum": "380c9f10ce961b674b9ca731129dc7c6fef635546b604d3d4d8ca59b5eaa0f31"
+    },
+    {
+      "id": "aao-milke-stuthi-karenge",
+      "title": "Aao Milke Stuthi Karenge",
+      "normalizedTitles": [
+        "aao milke stuthi karenge"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "Em",
+      "filePath": "hindi/aao-milke-stuthi-karenge.cho",
+      "url": "/songs/hindi/aao-milke-stuthi-karenge.cho",
+      "version": 1,
+      "checksum": "e368f9d57e5c351ab15727acc8cb0c45f4df4d5faa994be38b32a716d89d2ea0"
+    },
+    {
+      "id": "aao-stuti-karen-naachen-aur-gaaye",
+      "title": "Aao Stuti Karen Naachen Aur Gaaye",
+      "romanTitle": "आओ स्तुति करें नाचें और गाएँ",
+      "normalizedTitles": [
+        "aao stuti karen naachen aur gaaye",
+        "आओ स्तुति करें नाचें और गाएँ"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/aao-stuti-karen-naachen-aur-gaaye.cho",
+      "url": "/songs/hindi/aao-stuti-karen-naachen-aur-gaaye.cho",
+      "version": 1,
+      "checksum": "6f53215b2d6e027e793d3d4ac48602cc81a79dd5ad14e64f0c78558f2d14a3cf"
+    },
+    {
+      "id": "aaradhana-ke-yogya-hai",
+      "title": "Aaradhana Ke Yogya Hai",
+      "romanTitle": "आराधना के योग्य है",
+      "normalizedTitles": [
+        "aaradhana ke yogya hai",
+        "आराधना के योग्य है"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/aaradhana-ke-yogya-hai.cho",
+      "url": "/songs/hindi/aaradhana-ke-yogya-hai.cho",
+      "version": 1,
+      "checksum": "04c6139f50088d3c0164cc5687eb6c1964cb9dd52559f491eeb6d81ce0785352"
+    },
+    {
+      "id": "aaradhana-mein-hai-chhutkara",
+      "title": "Aaradhana Mein Hai Chhutkara",
+      "romanTitle": "आराधना में है छुटकारा",
+      "normalizedTitles": [
+        "aaradhana mein hai chhutkara",
+        "आराधना में है छुटकारा"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "hindi/aaradhana-mein-hai-chhutkara.cho",
+      "url": "/songs/hindi/aaradhana-mein-hai-chhutkara.cho",
+      "version": 1,
+      "checksum": "f41b5e38ef8e50f369f83f191cf373b83afac98dcc4caa4476e9920abd920ebd"
+    },
+    {
+      "id": "aaradhana-teri-aaradhana",
+      "title": "Aaradhana Teri Aaradhana",
+      "romanTitle": "आराधना तेरी आराधना",
+      "normalizedTitles": [
+        "aaradhana teri aaradhana",
+        "आराधना तेरी आराधना"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "hindi/aaradhana-teri-aaradhana.cho",
+      "url": "/songs/hindi/aaradhana-teri-aaradhana.cho",
+      "version": 1,
+      "checksum": "1cfb9dacb996e01910c31a4ff87383fd0cc2fb278683562c39e0c9c3d44844c1"
+    },
+    {
+      "id": "aaradhna-hum-karte-hain",
+      "title": "Aaradhna Hum Karte Hain",
+      "normalizedTitles": [
+        "aaradhna hum karte hain"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "hindi/aaradhna-hum-karte-hain.cho",
+      "url": "/songs/hindi/aaradhna-hum-karte-hain.cho",
+      "version": 1,
+      "checksum": "7b31f25193c374d3f4b2d13c4f30d4732cc64959156515c47fcfbc2f36b42ec5"
+    },
+    {
+      "id": "aasha-meri",
+      "title": "Aasha Meri",
+      "romanTitle": "आशा मेरी",
+      "normalizedTitles": [
+        "aasha meri",
+        "आशा मेरी"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "B",
+      "filePath": "hindi/aasha-meri.cho",
+      "url": "/songs/hindi/aasha-meri.cho",
+      "version": 1,
+      "checksum": "030df489c69334ea066d24d7623a7e928cdcaede607aef408eeb506e270142e7"
+    },
+    {
+      "id": "aashiq-tera",
+      "title": "Aashiq Tera",
+      "romanTitle": "आशिक़ तेरा",
+      "normalizedTitles": [
+        "aashiq tera",
+        "आशिक़ तेरा"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "Em",
+      "filePath": "hindi/aashiq-tera.cho",
+      "url": "/songs/hindi/aashiq-tera.cho",
+      "version": 1,
+      "checksum": "488feaa6097bef967acf3a81c8eb44225c99d19f3edfd4e654ac40a22f70a43f"
+    },
+    {
+      "id": "aasman-ke-neeche",
+      "title": "Aasman Ke Neeche",
+      "romanTitle": "आसमान के नीचे",
+      "normalizedTitles": [
+        "aasman ke neeche",
+        "आसमान के नीचे"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/aasman-ke-neeche.cho",
+      "url": "/songs/hindi/aasman-ke-neeche.cho",
+      "version": 1,
+      "checksum": "50362f83f637e0f53d92afb9d11bf827f3e8f0cf15700549eefabcde3103e0f9"
+    },
+    {
+      "id": "aatma-mandrata",
+      "title": "Aatma Mandrata",
+      "normalizedTitles": [
+        "aatma mandrata"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "A",
+      "filePath": "hindi/aatma-mandrata.cho",
+      "url": "/songs/hindi/aatma-mandrata.cho",
+      "version": 1,
+      "checksum": "980dfd20d327062d81795cfe5c55d0b0e246bc2b7534552b0f3617e8e25b9112"
+    },
+    {
+      "id": "aatma-se-bhar-de-mujhe",
+      "title": "Aatma Se Bhar De Mujhe",
+      "romanTitle": "आत्मा से भर दे मुझे",
+      "normalizedTitles": [
+        "aatma se bhar de mujhe",
+        "आत्मा से भर दे मुझे"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "F",
+      "filePath": "hindi/aatma-se-bhar-de-mujhe.cho",
+      "url": "/songs/hindi/aatma-se-bhar-de-mujhe.cho",
+      "version": 1,
+      "checksum": "0186bf4e97680aa72c417a22e8e1b625747cabddaceb67f4e70f5c4f29b3d833"
+    },
+    {
+      "id": "abraham-ka-prabhu",
+      "title": "Abraham Ka Prabhu",
+      "romanTitle": "अब्राहम का प्रभु",
+      "normalizedTitles": [
+        "abraham ka prabhu",
+        "अब्राहम का प्रभु"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "hindi/abraham-ka-prabhu.cho",
+      "url": "/songs/hindi/abraham-ka-prabhu.cho",
+      "version": 1,
+      "checksum": "ece576a280394bef6efb1640aab71777563290029abcdbbcdc1861d8960cfb02"
+    },
+    {
+      "id": "alpha-or-omega-aadi-or-anat",
+      "title": "Alpha Or Omega Aadi Or Anat",
+      "normalizedTitles": [
+        "alpha or omega aadi or anat"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Am",
+      "filePath": "hindi/alpha-or-omega-aadi-or-anat.cho",
+      "url": "/songs/hindi/alpha-or-omega-aadi-or-anat.cho",
+      "version": 1,
+      "checksum": "d3ad510fa6526dcfd73b4d0e9d731d851ab5fdd7c1db6d731cc8b2106db74a68"
+    },
+    {
+      "id": "anand-hi-anand",
+      "title": "Anand Hi Anand",
+      "normalizedTitles": [
+        "anand hi anand"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/anand-hi-anand.cho",
+      "url": "/songs/hindi/anand-hi-anand.cho",
+      "version": 1,
+      "checksum": "860ad1a019e02a491248721e5f112d3fdbd216527a605fe2fe22b824a7ba22a0"
+    },
+    {
+      "id": "anand-ki-bharpuri",
+      "title": "Anand Ki Bharpuri",
+      "normalizedTitles": [
+        "anand ki bharpuri"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "hindi/anand-ki-bharpuri.cho",
+      "url": "/songs/hindi/anand-ki-bharpuri.cho",
+      "version": 1,
+      "checksum": "3c91248b5c823947692a04584507f6712ad2bf19e209787b81d5b7c564619794"
+    },
+    {
+      "id": "apne-haathon-se",
+      "title": "Apne Haathon Se",
+      "romanTitle": "अपने हाथों से",
+      "normalizedTitles": [
+        "apne haathon se",
+        "अपने हाथों से"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/apne-haathon-se.cho",
+      "url": "/songs/hindi/apne-haathon-se.cho",
+      "version": 1,
+      "checksum": "c971e909cb2f4fe0c480e37e25a2886e1684a8931eee599165c59362afb63998"
+    },
+    {
+      "id": "aya-hun-main-tere-dar-par",
+      "title": "Aya Hun Main Tere Dar Par",
+      "romanTitle": "आया हूँ मैं तेरे दर पर",
+      "normalizedTitles": [
+        "aya hun main tere dar par",
+        "आया हूँ मैं तेरे दर पर"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "B",
+      "filePath": "hindi/aya-hun-main-tere-dar-par.cho",
+      "url": "/songs/hindi/aya-hun-main-tere-dar-par.cho",
+      "version": 1,
+      "checksum": "ae704fd7a06fe0d9ed558c89a094765e36cd6ea74ba33e4f04674f2e85e77d3b"
+    },
+    {
+      "id": "azaad-hoon",
+      "title": "Azaad Hoon",
+      "normalizedTitles": [
+        "azaad hoon"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "F",
+      "filePath": "hindi/azaad-hoon.cho",
+      "url": "/songs/hindi/azaad-hoon.cho",
+      "version": 1,
+      "checksum": "5a279471e58c17e3d880f962d3940cffe669fb2af95cb3c7b0bb26627f4977d1"
+    },
+    {
+      "id": "bharosa-reenukumar",
+      "title": "Bharosa",
+      "romanTitle": "भरोसा",
+      "normalizedTitles": [
+        "bharosa",
+        "भरोसा"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "A",
+      "filePath": "hindi/bharosa-reenukumar.cho",
+      "url": "/songs/hindi/bharosa-reenukumar.cho",
+      "version": 1,
+      "checksum": "31aa66ab224eb2ccfcca663577dfae3048dbabaac2a874fac68c86830fdfc969"
+    },
+    {
+      "id": "binti-meri",
+      "title": "Binti Meri",
+      "normalizedTitles": [
+        "binti meri"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "hindi/binti-meri.cho",
+      "url": "/songs/hindi/binti-meri.cho",
+      "version": 1,
+      "checksum": "d9e9710f81639424dbbd21b684d03bf4be1b9ae1255f932ade4c95997dba93d8"
+    },
+    {
+      "id": "bolo-jai-milkar-jai",
+      "title": "Bolo Jai Milkar Jai",
+      "romanTitle": "बोलो जय मिलकर जय",
+      "normalizedTitles": [
+        "bolo jai milkar jai",
+        "बोलो जय मिलकर जय"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "B",
+      "filePath": "hindi/bolo-jai-milkar-jai.cho",
+      "url": "/songs/hindi/bolo-jai-milkar-jai.cho",
+      "version": 1,
+      "checksum": "7b37b58aac70c908a21d1068abb7138462418a163436a21ac40670681ef2a275"
+    },
+    {
+      "id": "chahe-tum-ko-dilse",
+      "title": "Chahe Tum Ko Dilse",
+      "normalizedTitles": [
+        "chahe tum ko dilse"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "E",
+      "filePath": "hindi/chahe-tum-ko-dilse.cho",
+      "url": "/songs/hindi/chahe-tum-ko-dilse.cho",
+      "version": 1,
+      "checksum": "1cfde08e622991e63d03a5d2ba0f025d8bbdad87e5869cfe7883f8471c0ab534"
+    },
+    {
+      "id": "chala-main-tha",
+      "title": "Chala Main Tha",
+      "romanTitle": "चला मैं था",
+      "normalizedTitles": [
+        "chala main tha",
+        "चला मैं था"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/chala-main-tha.cho",
+      "url": "/songs/hindi/chala-main-tha.cho",
+      "version": 1,
+      "checksum": "9bedd2d4c268f20fa76144807d1985a6d069ed38f0695090578e410a5e85d8a0"
+    },
+    {
+      "id": "changa-tu-changa-karta-hai",
+      "title": "Tu Changa Karta Hai",
+      "romanTitle": "तू चंगा करता है",
+      "normalizedTitles": [
+        "tu changa karta hai",
+        "तू चंगा करता है"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "B",
+      "filePath": "hindi/changa-tu-changa-karta-hai.cho",
+      "url": "/songs/hindi/changa-tu-changa-karta-hai.cho",
+      "version": 1,
+      "checksum": "2c8dc051e5d8472e7c95f6846be2dfc40b8236a8ee3c3244fdef8dd0731b3735"
+    },
+    {
+      "id": "chattan",
+      "title": "Chattan",
+      "romanTitle": "चट्टान",
+      "normalizedTitles": [
+        "chattan",
+        "चट्टान"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G#m",
+      "filePath": "hindi/chattan.cho",
+      "url": "/songs/hindi/chattan.cho",
+      "version": 1,
+      "checksum": "d07cb6491d821c9d6fafa9c5e5f5671e6f7833966d3f1756f093cfe72be01bd8"
+    },
+    {
+      "id": "chhoo-mujhe-chhoo",
+      "title": "Chhoo Mujhe Chhoo",
+      "romanTitle": "छू मुझे छू",
+      "normalizedTitles": [
+        "chhoo mujhe chhoo",
+        "छू मुझे छू"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "hindi/chhoo-mujhe-chhoo.cho",
+      "url": "/songs/hindi/chhoo-mujhe-chhoo.cho",
+      "version": 1,
+      "checksum": "562212386163bd2debc89ab4cfa7c2dac8c12664d41778213173c922483dc526"
+    },
+    {
+      "id": "chillakar-gaoonga",
+      "title": "Chillakar Gaoonga",
+      "romanTitle": "चिल्लाकर गाऊँगा",
+      "normalizedTitles": [
+        "chillakar gaoonga",
+        "चिल्लाकर गाऊँगा"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "A",
+      "filePath": "hindi/chillakar-gaoonga.cho",
+      "url": "/songs/hindi/chillakar-gaoonga.cho",
+      "version": 1,
+      "checksum": "f8cf6de29b21976dfa89ebf2e35a26b215a188b940795b4bf2c37fc23e1cad45"
+    },
+    {
+      "id": "dhanya-dhanya-yeshu-naam",
+      "title": "Dhanya Dhanya Yeshu Naam",
+      "romanTitle": "धन्य धन्य येशु नाम",
+      "normalizedTitles": [
+        "dhanya dhanya yeshu naam",
+        "धन्य धन्य येशु नाम"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/dhanya-dhanya-yeshu-naam.cho",
+      "url": "/songs/hindi/dhanya-dhanya-yeshu-naam.cho",
+      "version": 1,
+      "checksum": "afc87ca5f73156a0f33ac2b347de3c97fc986335419376b11d152633ae81f9e1"
+    },
+    {
+      "id": "dhanya-hai-prabhu-ka-naam",
+      "title": "Dhanya Hai Prabhu Ka Naam",
+      "romanTitle": "धन्य है प्रभु का नाम",
+      "normalizedTitles": [
+        "dhanya hai prabhu ka naam",
+        "धन्य है प्रभु का नाम"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/dhanya-hai-prabhu-ka-naam.cho",
+      "url": "/songs/hindi/dhanya-hai-prabhu-ka-naam.cho",
+      "version": 1,
+      "checksum": "476ce1ab6a35ed38e9dfc8e68e72fa80db37ce8d20c6eb776578a7a9cd3daaba"
+    },
+    {
+      "id": "dhanya-tera-naam",
+      "title": "Dhanya Tera Naam",
+      "romanTitle": "धन्य तेरा नाम",
+      "normalizedTitles": [
+        "dhanya tera naam",
+        "धन्य तेरा नाम"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/dhanya-tera-naam.cho",
+      "url": "/songs/hindi/dhanya-tera-naam.cho",
+      "version": 1,
+      "checksum": "6c90840715f615b79bc3c33de4e3139e53f1d7da5658ab2a09a4dfa074f0569b"
+    },
+    {
+      "id": "dhanyawad-ke-saath-stuti-gaoonga",
+      "title": "Dhanyawad Ke Saath Stuti Gaoonga",
+      "romanTitle": "धन्यवाद के साथ स्तुति गाऊँगा",
+      "normalizedTitles": [
+        "dhanyawad ke saath stuti gaoonga",
+        "धन्यवाद के साथ स्तुति गाऊँगा"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "hindi/dhanyawad-ke-saath-stuti-gaoonga.cho",
+      "url": "/songs/hindi/dhanyawad-ke-saath-stuti-gaoonga.cho",
+      "version": 1,
+      "checksum": "653e1a51fe5ba99b714c00fd9c6e4e037de915edf1231de31334e14b22f4d136"
+    },
+    {
+      "id": "dhanyawad-ke-saath",
+      "title": "Dhanyawad Ke Saath",
+      "normalizedTitles": [
+        "dhanyawad ke saath"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "hindi/dhanyawad-ke-saath.cho",
+      "url": "/songs/hindi/dhanyawad-ke-saath.cho",
+      "version": 1,
+      "checksum": "d3cfdb2b79ac40b8d961bd7e5ed5d971fc06bbaff41f07ea79d3ab520677a126"
+    },
+    {
+      "id": "dil-se-aradhana-karu-main",
+      "title": "Dil Se Aradhana Karu Main",
+      "romanTitle": "दिल से आराधना करूँ मैं",
+      "normalizedTitles": [
+        "dil se aradhana karu main",
+        "दिल से आराधना करूँ मैं"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "hindi/dil-se-aradhana-karu-main.cho",
+      "url": "/songs/hindi/dil-se-aradhana-karu-main.cho",
+      "version": 1,
+      "checksum": "d51f4772837cf5521f7aa90e814eb27b289db08eff2b1eaca353f436446eb48f"
+    },
+    {
+      "id": "do-dhanyawad",
+      "title": "Do Dhanyawad (Give Thanks)",
+      "romanTitle": "दो धन्यवाद",
+      "normalizedTitles": [
+        "do dhanyawad (give thanks)",
+        "दो धन्यवाद"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "F",
+      "filePath": "hindi/do-dhanyawad.cho",
+      "url": "/songs/hindi/do-dhanyawad.cho",
+      "version": 1,
+      "checksum": "9f21b5b0be2868c0e21a547953ed6a5af7791ace0fa298d7b4ce55725743a32f"
+    },
+    {
+      "id": "eh-prabhu-yeshu",
+      "title": "Eh Prabhu Yeshu",
+      "romanTitle": "ऐ प्रभु यीशु",
+      "normalizedTitles": [
+        "eh prabhu yeshu",
+        "ऐ प्रभु यीशु"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "hindi/eh-prabhu-yeshu.cho",
+      "url": "/songs/hindi/eh-prabhu-yeshu.cho",
+      "version": 1,
+      "checksum": "4b4d12d5a8bd847fa08bf117502a813b135c91916a6a32ac0fdc4c14b5f4121e"
+    },
+    {
+      "id": "fir-se-vo-aag-barsa-de",
+      "title": "Fir Se Vo Aag Barsa De",
+      "normalizedTitles": [
+        "fir se vo aag barsa de"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "hindi/fir-se-vo-aag-barsa-de.cho",
+      "url": "/songs/hindi/fir-se-vo-aag-barsa-de.cho",
+      "version": 1,
+      "checksum": "7c0a2b60ed440ad352b8114831972ea5c58c21c2e3c7ff27c0c6cc79d02312f6"
+    },
+    {
+      "id": "gao-hallelujah",
+      "title": "Gao Hallelujah",
+      "romanTitle": "गाओ हालेलुयाह",
+      "normalizedTitles": [
+        "gao hallelujah",
+        "गाओ हालेलुयाह"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/gao-hallelujah.cho",
+      "url": "/songs/hindi/gao-hallelujah.cho",
+      "version": 1,
+      "checksum": "f5c9b6eaec7fde02fcba7c7a932907fea7704e6c33099dd2e3b09e3f861eda9f"
+    },
+    {
+      "id": "gawahi",
+      "title": "Gawahi",
+      "romanTitle": "गवाही",
+      "normalizedTitles": [
+        "gawahi",
+        "गवाही"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "Bb",
+      "filePath": "hindi/gawahi.cho",
+      "url": "/songs/hindi/gawahi.cho",
+      "version": 1,
+      "checksum": "f5bbd10fdb62a9f1bffdfdda0b06261e6eca7deb537366d4ba312b6d37b6dacc"
+    },
+    {
+      "id": "gehre-pyar-se",
+      "title": "Gehre Pyar Se",
+      "normalizedTitles": [
+        "gehre pyar se"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Dm",
+      "filePath": "hindi/gehre-pyar-se.cho",
+      "url": "/songs/hindi/gehre-pyar-se.cho",
+      "version": 1,
+      "checksum": "a784408b6abf88c378eddfb25481bb4861b5a6811d64a2967ca03b5a026815a5"
+    },
+    {
+      "id": "gin-gin-ke-stuti-karu",
+      "title": "Gin Gin Ke Stuti Karu",
+      "romanTitle": "गिन गिन के स्तुति करूँ",
+      "normalizedTitles": [
+        "gin gin ke stuti karu",
+        "गिन गिन के स्तुति करूँ"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/gin-gin-ke-stuti-karu.cho",
+      "url": "/songs/hindi/gin-gin-ke-stuti-karu.cho",
+      "version": 1,
+      "checksum": "e1d8a83f287820c4ad1b689467e053f088f94cde56ef0d1b7ccd6f4dfeaccdba"
+    },
+    {
+      "id": "hai-javeda",
+      "title": "Hai Javeda",
+      "normalizedTitles": [
+        "hai javeda"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "hindi/hai-javeda.cho",
+      "url": "/songs/hindi/hai-javeda.cho",
+      "version": 1,
+      "checksum": "65231bb9631d1e2fc9e1a439185f1b0f1089c7d698f92cd8a89a80724bda1935"
+    },
+    {
+      "id": "hai-tu",
+      "title": "Hai Tu",
+      "romanTitle": "है तू",
+      "normalizedTitles": [
+        "hai tu",
+        "है तू"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/hai-tu.cho",
+      "url": "/songs/hindi/hai-tu.cho",
+      "version": 1,
+      "checksum": "9c5de294d06cee16a474e4779dcd84e14e25b59fbab6fcbd1265bbff663e1cac"
+    },
+    {
+      "id": "hallelujah-sthuthi",
+      "title": "Hallelujah Sthuthi",
+      "romanTitle": "हालेलुयाह स्तुति",
+      "normalizedTitles": [
+        "hallelujah sthuthi",
+        "हालेलुयाह स्तुति"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "F#m",
+      "filePath": "hindi/hallelujah-sthuthi.cho",
+      "url": "/songs/hindi/hallelujah-sthuthi.cho",
+      "version": 1,
+      "checksum": "f8c3042d67e12ff18240b45815115b6633036523db7b339a41b7dbecd6ce6851"
+    },
+    {
+      "id": "hallelujah-stuti-karenge",
+      "title": "Hallelujah Stuti Karenge",
+      "romanTitle": "हालेलुयाह स्तुति करेंगे",
+      "normalizedTitles": [
+        "hallelujah stuti karenge",
+        "हालेलुयाह स्तुति करेंगे"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "Em",
+      "filePath": "hindi/hallelujah-stuti-karenge.cho",
+      "url": "/songs/hindi/hallelujah-stuti-karenge.cho",
+      "version": 1,
+      "checksum": "06715e8fca0dd066d9753d411a3bfc7084fc0e69a8ba7b735c0693ebb4a65235"
+    },
+    {
+      "id": "hazaaron-zubane",
+      "title": "Hazaaron Zubane",
+      "romanTitle": "हज़ारों ज़ुबाने",
+      "normalizedTitles": [
+        "hazaaron zubane",
+        "हज़ारों ज़ुबाने"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "A",
+      "filePath": "hindi/hazaaron-zubane.cho",
+      "url": "/songs/hindi/hazaaron-zubane.cho",
+      "version": 1,
+      "checksum": "9c7bed67673f404fe93cae8c53315c59f761f5d8f064ca745e03b049f8c1ca32"
+    },
+    {
+      "id": "hazir-hai-tu",
+      "title": "Hazir Hai Tu",
+      "romanTitle": "हाज़िर है तू",
+      "normalizedTitles": [
+        "hazir hai tu",
+        "हाज़िर है तू"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/hazir-hai-tu.cho",
+      "url": "/songs/hindi/hazir-hai-tu.cho",
+      "version": 1,
+      "checksum": "90038ae90c94a1502f9ecf2018966c003a87eea01d3dce2f017572fb561aab1d"
+    },
+    {
+      "id": "ho-jai-jaikar",
+      "title": "Ho Jai Jaikar",
+      "romanTitle": "हो जय जयकार",
+      "normalizedTitles": [
+        "ho jai jaikar",
+        "हो जय जयकार"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "Em",
+      "filePath": "hindi/ho-jai-jaikar.cho",
+      "url": "/songs/hindi/ho-jai-jaikar.cho",
+      "version": 1,
+      "checksum": "b65bb4eb95f34e209a517d4596e59bd39254e7104e1f71442a62aeb44694f4ad"
+    },
+    {
+      "id": "ho-mahima",
+      "title": "Ho Mahima",
+      "normalizedTitles": [
+        "ho mahima"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "E",
+      "filePath": "hindi/ho-mahima.cho",
+      "url": "/songs/hindi/ho-mahima.cho",
+      "version": 1,
+      "checksum": "52cb3929efa51cef4e4d3c44d25dc51d66351596b73b03b8f77b188438774e04"
+    },
+    {
+      "id": "ho-teri-stuti-aur-aradhana",
+      "title": "Ho Teri Stuti Aur Aradhana",
+      "normalizedTitles": [
+        "ho teri stuti aur aradhana"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Am",
+      "filePath": "hindi/ho-teri-stuti-aur-aradhana.cho",
+      "url": "/songs/hindi/ho-teri-stuti-aur-aradhana.cho",
+      "version": 1,
+      "checksum": "58a0980317493ceb5400016ca358c9d5aa524cf4505d62f6fffb1ddec36b33f1"
+    },
+    {
+      "id": "hosanna-gaye-sabhi",
+      "title": "Hosanna Hosanna Gaye Sabhi",
+      "normalizedTitles": [
+        "hosanna hosanna gaye sabhi"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "Dm",
+      "filePath": "hindi/hosanna-gaye-sabhi.cho",
+      "url": "/songs/hindi/hosanna-gaye-sabhi.cho",
+      "version": 1,
+      "checksum": "1586734d8b8ba8a08e71e34927e17ee9a68bd8a60f1353902bcac0d93a7eeac3"
+    },
+    {
+      "id": "humse-barni-na-jaaye",
+      "title": "Humse Barni Na Jaaye",
+      "romanTitle": "हमसे बरनी ना जाए",
+      "normalizedTitles": [
+        "humse barni na jaaye",
+        "हमसे बरनी ना जाए"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "F#",
+      "filePath": "hindi/humse-barni-na-jaaye.cho",
+      "url": "/songs/hindi/humse-barni-na-jaaye.cho",
+      "version": 1,
+      "checksum": "97ba6bc764a4c5543e3266ffa7af1b24d5b6fdf6d07d25609e4b5af87b8e97db"
+    },
+    {
+      "id": "ibadat-karo",
+      "title": "Ibadat Karo",
+      "romanTitle": "इबादत करो",
+      "normalizedTitles": [
+        "ibadat karo",
+        "इबादत करो"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "Am",
+      "filePath": "hindi/ibadat-karo.cho",
+      "url": "/songs/hindi/ibadat-karo.cho",
+      "version": 1,
+      "checksum": "f269ae7633ed54c5fd11ccc0d015046e9c5563b5e834c2e00f57bccf9ad28512"
+    },
+    {
+      "id": "jai-bolo",
+      "title": "Jai Bolo",
+      "normalizedTitles": [
+        "jai bolo"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "E",
+      "filePath": "hindi/jai-bolo.cho",
+      "url": "/songs/hindi/jai-bolo.cho",
+      "version": 1,
+      "checksum": "956376de318e816b973a51e55841554fce4f837455ccb257774e051644581853"
+    },
+    {
+      "id": "jai-jai-naam",
+      "title": "Jai Jai Naam",
+      "romanTitle": "जय जय नाम",
+      "normalizedTitles": [
+        "jai jai naam",
+        "जय जय नाम"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "D",
+      "filePath": "hindi/jai-jai-naam.cho",
+      "url": "/songs/hindi/jai-jai-naam.cho",
+      "version": 1,
+      "checksum": "766c454143e032f50725638d69b97ddeb35bf8a9203b20313d96dc7202d5a2af"
+    },
+    {
+      "id": "jai-jai-prabhu-yeshu-ki",
+      "title": "Jai Jai Prabhu Yeshu Ki",
+      "normalizedTitles": [
+        "jai jai prabhu yeshu ki"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "A",
+      "filePath": "hindi/jai-jai-prabhu-yeshu-ki.cho",
+      "url": "/songs/hindi/jai-jai-prabhu-yeshu-ki.cho",
+      "version": 1,
+      "checksum": "c421390d5248f949d00cc825ae348216c442f5bec0f62c26cefba1125aec87ff"
+    },
+    {
+      "id": "jaise-paani-prithvi-ko-ghere",
+      "title": "Jaise Paani Prithvi Ko Ghere",
+      "romanTitle": "जैसे पानी पृथ्वी को घेरे",
+      "normalizedTitles": [
+        "jaise paani prithvi ko ghere",
+        "जैसे पानी पृथ्वी को घेरे"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "hindi/jaise-paani-prithvi-ko-ghere.cho",
+      "url": "/songs/hindi/jaise-paani-prithvi-ko-ghere.cho",
+      "version": 1,
+      "checksum": "541f4ee0f0ae3e342847431372bb372c3bb39b320cde03ab749085192e59d661"
+    },
+    {
+      "id": "jeetenge-hum",
+      "title": "Jeetenge Hum",
+      "normalizedTitles": [
+        "jeetenge hum"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "F#m",
+      "filePath": "hindi/jeetenge-hum.cho",
+      "url": "/songs/hindi/jeetenge-hum.cho",
+      "version": 1,
+      "checksum": "437e574b90d19b5674c1b5f8511d656c89ad1d8aabe28722dbca2611321fdc26"
+    },
+    {
+      "id": "jeevan-se-bhi-uttam-teri-karuna",
+      "title": "Jeevan Se Bhi Uttam Teri Karuna",
+      "romanTitle": "जीवन से भी उत्तम तेरी करुणा",
+      "normalizedTitles": [
+        "jeevan se bhi uttam teri karuna",
+        "जीवन से भी उत्तम तेरी करुणा"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "hindi/jeevan-se-bhi-uttam-teri-karuna.cho",
+      "url": "/songs/hindi/jeevan-se-bhi-uttam-teri-karuna.cho",
+      "version": 1,
+      "checksum": "f1753f49e2a83efd4ffd2c48cff4072d3968320e7673a558445f975c37b7da83"
+    },
+    {
+      "id": "kaisa-anokha-tera-pyar-hai",
+      "title": "Kaisa Anokha Tera Pyar Hai",
+      "normalizedTitles": [
+        "kaisa anokha tera pyar hai"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Am",
+      "filePath": "hindi/kaisa-anokha-tera-pyar-hai.cho",
+      "url": "/songs/hindi/kaisa-anokha-tera-pyar-hai.cho",
+      "version": 1,
+      "checksum": "35892e18530983a7c1d23ec80c6eabfc47000b7644af996218d9c85be3aa8a6d"
+    },
+    {
+      "id": "karte-hai-teri-hum-stuti",
+      "title": "Karte Hai Teri Hum Stuti",
+      "normalizedTitles": [
+        "karte hai teri hum stuti"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "hindi/karte-hai-teri-hum-stuti.cho",
+      "url": "/songs/hindi/karte-hai-teri-hum-stuti.cho",
+      "version": 1,
+      "checksum": "aad4ff810eb4bdf876a007704f5347351c13561fc7a23d0c63b4e7fcefa136fd"
+    },
+    {
+      "id": "karu-tera-dhanyawad",
+      "title": "Karu Tera Dhanyawad",
+      "romanTitle": "करूँ तेरा धन्यवाद",
+      "normalizedTitles": [
+        "karu tera dhanyawad",
+        "करूँ तेरा धन्यवाद"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "B",
+      "filePath": "hindi/karu-tera-dhanyawad.cho",
+      "url": "/songs/hindi/karu-tera-dhanyawad.cho",
+      "version": 1,
+      "checksum": "598b358ffb290ba36fedcff05aa1ec5b10cdbc781c1fc6720420440621901e89"
+    },
+    {
+      "id": "kaun-hai",
+      "title": "Kaun Hai",
+      "romanTitle": "कौन है",
+      "normalizedTitles": [
+        "kaun hai",
+        "कौन है"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "E",
+      "filePath": "hindi/kaun-hai.cho",
+      "url": "/songs/hindi/kaun-hai.cho",
+      "version": 1,
+      "checksum": "c2f575abb841ff865d3f6cb3aebe4d98dbea2278ae995a3c99b883d0470d4d36"
+    },
+    {
+      "id": "khuda-ke-ghar-mein",
+      "title": "Khuda Ke Ghar Mein",
+      "romanTitle": "खुदा के घर में",
+      "normalizedTitles": [
+        "khuda ke ghar mein",
+        "खुदा के घर में"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "D",
+      "filePath": "hindi/khuda-ke-ghar-mein.cho",
+      "url": "/songs/hindi/khuda-ke-ghar-mein.cho",
+      "version": 1,
+      "checksum": "a4d1108dcaff447dc41c1da34895e8609c5d6857b66412002c4bd5996adb08e9"
+    },
+    {
+      "id": "kitna-mahaan-parmeshwar",
+      "title": "Kitna Mahaan Parmeshwar",
+      "normalizedTitles": [
+        "kitna mahaan parmeshwar"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/kitna-mahaan-parmeshwar.cho",
+      "url": "/songs/hindi/kitna-mahaan-parmeshwar.cho",
+      "version": 1,
+      "checksum": "83407817b659d7926edb89e5464cc99b81962c5507d33f4ca70fe614d83ebeb1"
+    },
+    {
+      "id": "kitna-mai-chahoon",
+      "title": "Kitna Mai Chahoon",
+      "romanTitle": "कितना मैं चाहूँ",
+      "normalizedTitles": [
+        "kitna mai chahoon",
+        "कितना मैं चाहूँ"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "hindi/kitna-mai-chahoon.cho",
+      "url": "/songs/hindi/kitna-mai-chahoon.cho",
+      "version": 1,
+      "checksum": "22a3fe8cdff04e109b425631e41e78f0d9851cd9f35c4334cbc16b6b35246cee"
+    },
+    {
+      "id": "kripa",
+      "title": "Kripa",
+      "romanTitle": "कृपा",
+      "normalizedTitles": [
+        "kripa",
+        "कृपा"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Bbm",
+      "filePath": "hindi/kripa.cho",
+      "url": "/songs/hindi/kripa.cho",
+      "version": 1,
+      "checksum": "2c04768681fb2452d9496cb4b487d3cba02013c179068078ae8289a4a069d5d9"
+    },
+    {
+      "id": "kroos-par-hai-ye-kaun",
+      "title": "Kroos Par Hai Ye Kaun",
+      "romanTitle": "क्रूस पर है ये कौन",
+      "normalizedTitles": [
+        "kroos par hai ye kaun",
+        "क्रूस पर है ये कौन"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "hindi/kroos-par-hai-ye-kaun.cho",
+      "url": "/songs/hindi/kroos-par-hai-ye-kaun.cho",
+      "version": 1,
+      "checksum": "38d8d8d6396bbc37968338cf0097307984b7ca5159bbb2ad4ae5047f09be4bf3"
+    },
+    {
+      "id": "krus-par-jaan-usne-apni-di",
+      "title": "Krus Par Jaan Usne Apni Di",
+      "romanTitle": "क्रूस पर जान उसने अपनी दी",
+      "normalizedTitles": [
+        "krus par jaan usne apni di",
+        "क्रूस पर जान उसने अपनी दी"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "hindi/krus-par-jaan-usne-apni-di.cho",
+      "url": "/songs/hindi/krus-par-jaan-usne-apni-di.cho",
+      "version": 1,
+      "checksum": "12ede8a2f3464346609b842ee3d8bc12991aae782c247b9b1b73766afce19d46"
+    },
+    {
+      "id": "kuch-nahi-chahiye",
+      "title": "Kuch Nahi Chahiye",
+      "romanTitle": "कुछ नहीं चाहिए",
+      "normalizedTitles": [
+        "kuch nahi chahiye",
+        "कुछ नहीं चाहिए"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "hindi/kuch-nahi-chahiye.cho",
+      "url": "/songs/hindi/kuch-nahi-chahiye.cho",
+      "version": 1,
+      "checksum": "d3f1c46cd54bc0ed11ce34a5e187cdbe9bd153302048c72adf4186a381219c05"
+    },
+    {
+      "id": "kuch-naya",
+      "title": "Kuch Naya",
+      "romanTitle": "कुछ नया",
+      "normalizedTitles": [
+        "kuch naya",
+        "कुछ नया"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "hindi/kuch-naya.cho",
+      "url": "/songs/hindi/kuch-naya.cho",
+      "version": 1,
+      "checksum": "7f4f244cdc86e0ae7fff802f5af6677a7b98c0d50d18e696b1592f757bc92dfc"
+    },
+    {
+      "id": "le-chal-muje",
+      "title": "Le Chal Muje",
+      "normalizedTitles": [
+        "le chal muje"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Em",
+      "filePath": "hindi/le-chal-muje.cho",
+      "url": "/songs/hindi/le-chal-muje.cho",
+      "version": 1,
+      "checksum": "1a6219bfef2e9e2c55df2efe0d362c6e2c1002304eafc593e73184043bb22ef5"
+    },
+    {
+      "id": "mahan-tu-hai-mahan",
+      "title": "Mahan Tu Hai Mahan",
+      "romanTitle": "महान तू है महान",
+      "normalizedTitles": [
+        "mahan tu hai mahan",
+        "महान तू है महान"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "F",
+      "filePath": "hindi/mahan-tu-hai-mahan.cho",
+      "url": "/songs/hindi/mahan-tu-hai-mahan.cho",
+      "version": 1,
+      "checksum": "afa5168ebf05b4db61074023d8da335793133e5c42b0895c7218b7924adae0d2"
+    },
+    {
+      "id": "mahima-mahima-ho-teri",
+      "title": "Mahima Mahima Ho Teri",
+      "romanTitle": "महिमा महिमा हो तेरी",
+      "normalizedTitles": [
+        "mahima mahima ho teri",
+        "महिमा महिमा हो तेरी"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Am",
+      "filePath": "hindi/mahima-mahima-ho-teri.cho",
+      "url": "/songs/hindi/mahima-mahima-ho-teri.cho",
+      "version": 1,
+      "checksum": "2e0e31a9d946a2f5dddc8b82002dcfb33e800dc34773a9b3c2b597f61c8063c2"
+    },
+    {
+      "id": "main-hoon-yeshu-ka",
+      "title": "Main Hoon Yeshu Ka",
+      "romanTitle": "मैं हूँ यीशु का",
+      "normalizedTitles": [
+        "main hoon yeshu ka",
+        "मैं हूँ यीशु का"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "F#",
+      "filePath": "hindi/main-hoon-yeshu-ka.cho",
+      "url": "/songs/hindi/main-hoon-yeshu-ka.cho",
+      "version": 1,
+      "checksum": "e804ce5df866dc800015dca3625d9c237f114895c84d1fb6c53437feda779676"
+    },
+    {
+      "id": "man-mandir-mein-yeshu-aaya",
+      "title": "Man Mandir Mein Yeshu Aaya",
+      "romanTitle": "मन मंदिर में यीशु आया",
+      "normalizedTitles": [
+        "man mandir mein yeshu aaya",
+        "मन मंदिर में यीशु आया"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/man-mandir-mein-yeshu-aaya.cho",
+      "url": "/songs/hindi/man-mandir-mein-yeshu-aaya.cho",
+      "version": 1,
+      "checksum": "29516e3d52826faba5b5570bbc98b0c619c04e8813600599734ea706cc988294"
+    },
+    {
+      "id": "mera-dil-bane-tera-sinhasan",
+      "title": "Mera Dil Bane Tera Sinhasan",
+      "romanTitle": "मेरा दिल बने तेरा सिंहासन",
+      "normalizedTitles": [
+        "mera dil bane tera sinhasan",
+        "मेरा दिल बने तेरा सिंहासन"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "hindi/mera-dil-bane-tera-sinhasan.cho",
+      "url": "/songs/hindi/mera-dil-bane-tera-sinhasan.cho",
+      "version": 1,
+      "checksum": "8b2fc4b3779238d591dea8094901c0e26c267badb93fb20eae33166debf0ba55"
+    },
+    {
+      "id": "mera-jeevan-mera-tan-man",
+      "title": "Mera Jeevan Mera Tan Man",
+      "romanTitle": "मेरा जीवन मेरा तन मन",
+      "normalizedTitles": [
+        "mera jeevan mera tan man",
+        "मेरा जीवन मेरा तन मन"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Em",
+      "filePath": "hindi/mera-jeevan-mera-tan-man.cho",
+      "url": "/songs/hindi/mera-jeevan-mera-tan-man.cho",
+      "version": 1,
+      "checksum": "a7e1062cb0e0de6292098f2376569de47e22da26d36a28f63ad5c2f14e40ed05"
+    },
+    {
+      "id": "mera-tu-khuda-hai",
+      "title": "Mera Tu Khuda Hai",
+      "romanTitle": "मेरा तू खुदा है",
+      "normalizedTitles": [
+        "mera tu khuda hai",
+        "मेरा तू खुदा है"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "hindi/mera-tu-khuda-hai.cho",
+      "url": "/songs/hindi/mera-tu-khuda-hai.cho",
+      "version": 1,
+      "checksum": "32395460eed033f5ac774022d565e49c996278bf8265e4dc01ba8a36d605356e"
+    },
+    {
+      "id": "mera-yeshu-hai-kamaal-ka",
+      "title": "Mera Yeshu Hai Kamaal Ka",
+      "normalizedTitles": [
+        "mera yeshu hai kamaal ka"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "A",
+      "filePath": "hindi/mera-yeshu-hai-kamaal-ka.cho",
+      "url": "/songs/hindi/mera-yeshu-hai-kamaal-ka.cho",
+      "version": 1,
+      "checksum": "ff832c18d7cbfa0cebde6757fe2de95c15e72b4cf7b7526cdb155e90cddde9ca"
+    },
+    {
+      "id": "mera-yeshu-hai-mujhko-bhala",
+      "title": "Mera Yeshu Hai Mujhko Bhala",
+      "romanTitle": "मेरा यीशु है मुझको भला",
+      "normalizedTitles": [
+        "mera yeshu hai mujhko bhala",
+        "मेरा यीशु है मुझको भला"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/mera-yeshu-hai-mujhko-bhala.cho",
+      "url": "/songs/hindi/mera-yeshu-hai-mujhko-bhala.cho",
+      "version": 1,
+      "checksum": "7e34f6280fb41083e4095a1dd08751dfd1856ce4d5b5c65aa2d62f1172bf0366"
+    },
+    {
+      "id": "mera-yeshu-vijayi-hai",
+      "title": "Mera Yeshu Vijayi Hai",
+      "normalizedTitles": [
+        "mera yeshu vijayi hai"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/mera-yeshu-vijayi-hai.cho",
+      "url": "/songs/hindi/mera-yeshu-vijayi-hai.cho",
+      "version": 1,
+      "checksum": "d345067c9b4c4fe08cd33415b96c921eb1a5273e96d02329eb7b674f5d75095c"
+    },
+    {
+      "id": "mera-yeshu-zinda-hai",
+      "title": "Mera Yeshu Zinda Hai",
+      "romanTitle": "मेरा यीशु ज़िन्दा है",
+      "normalizedTitles": [
+        "mera yeshu zinda hai",
+        "मेरा यीशु ज़िन्दा है"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/mera-yeshu-zinda-hai.cho",
+      "url": "/songs/hindi/mera-yeshu-zinda-hai.cho",
+      "version": 1,
+      "checksum": "cafc9be2d971f3025339bf935e01bc89b1e6bc743d7724b8c56c437f5cd3108b"
+    },
+    {
+      "id": "mere-jeevan-mein-naya-kaam-kar-de-prabhu",
+      "title": "Mere Jeevan Mein Naya Kaam Kar De Prabhu",
+      "romanTitle": "मेरे जीवन में नया काम कर दे प्रभु",
+      "normalizedTitles": [
+        "mere jeevan mein naya kaam kar de prabhu",
+        "मेरे जीवन में नया काम कर दे प्रभु"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "hindi/mere-jeevan-mein-naya-kaam-kar-de-prabhu.cho",
+      "url": "/songs/hindi/mere-jeevan-mein-naya-kaam-kar-de-prabhu.cho",
+      "version": 1,
+      "checksum": "5c325ab25bb0b86990a90bf8885adaf98a7f42df38eea2494bce6b91eb32319d"
+    },
+    {
+      "id": "mere-jeevan-mein-yeshu-tera-naam",
+      "title": "Mere Jeevan Mein Yeshu Tera Naam",
+      "romanTitle": "मेरे जीवन में यीशु तेरा नाम",
+      "normalizedTitles": [
+        "mere jeevan mein yeshu tera naam",
+        "मेरे जीवन में यीशु तेरा नाम"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/mere-jeevan-mein-yeshu-tera-naam.cho",
+      "url": "/songs/hindi/mere-jeevan-mein-yeshu-tera-naam.cho",
+      "version": 1,
+      "checksum": "1ccf86396c6159d0214caab4e53e2f7b43d10c214cb3ffdf3e9b61af6d0b637b"
+    },
+    {
+      "id": "mere-jeevan-mein",
+      "title": "Mere Jeevan Mein",
+      "normalizedTitles": [
+        "mere jeevan mein"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "hindi/mere-jeevan-mein.cho",
+      "url": "/songs/hindi/mere-jeevan-mein.cho",
+      "version": 1,
+      "checksum": "4a5d76db16179478c90b7e4318a569d39f7df5604bb4bda5a0589e0cdf775631"
+    },
+    {
+      "id": "mile-aadar-or-mahima-tujhe",
+      "title": "Mile Aadar Or Mahima Tujhe",
+      "normalizedTitles": [
+        "mile aadar or mahima tujhe"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/mile-aadar-or-mahima-tujhe.cho",
+      "url": "/songs/hindi/mile-aadar-or-mahima-tujhe.cho",
+      "version": 1,
+      "checksum": "a003bd97c7000c27be994b6232939e071ed1a757322fe1d738926f78faf0797b"
+    },
+    {
+      "id": "muje-teri-zaroorat-hai",
+      "title": "Muje Teri Zaroorat Hai",
+      "romanTitle": "मुझे तेरी ज़रूरत है",
+      "normalizedTitles": [
+        "muje teri zaroorat hai",
+        "मुझे तेरी ज़रूरत है"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Gm",
+      "filePath": "hindi/muje-teri-zaroorat-hai.cho",
+      "url": "/songs/hindi/muje-teri-zaroorat-hai.cho",
+      "version": 1,
+      "checksum": "3b9f6ba5be655f13bd5f40ba25f9afeefecd80bb932d091fea88a2b9b1202701"
+    },
+    {
+      "id": "mujhe-naya-jeevan-mil-gaya",
+      "title": "Mujhe Naya Jeevan Mil Gaya",
+      "romanTitle": "मुझे नया जीवन मिल गया",
+      "normalizedTitles": [
+        "mujhe naya jeevan mil gaya",
+        "मुझे नया जीवन मिल गया"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/mujhe-naya-jeevan-mil-gaya.cho",
+      "url": "/songs/hindi/mujhe-naya-jeevan-mil-gaya.cho",
+      "version": 1,
+      "checksum": "d5982176df99d85570a7cec5024db722d13dcde2b9a609fa5cdbb3447a04c31a"
+    },
+    {
+      "id": "naam-liyo-re",
+      "title": "Naam Liyo Re",
+      "normalizedTitles": [
+        "naam liyo re"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "E",
+      "filePath": "hindi/naam-liyo-re.cho",
+      "url": "/songs/hindi/naam-liyo-re.cho",
+      "version": 1,
+      "checksum": "1370ea9dcb0906090392acd245a733dfb170ef93ba46e489000e55b441bae401"
+    },
+    {
+      "id": "naare-lagao-aur-gao-re",
+      "title": "Naare Lagao Aur Gao Re",
+      "romanTitle": "नारे लगाओ और गाओ रे",
+      "normalizedTitles": [
+        "naare lagao aur gao re",
+        "नारे लगाओ और गाओ रे"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/naare-lagao-aur-gao-re.cho",
+      "url": "/songs/hindi/naare-lagao-aur-gao-re.cho",
+      "version": 1,
+      "checksum": "1029e58ae1c63bc88e4d137978c8355af35f1214ec1f03ea3217e932e840dc37"
+    },
+    {
+      "id": "nachoonga-gaoonga",
+      "title": "Nachoonga Gaoonga",
+      "romanTitle": "नाचूँगा गाऊँगा",
+      "normalizedTitles": [
+        "nachoonga gaoonga",
+        "नाचूँगा गाऊँगा"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "D",
+      "filePath": "hindi/nachoonga-gaoonga.cho",
+      "url": "/songs/hindi/nachoonga-gaoonga.cho",
+      "version": 1,
+      "checksum": "edcfb337e87f1a94291085ae3c3be7cd558b83ff3c72e4aa4122eaa961d8f72c"
+    },
+    {
+      "id": "naya-jeevan",
+      "title": "Naya Jeevan",
+      "romanTitle": "नया जीवन",
+      "normalizedTitles": [
+        "naya jeevan",
+        "नया जीवन"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "D",
+      "filePath": "hindi/naya-jeevan.cho",
+      "url": "/songs/hindi/naya-jeevan.cho",
+      "version": 1,
+      "checksum": "051f8cd843269c77c3556e91f4a4bcd07919ff7a3bd3d13ace4b6d51ad27aed5"
+    },
+    {
+      "id": "neele-aasman-ke-paar-jayenge",
+      "title": "Neele Aasman Ke Paar Jayenge",
+      "romanTitle": "नीले आसमान के पार जाएंगे",
+      "normalizedTitles": [
+        "neele aasman ke paar jayenge",
+        "नीले आसमान के पार जाएंगे"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "D",
+      "filePath": "hindi/neele-aasman-ke-paar-jayenge.cho",
+      "url": "/songs/hindi/neele-aasman-ke-paar-jayenge.cho",
+      "version": 1,
+      "checksum": "f72a186f8658c49422d23461673829827de1634e9b23b8816b8fbb9cf634c73c"
+    },
+    {
+      "id": "papa-bridge-music",
+      "title": "Papa (Bridge Music)",
+      "romanTitle": "पापा",
+      "normalizedTitles": [
+        "papa (bridge music)",
+        "पापा"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "C#",
+      "filePath": "hindi/papa-bridge-music.cho",
+      "url": "/songs/hindi/papa-bridge-music.cho",
+      "version": 1,
+      "checksum": "4f8bb7cec0a063a0fcb30643762c44f4c5020495793d079ea06a22c9de57a2e0"
+    },
+    {
+      "id": "parameshwar-pitah",
+      "title": "Parameshwar Pitah",
+      "normalizedTitles": [
+        "parameshwar pitah"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "hindi/parameshwar-pitah.cho",
+      "url": "/songs/hindi/parameshwar-pitah.cho",
+      "version": 1,
+      "checksum": "c84aab507c44991a185ce8cc6656ab66c3bb61498ea3fcdbebddf95029020185"
+    },
+    {
+      "id": "pavitra-aatma-aa",
+      "title": "Pavitra Aatma Aa",
+      "romanTitle": "पवित्र आत्मा आ",
+      "normalizedTitles": [
+        "pavitra aatma aa",
+        "पवित्र आत्मा आ"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/pavitra-aatma-aa.cho",
+      "url": "/songs/hindi/pavitra-aatma-aa.cho",
+      "version": 1,
+      "checksum": "b28b32494def49628ea24fa9d0b7719ec24001bbce68a7bbafda41ef4d488ec8"
+    },
+    {
+      "id": "prabhu-ka-dhanyawad-karunga",
+      "title": "Prabhu Ka Dhanyawad Karunga",
+      "romanTitle": "प्रभु का धन्यवाद करूँगा",
+      "normalizedTitles": [
+        "prabhu ka dhanyawad karunga",
+        "प्रभु का धन्यवाद करूँगा"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "E",
+      "filePath": "hindi/prabhu-ka-dhanyawad-karunga.cho",
+      "url": "/songs/hindi/prabhu-ka-dhanyawad-karunga.cho",
+      "version": 1,
+      "checksum": "9e34137f5246b92e11e7e91ccc5980e9ba8075171542aea1ca1f935e1eeeb5d9"
+    },
+    {
+      "id": "prabhu-mera-jeevan-tune",
+      "title": "Prabhu Mera Jeevan Tune",
+      "romanTitle": "प्रभु मेरा जीवन तुने",
+      "normalizedTitles": [
+        "prabhu mera jeevan tune",
+        "प्रभु मेरा जीवन तुने"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/prabhu-mera-jeevan-tune.cho",
+      "url": "/songs/hindi/prabhu-mera-jeevan-tune.cho",
+      "version": 1,
+      "checksum": "78846a8230d3f27965846c84c3379b24f64684a08ee26843465bef7d5ca0c870"
+    },
+    {
+      "id": "prabhu-tera-naam-hai-mahan",
+      "title": "Prabhu Tera Naam Hai Mahan",
+      "romanTitle": "प्रभु तेरा नाम है महान",
+      "normalizedTitles": [
+        "prabhu tera naam hai mahan",
+        "प्रभु तेरा नाम है महान"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/prabhu-tera-naam-hai-mahan.cho",
+      "url": "/songs/hindi/prabhu-tera-naam-hai-mahan.cho",
+      "version": 1,
+      "checksum": "fd3b3ab97019da7447a0415714a439e5c867787dce40220c84c223eb98a6332a"
+    },
+    {
+      "id": "prabhu-tu-hai-mahan",
+      "title": "Prabhu Tu Hai Mahan",
+      "romanTitle": "प्रभु तु है महान",
+      "normalizedTitles": [
+        "prabhu tu hai mahan",
+        "प्रभु तु है महान"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "D",
+      "filePath": "hindi/prabhu-tu-hai-mahan.cho",
+      "url": "/songs/hindi/prabhu-tu-hai-mahan.cho",
+      "version": 1,
+      "checksum": "ff267a0a3f3457cbe5ad27671aecc353403b45f0807a8547f9fd7ff1ad451849"
+    },
+    {
+      "id": "prarthna-kare-aradhna-kare",
+      "title": "Prarthna Kare Aradhna Kare",
+      "normalizedTitles": [
+        "prarthna kare aradhna kare"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "D",
+      "filePath": "hindi/prarthna-kare-aradhna-kare.cho",
+      "url": "/songs/hindi/prarthna-kare-aradhna-kare.cho",
+      "version": 1,
+      "checksum": "1a471755c860c1a35b5de507309c999c913f94f5280dbfdb26429cd8a5c31152"
+    },
+    {
+      "id": "pravesh-karu-param-pavitra-staan-main",
+      "title": "Pravesh Karu Param-Pavitra Staan Main",
+      "normalizedTitles": [
+        "pravesh karu param-pavitra staan main"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Em",
+      "filePath": "hindi/pravesh-karu-param-pavitra-staan-main.cho",
+      "url": "/songs/hindi/pravesh-karu-param-pavitra-staan-main.cho",
+      "version": 1,
+      "checksum": "db3fba816eae2a2da2d3827cb7150a44f3daf43af8524533a414cbc9fabf97c0"
+    },
+    {
+      "id": "rajao-ka-raja-hai",
+      "title": "Rajao Ka Raja Hai",
+      "romanTitle": "राजाओं का राजा है",
+      "normalizedTitles": [
+        "rajao ka raja hai",
+        "राजाओं का राजा है"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "C#m",
+      "filePath": "hindi/rajao-ka-raja-hai.cho",
+      "url": "/songs/hindi/rajao-ka-raja-hai.cho",
+      "version": 1,
+      "checksum": "5e673b3baf4957a563f023369850d7c5ee6ddbd175c43f9be8aa37c2a1281860"
+    },
+    {
+      "id": "rajaon-ka-raja-yeshu-raja",
+      "title": "Rajaon Ka Raja Yeshu Raja",
+      "romanTitle": "राजाओं का राजा यीशु राजा",
+      "normalizedTitles": [
+        "rajaon ka raja yeshu raja",
+        "राजाओं का राजा यीशु राजा"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/rajaon-ka-raja-yeshu-raja.cho",
+      "url": "/songs/hindi/rajaon-ka-raja-yeshu-raja.cho",
+      "version": 1,
+      "checksum": "4f941076e52a212644316f105c636e56f3c91d733bcbb689c78cb9ee2e5d3ce4"
+    },
+    {
+      "id": "raktam-jayam",
+      "title": "Raktam Jayam",
+      "romanTitle": "रक्तम जयम् रक्तम जयम्",
+      "normalizedTitles": [
+        "raktam jayam",
+        "रक्तम जयम् रक्तम जयम्"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/raktam-jayam.cho",
+      "url": "/songs/hindi/raktam-jayam.cho",
+      "version": 1,
+      "checksum": "62c45cf4e0f36494e29ed5797526ea892e59d7638018f50b94fc3ce763a5a296"
+    },
+    {
+      "id": "rooh-e-paak-khudawanda",
+      "title": "Rooh E Paak Khudawanda",
+      "romanTitle": "रूहे पाक खुदावंदा",
+      "normalizedTitles": [
+        "rooh e paak khudawanda",
+        "रूहे पाक खुदावंदा"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "A",
+      "filePath": "hindi/rooh-e-paak-khudawanda.cho",
+      "url": "/songs/hindi/rooh-e-paak-khudawanda.cho",
+      "version": 1,
+      "checksum": "4c1194934304f07b6b86c92692b220ce2d8ee85cb3a709f14706093a443dd47a"
+    },
+    {
+      "id": "sada-main-stuti-karunga",
+      "title": "Sada Main Stuti Karunga",
+      "romanTitle": "सदा मैं स्तुति करूँगा",
+      "normalizedTitles": [
+        "sada main stuti karunga",
+        "सदा मैं स्तुति करूँगा"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "Bm",
+      "filePath": "hindi/sada-main-stuti-karunga.cho",
+      "url": "/songs/hindi/sada-main-stuti-karunga.cho",
+      "version": 1,
+      "checksum": "2b16441abed0826d992990e198c8ad8ee1f11ce9245ab60ca37238f933fe53b0"
+    },
+    {
+      "id": "sagar-se-bhi-gehra",
+      "title": "Sagar Se Bhi Gehra",
+      "normalizedTitles": [
+        "sagar se bhi gehra"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/sagar-se-bhi-gehra.cho",
+      "url": "/songs/hindi/sagar-se-bhi-gehra.cho",
+      "version": 1,
+      "checksum": "7791c57cb45c9d5674562306818f9c55856101bfdcc7178c5432fdeb75772afb"
+    },
+    {
+      "id": "sajda-karu",
+      "title": "Sajda Karu",
+      "romanTitle": "सजदा करूँ",
+      "normalizedTitles": [
+        "sajda karu",
+        "सजदा करूँ"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Bm",
+      "filePath": "hindi/sajda-karu.cho",
+      "url": "/songs/hindi/sajda-karu.cho",
+      "version": 1,
+      "checksum": "26949150dd700a05f6e99ac9f26adbb2bad0a84376978c9da04804a01fb4457d"
+    },
+    {
+      "id": "samarth-hai-tere-lahu-mein",
+      "title": "Samarth Hai Tere Lahu Mein",
+      "romanTitle": "सामर्थ है तेरे लहू में",
+      "normalizedTitles": [
+        "samarth hai tere lahu mein",
+        "सामर्थ है तेरे लहू में"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Am",
+      "filePath": "hindi/samarth-hai-tere-lahu-mein.cho",
+      "url": "/songs/hindi/samarth-hai-tere-lahu-mein.cho",
+      "version": 1,
+      "checksum": "e7da68cfd3e9143d43b511b526e4370445a425eea842997aa1af6c3f30128c6e"
+    },
+    {
+      "id": "samarth-hai",
+      "title": "Samarth Hai",
+      "romanTitle": "सामर्थ है",
+      "normalizedTitles": [
+        "samarth hai",
+        "सामर्थ है"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "C#m",
+      "filePath": "hindi/samarth-hai.cho",
+      "url": "/songs/hindi/samarth-hai.cho",
+      "version": 1,
+      "checksum": "cdbb212aadbf61d89fd2c8a559e9c16208de23e4e713041f8657153fcc2ca767"
+    },
+    {
+      "id": "sang-tere",
+      "title": "Sang Tere",
+      "romanTitle": "संग तेरे",
+      "normalizedTitles": [
+        "sang tere",
+        "संग तेरे"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "D",
+      "filePath": "hindi/sang-tere.cho",
+      "url": "/songs/hindi/sang-tere.cho",
+      "version": 1,
+      "checksum": "6dc96e089ca77c0dee8343ff767b5cb285983d52358a53135254d10d621bb1a4"
+    },
+    {
+      "id": "senao-ka-yahowa",
+      "title": "Senao Ka Yahowa",
+      "normalizedTitles": [
+        "senao ka yahowa"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "Em",
+      "filePath": "hindi/senao-ka-yahowa.cho",
+      "url": "/songs/hindi/senao-ka-yahowa.cho",
+      "version": 1,
+      "checksum": "08ff489062f312e7adb2e92311572c02c6e6133d785467417ee09f380af3541c"
+    },
+    {
+      "id": "shaadman-saare-jahan-me",
+      "title": "Shaadman (Saare Jahan Me)",
+      "romanTitle": "शादमान (सारे जहाँ में)",
+      "normalizedTitles": [
+        "shaadman (saare jahan me)",
+        "शादमान (सारे जहाँ में)"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "E",
+      "filePath": "hindi/shaadman-saare-jahan-me.cho",
+      "url": "/songs/hindi/shaadman-saare-jahan-me.cho",
+      "version": 1,
+      "checksum": "da13480f0b22e694e10ec39b3d08c2cf5df609c3a991e8403f13f7e9452d9101"
+    },
+    {
+      "id": "sharon-ka-gulab",
+      "title": "Sharon Ka Gulab",
+      "romanTitle": "शारोन का गुलाब",
+      "normalizedTitles": [
+        "sharon ka gulab",
+        "शारोन का गुलाब"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "hindi/sharon-ka-gulab.cho",
+      "url": "/songs/hindi/sharon-ka-gulab.cho",
+      "version": 1,
+      "checksum": "c0dc63822b53400dc29ba1eee6eed294e930a6dc6080b998a5bb0de6a66dd5e5"
+    },
+    {
+      "id": "shoonya-se-leke",
+      "title": "Shoonya Se Leke",
+      "normalizedTitles": [
+        "shoonya se leke"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "hindi/shoonya-se-leke.cho",
+      "url": "/songs/hindi/shoonya-se-leke.cho",
+      "version": 1,
+      "checksum": "f65384a5ad988c830a5f363281796c596b8e430073932dc99fd36843ed68b30f"
+    },
+    {
+      "id": "shor-duniya-mein",
+      "title": "Shor Duniya Mein",
+      "romanTitle": "शोर दुनिया में",
+      "normalizedTitles": [
+        "shor duniya mein",
+        "शोर दुनिया में"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "Em",
+      "filePath": "hindi/shor-duniya-mein.cho",
+      "url": "/songs/hindi/shor-duniya-mein.cho",
+      "version": 1,
+      "checksum": "cbb6711d9769204ca1f97a430f044b9cfa23b7ed8f358973403a0ad66c7293b2"
+    },
+    {
+      "id": "shukriya",
+      "title": "Shukriya",
+      "normalizedTitles": [
+        "shukriya"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "hindi/shukriya.cho",
+      "url": "/songs/hindi/shukriya.cho",
+      "version": 1,
+      "checksum": "89ddab58c39e6a9fcc358ae2e2793603a01ab32a36df40a80c6ceb9ec01fab7b"
+    },
+    {
+      "id": "srishti-karta",
+      "title": "Srishti Karta",
+      "romanTitle": "सृष्टि कर्ता",
+      "normalizedTitles": [
+        "srishti karta",
+        "सृष्टि कर्ता"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "A",
+      "filePath": "hindi/srishti-karta.cho",
+      "url": "/songs/hindi/srishti-karta.cho",
+      "version": 1,
+      "checksum": "a5586711c4f84df647cff6905c78c7517bfa987abe6008ad4c90ef1c39966512"
+    },
+    {
+      "id": "stuti-aradhana-upar-jaati-hai",
+      "title": "Stuti Aradhana Upar Jaati Hai",
+      "romanTitle": "स्तुति आराधना ऊपर जाती है",
+      "normalizedTitles": [
+        "stuti aradhana upar jaati hai",
+        "स्तुति आराधना ऊपर जाती है"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "E",
+      "filePath": "hindi/stuti-aradhana-upar-jaati-hai.cho",
+      "url": "/songs/hindi/stuti-aradhana-upar-jaati-hai.cho",
+      "version": 1,
+      "checksum": "db6807353814cd16296b88b744154937b85ad4541dd420f66a161c5b8524ad05"
+    },
+    {
+      "id": "stuti-karu-mai",
+      "title": "Stuti Karu Mai",
+      "romanTitle": "स्तुति करूँ मैं",
+      "normalizedTitles": [
+        "stuti karu mai",
+        "स्तुति करूँ मैं"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/stuti-karu-mai.cho",
+      "url": "/songs/hindi/stuti-karu-mai.cho",
+      "version": 1,
+      "checksum": "ba8fd85bbf633b906fc476d5470bb4694f4345ec95ebb604ea5b6618ea2f6cf5"
+    },
+    {
+      "id": "swarg-se-aaya-yeshu",
+      "title": "Swarg Se Aaya Yeshu",
+      "romanTitle": "स्वर्ग से आया यीशु",
+      "normalizedTitles": [
+        "swarg se aaya yeshu",
+        "स्वर्ग से आया यीशु"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "Am",
+      "filePath": "hindi/swarg-se-aaya-yeshu.cho",
+      "url": "/songs/hindi/swarg-se-aaya-yeshu.cho",
+      "version": 1,
+      "checksum": "b0f927abed28d0423b61b86ce34d1d5537bcf7a6e0d358d5c3961facd5df799e"
+    },
+    {
+      "id": "tera-lahu-bada-kimti-hai",
+      "title": "Tera Lahu Bada Kimti Hai",
+      "romanTitle": "तेरा लहू बड़ा कीमती है",
+      "normalizedTitles": [
+        "tera lahu bada kimti hai",
+        "तेरा लहू बड़ा कीमती है"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Am",
+      "filePath": "hindi/tera-lahu-bada-kimti-hai.cho",
+      "url": "/songs/hindi/tera-lahu-bada-kimti-hai.cho",
+      "version": 1,
+      "checksum": "cdf99a47e7a9dbf271980287c687d8ebfabe33b4b6dc3f059251787077abab07"
+    },
+    {
+      "id": "tera-pyar-hai-mahan",
+      "title": "Tera Pyar Hai Mahan",
+      "normalizedTitles": [
+        "tera pyar hai mahan"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "hindi/tera-pyar-hai-mahan.cho",
+      "url": "/songs/hindi/tera-pyar-hai-mahan.cho",
+      "version": 1,
+      "checksum": "20cee62bb6bfd72c40813a8ef5cce24677647ad2ba5a6110cc8b8d89c93779e8"
+    },
+    {
+      "id": "tere-bin",
+      "title": "Tere Bin",
+      "normalizedTitles": [
+        "tere bin"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/tere-bin.cho",
+      "url": "/songs/hindi/tere-bin.cho",
+      "version": 1,
+      "checksum": "f50f4357b788e68f212a436a5a1fb969051f921c3ac3c9d3cb7c7d4384c559c8"
+    },
+    {
+      "id": "tere-bina-yeshua",
+      "title": "Tere Bina Yeshua",
+      "romanTitle": "तेरे बिना येशुआ",
+      "normalizedTitles": [
+        "tere bina yeshua",
+        "तेरे बिना येशुआ"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/tere-bina-yeshua.cho",
+      "url": "/songs/hindi/tere-bina-yeshua.cho",
+      "version": 1,
+      "checksum": "44f4c4e172bd21a43c16bb298c183b9c3431cb14e0a0d242c4d8a7774967d63d"
+    },
+    {
+      "id": "tere-jaisa-kaun-hai",
+      "title": "Tere Jaisa Kaun Hai",
+      "romanTitle": "तेरे जैसा कौन है",
+      "normalizedTitles": [
+        "tere jaisa kaun hai",
+        "तेरे जैसा कौन है"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "hindi/tere-jaisa-kaun-hai.cho",
+      "url": "/songs/hindi/tere-jaisa-kaun-hai.cho",
+      "version": 1,
+      "checksum": "8959aa90919fd3a6bacf5477d04199f814006b44d7876c902263b1ed603b2027"
+    },
+    {
+      "id": "tere-lahu-ke-wasile",
+      "title": "Tere Lahu Ke Wasile",
+      "romanTitle": "तेरे लहू के वसीले",
+      "normalizedTitles": [
+        "tere lahu ke wasile",
+        "तेरे लहू के वसीले"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "hindi/tere-lahu-ke-wasile.cho",
+      "url": "/songs/hindi/tere-lahu-ke-wasile.cho",
+      "version": 1,
+      "checksum": "3fc5fbd3dd485b235083dd0bdc2aa8e8a00702a7f1c1bf77f4cbdf682c9d3eec"
+    },
+    {
+      "id": "tere-naam-ke-liye-jiye-hum",
+      "title": "Tere Naam Ke Liye Jiye Hum",
+      "normalizedTitles": [
+        "tere naam ke liye jiye hum"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "hindi/tere-naam-ke-liye-jiye-hum.cho",
+      "url": "/songs/hindi/tere-naam-ke-liye-jiye-hum.cho",
+      "version": 1,
+      "checksum": "491a37790aa9fc32db1412711149c323e545d0bf8a246c369c49b988a0dfb0c7"
+    },
+    {
+      "id": "tere-pass-aata-hu",
+      "title": "Tere Pass Aata Hu",
+      "normalizedTitles": [
+        "tere pass aata hu"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "hindi/tere-pass-aata-hu.cho",
+      "url": "/songs/hindi/tere-pass-aata-hu.cho",
+      "version": 1,
+      "checksum": "9b484b51f049ab142f16a800027629c43116d45b8d93a3ff5aca7c5cbba7a833"
+    },
+    {
+      "id": "tere-sharan-me-aaya-hoon",
+      "title": "Tere Sharan Me Aaya Hoon",
+      "romanTitle": "तेरे शरण में आया हूँ",
+      "normalizedTitles": [
+        "tere sharan me aaya hoon",
+        "तेरे शरण में आया हूँ"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/tere-sharan-me-aaya-hoon.cho",
+      "url": "/songs/hindi/tere-sharan-me-aaya-hoon.cho",
+      "version": 1,
+      "checksum": "dbcede3b266a26018d26cff35a0623b6736838293b6d18c0d292436373971bf7"
+    },
+    {
+      "id": "teri-mahima-ke-badal",
+      "title": "Teri Mahima Ke Badal",
+      "romanTitle": "तेरी महिमा के बादल",
+      "normalizedTitles": [
+        "teri mahima ke badal",
+        "तेरी महिमा के बादल"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "A",
+      "filePath": "hindi/teri-mahima-ke-badal.cho",
+      "url": "/songs/hindi/teri-mahima-ke-badal.cho",
+      "version": 1,
+      "checksum": "6f8d53640a8e46083b980bf116aea5d0356d89575339d3dbc255e07d5cfb5a52"
+    },
+    {
+      "id": "teri-marzi",
+      "title": "Teri Marzi",
+      "romanTitle": "तेरी मर्ज़ी",
+      "normalizedTitles": [
+        "teri marzi",
+        "तेरी मर्ज़ी"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "B",
+      "filePath": "hindi/teri-marzi.cho",
+      "url": "/songs/hindi/teri-marzi.cho",
+      "version": 1,
+      "checksum": "deed536bc5d53f3be855a5dc109052014e87a42d3b2bb5b46ccb21b7229c56d0"
+    },
+    {
+      "id": "teri-panha-mein",
+      "title": "Teri Panha Mein",
+      "romanTitle": "तेरी पनाह में",
+      "normalizedTitles": [
+        "teri panha mein",
+        "तेरी पनाह में"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "hindi/teri-panha-mein.cho",
+      "url": "/songs/hindi/teri-panha-mein.cho",
+      "version": 1,
+      "checksum": "e87f17e82983e54a5aac4a47087f09e22839fd42a6bb3be2533d0dfeaaf413b5"
+    },
+    {
+      "id": "teri-stuti-prashansa-ho",
+      "title": "Teri stuti prashansa ho",
+      "normalizedTitles": [
+        "teri stuti prashansa ho"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "hindi/teri-stuti-prashansa-ho.cho",
+      "url": "/songs/hindi/teri-stuti-prashansa-ho.cho",
+      "version": 1,
+      "checksum": "a45be1f9e4a81155814669c1191d628b0a7019b883c99e5dd305fcb406983a9c"
+    },
+    {
+      "id": "tu-baahon-mein-sambhaalta",
+      "title": "Tu Baahon Mein Sambhaalta",
+      "romanTitle": "तू बाहों में संभालता",
+      "normalizedTitles": [
+        "tu baahon mein sambhaalta",
+        "तू बाहों में संभालता"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "hindi/tu-baahon-mein-sambhaalta.cho",
+      "url": "/songs/hindi/tu-baahon-mein-sambhaalta.cho",
+      "version": 1,
+      "checksum": "2411ba5fcd2205ff991a8f8147d14a348ba7209574370684a06517fc0e05d30a"
+    },
+    {
+      "id": "tu-hi-hai-mera",
+      "title": "Tu Hi Hai Mera",
+      "romanTitle": "तू ही है मेरा",
+      "normalizedTitles": [
+        "tu hi hai mera",
+        "तू ही है मेरा"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "hindi/tu-hi-hai-mera.cho",
+      "url": "/songs/hindi/tu-hi-hai-mera.cho",
+      "version": 1,
+      "checksum": "482b00c185711555fd069cf162a9de6f003b9c6218481624df30bdaa45d384a6"
+    },
+    {
+      "id": "tu-hi-khuda-hai",
+      "title": "Tu Hi Khuda Hai",
+      "romanTitle": "तू ही खुदा है",
+      "normalizedTitles": [
+        "tu hi khuda hai",
+        "तू ही खुदा है"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "E",
+      "filePath": "hindi/tu-hi-khuda-hai.cho",
+      "url": "/songs/hindi/tu-hi-khuda-hai.cho",
+      "version": 1,
+      "checksum": "efb7a63d233cfbe439a537eee0bbac28eccf79559a75d46506ab6b9408c05f67"
+    },
+    {
+      "id": "tu-hi-marg-hai",
+      "title": "Tu Hi Marg Hai",
+      "normalizedTitles": [
+        "tu hi marg hai"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Am",
+      "filePath": "hindi/tu-hi-marg-hai.cho",
+      "url": "/songs/hindi/tu-hi-marg-hai.cho",
+      "version": 1,
+      "checksum": "ba5449c08d0800bcca2e61f35e0549414fbf4ebf69fd6201d95ec91b1eb44611"
+    },
+    {
+      "id": "tu-hi-rab-hai",
+      "title": "Tu Hi Rab Hai",
+      "romanTitle": "तू ही रब है",
+      "normalizedTitles": [
+        "tu hi rab hai",
+        "तू ही रब है"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "D",
+      "filePath": "hindi/tu-hi-rab-hai.cho",
+      "url": "/songs/hindi/tu-hi-rab-hai.cho",
+      "version": 1,
+      "checksum": "4cf877a0b9a0067732f3656a7a07d98988ac5278586c7338fceacb33215f8345"
+    },
+    {
+      "id": "tu-hi-yogya-hai",
+      "title": "Tu Hi Yogya Hai",
+      "romanTitle": "तू ही योग्य है",
+      "normalizedTitles": [
+        "tu hi yogya hai",
+        "तू ही योग्य है"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "A",
+      "filePath": "hindi/tu-hi-yogya-hai.cho",
+      "url": "/songs/hindi/tu-hi-yogya-hai.cho",
+      "version": 1,
+      "checksum": "b60e913faba284c1cd8a7808f73a71e99de24daaf9cdaf0c74f7ee0a25d213db"
+    },
+    {
+      "id": "tu-kabhi-na-chode-mujhko",
+      "title": "Tu Kabhi Na Chode Mujhko",
+      "romanTitle": "तू कभी ना छोड़े मुझको",
+      "normalizedTitles": [
+        "tu kabhi na chode mujhko",
+        "तू कभी ना छोड़े मुझको"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "B",
+      "filePath": "hindi/tu-kabhi-na-chode-mujhko.cho",
+      "url": "/songs/hindi/tu-kabhi-na-chode-mujhko.cho",
+      "version": 1,
+      "checksum": "73ae0d1efc52b2270d187ded66affd3c833172356000d55c81118fa8ef2e7b69"
+    },
+    {
+      "id": "tu-mera-bal-hai-prabhu",
+      "title": "Tu Mera Bal Hai Prabhu",
+      "romanTitle": "तू मेरा बल है प्रभु",
+      "normalizedTitles": [
+        "tu mera bal hai prabhu",
+        "तू मेरा बल है प्रभु"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Eb",
+      "filePath": "hindi/tu-mera-bal-hai-prabhu.cho",
+      "url": "/songs/hindi/tu-mera-bal-hai-prabhu.cho",
+      "version": 1,
+      "checksum": "26823834e12404001b04fc8d43b4368997a343b42ca684aea58dcbfc5b021b3c"
+    },
+    {
+      "id": "tu-mera-raaja-tu-mera-raaja",
+      "title": "Tu Mera Raaja",
+      "romanTitle": "तू मेरा राजा",
+      "normalizedTitles": [
+        "tu mera raaja",
+        "तू मेरा राजा"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "C",
+      "filePath": "hindi/tu-mera-raaja-tu-mera-raaja.cho",
+      "url": "/songs/hindi/tu-mera-raaja-tu-mera-raaja.cho",
+      "version": 1,
+      "checksum": "7dc55347aff8c3a029cc28fa6f412168d9ac27aa98c2efb3739ffd0e35438e7a"
+    },
+    {
+      "id": "tu-mujhe-kheench-le",
+      "title": "Tu Mujhe Kheench Le",
+      "romanTitle": "तू मुझे खींच ले",
+      "normalizedTitles": [
+        "tu mujhe kheench le",
+        "तू मुझे खींच ले"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "C#m",
+      "filePath": "hindi/tu-mujhe-kheench-le.cho",
+      "url": "/songs/hindi/tu-mujhe-kheench-le.cho",
+      "version": 1,
+      "checksum": "35d5b656909a2d8abe49be02032bb0248766f99560e70d092d52319b8b5c21ab"
+    },
+    {
+      "id": "tu-pavitra-karte-hai-tujhko-sajda",
+      "title": "Tu Pavitra",
+      "romanTitle": "तू पवित्र",
+      "normalizedTitles": [
+        "tu pavitra",
+        "तू पवित्र"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Em",
+      "filePath": "hindi/tu-pavitra-karte-hai-tujhko-sajda.cho",
+      "url": "/songs/hindi/tu-pavitra-karte-hai-tujhko-sajda.cho",
+      "version": 1,
+      "checksum": "553de565ea1a35b8bb2f666f958f2fb8d36b6786136117e62104d4bb91103830"
+    },
+    {
+      "id": "tu-pavitra-pavitra-hai",
+      "title": "Tu Pavitra Pavitra Hai",
+      "romanTitle": "तू पवित्र पवित्र है",
+      "normalizedTitles": [
+        "tu pavitra pavitra hai",
+        "तू पवित्र पवित्र है"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Em",
+      "filePath": "hindi/tu-pavitra-pavitra-hai.cho",
+      "url": "/songs/hindi/tu-pavitra-pavitra-hai.cho",
+      "version": 1,
+      "checksum": "66b2b94e3d6ef4101427b0ca0cad50ae9c8a36924910d1ac324664f1bade58b9"
+    },
+    {
+      "id": "tu-pyar-ka-sagar",
+      "title": "Tu Pyar Ka Sagar",
+      "normalizedTitles": [
+        "tu pyar ka sagar"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "hindi/tu-pyar-ka-sagar.cho",
+      "url": "/songs/hindi/tu-pyar-ka-sagar.cho",
+      "version": 1,
+      "checksum": "4525ebbe9a526b1db9aefc29b2eec9578cf4be14f01a59f917ac22d01c16ef19"
+    },
+    {
+      "id": "tu-raj-kare",
+      "title": "Tu Raj Kare",
+      "romanTitle": "तू राज करे",
+      "normalizedTitles": [
+        "tu raj kare",
+        "तू राज करे"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "B",
+      "filePath": "hindi/tu-raj-kare.cho",
+      "url": "/songs/hindi/tu-raj-kare.cho",
+      "version": 1,
+      "checksum": "57460978ac13dd8bdd3f2ccf9317a4fc30b22fd9183e0da94f32e752d3f85ec9"
+    },
+    {
+      "id": "tumsa-koi-nahi",
+      "title": "Tumsa Koi Nahi",
+      "normalizedTitles": [
+        "tumsa koi nahi"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "B",
+      "filePath": "hindi/tumsa-koi-nahi.cho",
+      "url": "/songs/hindi/tumsa-koi-nahi.cho",
+      "version": 1,
+      "checksum": "0362730d344e166ff78b67603e57087f8b437f92fdec20ba0c02a1f4fcf88de8"
+    },
+    {
+      "id": "tumsa-yeshua",
+      "title": "Tumsa",
+      "romanTitle": "तुमसा",
+      "normalizedTitles": [
+        "tumsa",
+        "तुमसा"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "hindi/tumsa-yeshua.cho",
+      "url": "/songs/hindi/tumsa-yeshua.cho",
+      "version": 1,
+      "checksum": "f6aa3b39d281dff350ef9e635ce4562e247b5798eee825e38d9bf716a8afe0c8"
+    },
+    {
+      "id": "utar-aa-ae-rohe-paak",
+      "title": "Utar Aa Ae Rohe Paak",
+      "romanTitle": "उतर आ ऐ रूहे पाक",
+      "normalizedTitles": [
+        "utar aa ae rohe paak",
+        "उतर आ ऐ रूहे पाक"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Em",
+      "filePath": "hindi/utar-aa-ae-rohe-paak.cho",
+      "url": "/songs/hindi/utar-aa-ae-rohe-paak.cho",
+      "version": 1,
+      "checksum": "6902e0aaa2906f1fbd6243ec771e1a6a851f41cda2376ac8097ccddd9b1ae78c"
+    },
+    {
+      "id": "uthate-hain-tera-naam",
+      "title": "Uthate Hain Tera Naam",
+      "romanTitle": "उठाते हैं तेरा नाम",
+      "normalizedTitles": [
+        "uthate hain tera naam",
+        "उठाते हैं तेरा नाम"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Em",
+      "filePath": "hindi/uthate-hain-tera-naam.cho",
+      "url": "/songs/hindi/uthate-hain-tera-naam.cho",
+      "version": 1,
+      "checksum": "3de3495c7b0972f331eacf2697b219ec1778a268aabe93e9f1cf396fc230a6a7"
+    },
+    {
+      "id": "utho-jawano-tum",
+      "title": "Utho Jawano Tum",
+      "romanTitle": "उठो जवानों तुम",
+      "normalizedTitles": [
+        "utho jawano tum",
+        "उठो जवानों तुम"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "A",
+      "filePath": "hindi/utho-jawano-tum.cho",
+      "url": "/songs/hindi/utho-jawano-tum.cho",
+      "version": 1,
+      "checksum": "0af89f169355e6ff1dea9724f68118911795c3a96845b59a84a7c2f4b6f624bc"
+    },
+    {
+      "id": "vijay-hua-yeshu-mera-vijay-hua",
+      "title": "Vijay Hua Yeshu Mera Vijay Hua",
+      "normalizedTitles": [
+        "vijay hua yeshu mera vijay hua"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "D",
+      "filePath": "hindi/vijay-hua-yeshu-mera-vijay-hua.cho",
+      "url": "/songs/hindi/vijay-hua-yeshu-mera-vijay-hua.cho",
+      "version": 1,
+      "checksum": "8453e47370382d0867ab9ff38ac0697b7099e79f70859353881a38f3d14d9492"
+    },
+    {
+      "id": "vijeta",
+      "title": "Vijeta",
+      "romanTitle": "विजेता",
+      "normalizedTitles": [
+        "vijeta",
+        "विजेता"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "Em",
+      "filePath": "hindi/vijeta.cho",
+      "url": "/songs/hindi/vijeta.cho",
+      "version": 1,
+      "checksum": "0268b59db5bba4f6201b4db81192580007ac6034c6791a235b6fa8a7d8235159"
+    },
+    {
+      "id": "wafadar",
+      "title": "Wafadar",
+      "romanTitle": "वफ़ादार",
+      "normalizedTitles": [
+        "wafadar",
+        "वफ़ादार"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "hindi/wafadar.cho",
+      "url": "/songs/hindi/wafadar.cho",
+      "version": 1,
+      "checksum": "f4208ea825a17b46d58f13c612f4673fff007a4d718c77b1d89a6c3a845d7dc0"
+    },
+    {
+      "id": "yahovah-ashish-de",
+      "title": "Yahovah Ashish De (The Blessing)",
+      "romanTitle": "यहोवा आशीष दे",
+      "normalizedTitles": [
+        "yahovah ashish de (the blessing)",
+        "यहोवा आशीष दे"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Db",
+      "filePath": "hindi/yahovah-ashish-de.cho",
+      "url": "/songs/hindi/yahovah-ashish-de.cho",
+      "version": 1,
+      "checksum": "9e73827aafd61267fae3faffbe929e5e4f90d2203d3727d00b95d1d8011facc5"
+    },
+    {
+      "id": "yahowah-charwaha-mera",
+      "title": "Yahowah Charwaha Mera",
+      "romanTitle": "यहोवा चरवाहा मेरा",
+      "normalizedTitles": [
+        "yahowah charwaha mera",
+        "यहोवा चरवाहा मेरा"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/yahowah-charwaha-mera.cho",
+      "url": "/songs/hindi/yahowah-charwaha-mera.cho",
+      "version": 1,
+      "checksum": "5c8a8d97ed3b461a50ab97feac84f4e26f31dc25ed5c7ddb3867173e5571c334"
+    },
+    {
+      "id": "ye-kaisa-pyaar-hai-tera",
+      "title": "Ye Kaisa Pyaar Hai Tera",
+      "normalizedTitles": [
+        "ye kaisa pyaar hai tera"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Bm",
+      "filePath": "hindi/ye-kaisa-pyaar-hai-tera.cho",
+      "url": "/songs/hindi/ye-kaisa-pyaar-hai-tera.cho",
+      "version": 1,
+      "checksum": "aa29780eb7c180b2c06b96dbf5d8692eabf7dbd19c3a6dcce7503f073f63be7b"
+    },
+    {
+      "id": "yeshu-aa-ashley-joseph",
+      "title": "Yeshu Aa (Ashley Joseph)",
+      "romanTitle": "यीशु आ",
+      "normalizedTitles": [
+        "yeshu aa (ashley joseph)",
+        "यीशु आ"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/yeshu-aa-ashley-joseph.cho",
+      "url": "/songs/hindi/yeshu-aa-ashley-joseph.cho",
+      "version": 1,
+      "checksum": "8f57dc094f5cd7647c50eed7729f5e892b512dd9c673446c41f441d04764bee0"
+    },
+    {
+      "id": "yeshu-bula-raha",
+      "title": "Yeshu Bula Raha",
+      "romanTitle": "यीशु बुला रहा",
+      "normalizedTitles": [
+        "yeshu bula raha",
+        "यीशु बुला रहा"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/yeshu-bula-raha.cho",
+      "url": "/songs/hindi/yeshu-bula-raha.cho",
+      "version": 1,
+      "checksum": "7f98c6f4b58a649af21f2ef6c9c169e9abf3dbd10b09e2af314caff536bba566"
+    },
+    {
+      "id": "yeshu-hai-mera-dhanya-nischay",
+      "title": "Yeshu Hai Mera Dhanya Nischay",
+      "romanTitle": "यीशु है मेरा धन्य निश्चय",
+      "normalizedTitles": [
+        "yeshu hai mera dhanya nischay",
+        "यीशु है मेरा धन्य निश्चय"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "hindi/yeshu-hai-mera-dhanya-nischay.cho",
+      "url": "/songs/hindi/yeshu-hai-mera-dhanya-nischay.cho",
+      "version": 1,
+      "checksum": "f2c0c428d158a80cd5fd08a0c1c20f7e57aca7f2728d90015e79ce74fd6772a3"
+    },
+    {
+      "id": "yeshu-hai-sachcha-gadariya",
+      "title": "Yeshu Hai Sachcha Gadariya",
+      "normalizedTitles": [
+        "yeshu hai sachcha gadariya"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "E",
+      "filePath": "hindi/yeshu-hai-sachcha-gadariya.cho",
+      "url": "/songs/hindi/yeshu-hai-sachcha-gadariya.cho",
+      "version": 1,
+      "checksum": "c40a70ebada7e7b21b12d8d2bac75b0765ee2306600452b126122d27218937fa"
+    },
+    {
+      "id": "yeshu-ka-darbaar",
+      "title": "Yeshu Ka Darbaar",
+      "normalizedTitles": [
+        "yeshu ka darbaar"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "E",
+      "filePath": "hindi/yeshu-ka-darbaar.cho",
+      "url": "/songs/hindi/yeshu-ka-darbaar.cho",
+      "version": 1,
+      "checksum": "699ad6450d98da05a0f680c2736d0643d7cca94583c07ec321a76fb8bcfa8da3"
+    },
+    {
+      "id": "yeshu-ke-charno-mein",
+      "title": "Yeshu Ke Charno Mein",
+      "romanTitle": "यीशु के चरणों में",
+      "normalizedTitles": [
+        "yeshu ke charno mein",
+        "यीशु के चरणों में"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "hindi/yeshu-ke-charno-mein.cho",
+      "url": "/songs/hindi/yeshu-ke-charno-mein.cho",
+      "version": 1,
+      "checksum": "97ce57513a8dde538d112e0d4281dbd858851648c6c1d21fcee3ba5bbf8c01b5"
+    },
+    {
+      "id": "yeshu-ke-naam-se",
+      "title": "Yeshu Ke Naam Se",
+      "romanTitle": "यीशु के नाम से",
+      "normalizedTitles": [
+        "yeshu ke naam se",
+        "यीशु के नाम से"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "C",
+      "filePath": "hindi/yeshu-ke-naam-se.cho",
+      "url": "/songs/hindi/yeshu-ke-naam-se.cho",
+      "version": 1,
+      "checksum": "b886d2d6a3716342a423328960786805037b4fbe0c03e8ab7925329b18a7858e"
+    },
+    {
+      "id": "yeshu-masih-bharosa-mera",
+      "title": "Yesu Masih Bharosa Mera",
+      "romanTitle": "यीशु मसीह भरोसा मेरा",
+      "normalizedTitles": [
+        "yesu masih bharosa mera",
+        "यीशु मसीह भरोसा मेरा"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "A",
+      "filePath": "hindi/yeshu-masih-bharosa-mera.cho",
+      "url": "/songs/hindi/yeshu-masih-bharosa-mera.cho",
+      "version": 1,
+      "checksum": "eac448de44442582cb32be9698eeb18d38adcdd6588f5f590e80aade9238d573"
+    },
+    {
+      "id": "yeshu-masih-deta-khushi",
+      "title": "Yeshu Masih Deta Khushi",
+      "romanTitle": "यीशु मसीह देता खुशी",
+      "normalizedTitles": [
+        "yeshu masih deta khushi",
+        "यीशु मसीह देता खुशी"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/yeshu-masih-deta-khushi.cho",
+      "url": "/songs/hindi/yeshu-masih-deta-khushi.cho",
+      "version": 1,
+      "checksum": "c4a92add1cedf47771a6bcd1c8e1a8ba4a7fe89179f28deae2fa46a9e847f793"
+    },
+    {
+      "id": "yeshu-masih-tere-jaisa-koi-nahi",
+      "title": "Yeshu Masih Tere Jaisa Koi Nahi",
+      "romanTitle": "यीशु मसीह तेरे जैसा है कोई नहीं",
+      "normalizedTitles": [
+        "yeshu masih tere jaisa koi nahi",
+        "यीशु मसीह तेरे जैसा है कोई नहीं"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/yeshu-masih-tere-jaisa-koi-nahi.cho",
+      "url": "/songs/hindi/yeshu-masih-tere-jaisa-koi-nahi.cho",
+      "version": 1,
+      "checksum": "6b67bdac67dd774a4cf61c3765362defbad736c0095a1970ea8f3ba88febbf10"
+    },
+    {
+      "id": "yeshu-mera-raja",
+      "title": "Yeshu Mera Raja",
+      "romanTitle": "यीशु मेरा राजा",
+      "normalizedTitles": [
+        "yeshu mera raja",
+        "यीशु मेरा राजा"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Em",
+      "filePath": "hindi/yeshu-mera-raja.cho",
+      "url": "/songs/hindi/yeshu-mera-raja.cho",
+      "version": 1,
+      "checksum": "af3aeaa056c20d7ee76b37c984cbd1d9e528d20710a000b02712a163276d16dd"
+    },
+    {
+      "id": "yeshu-milgaya",
+      "title": "Yeshu Milgaya",
+      "romanTitle": "यीशु मिल गया",
+      "normalizedTitles": [
+        "yeshu milgaya",
+        "यीशु मिल गया"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "D",
+      "filePath": "hindi/yeshu-milgaya.cho",
+      "url": "/songs/hindi/yeshu-milgaya.cho",
+      "version": 1,
+      "checksum": "169ee57fd01e46299d3db2febda17ad97a9f4a54dea4f71fa1eb32df7a455244"
+    },
+    {
+      "id": "yeshu-ne-hame-chudaya-hai",
+      "title": "Yeshu Ne Hame Chudaya Hai",
+      "normalizedTitles": [
+        "yeshu ne hame chudaya hai"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/yeshu-ne-hame-chudaya-hai.cho",
+      "url": "/songs/hindi/yeshu-ne-hame-chudaya-hai.cho",
+      "version": 1,
+      "checksum": "a88343c8e53ac4faaf0f60ebf2b4e966ea401999c5dceffc274447faf3989baa"
+    },
+    {
+      "id": "yeshu-tera-naam-sabse-ooncha-hai",
+      "title": "Yeshu Tera Naam Sabse Ooncha Hai",
+      "romanTitle": "येशु तेरा नाम सबसे ऊँचा है",
+      "normalizedTitles": [
+        "yeshu tera naam sabse ooncha hai",
+        "येशु तेरा नाम सबसे ऊँचा है"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "A",
+      "filePath": "hindi/yeshu-tera-naam-sabse-ooncha-hai.cho",
+      "url": "/songs/hindi/yeshu-tera-naam-sabse-ooncha-hai.cho",
+      "version": 1,
+      "checksum": "8c9f50fe4ef6587bbe6474c1e6de6c0351a23e767fa2480d19c1a4be816c4a19"
+    },
+    {
+      "id": "yeshu-tera-naam",
+      "title": "Yeshu Tera Naam",
+      "romanTitle": "यीशु तेरा नाम",
+      "normalizedTitles": [
+        "yeshu tera naam",
+        "यीशु तेरा नाम"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "A",
+      "filePath": "hindi/yeshu-tera-naam.cho",
+      "url": "/songs/hindi/yeshu-tera-naam.cho",
+      "version": 1,
+      "checksum": "05ebaf05b5e8e61a6307365b3b552db04d9707c68a84f2059a6defdd538b34c6"
+    },
+    {
+      "id": "yeshu-tera-pyaar-kitna-mahaan",
+      "title": "Yeshu Tera Pyaar Kitna Mahaan",
+      "romanTitle": "येशु तेरा प्यार कितना महान",
+      "normalizedTitles": [
+        "yeshu tera pyaar kitna mahaan",
+        "येशु तेरा प्यार कितना महान"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "hindi/yeshu-tera-pyaar-kitna-mahaan.cho",
+      "url": "/songs/hindi/yeshu-tera-pyaar-kitna-mahaan.cho",
+      "version": 1,
+      "checksum": "2f8620c1f16a283aabe4ce51d81f2c83ba584110e294b6a3c13fa3152c8a09c6"
+    },
+    {
+      "id": "yeshu-tu-achha-hai",
+      "title": "Yeshu Tu Achha Hai",
+      "romanTitle": "यीशु तु अच्छा है",
+      "normalizedTitles": [
+        "yeshu tu achha hai",
+        "यीशु तु अच्छा है"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "F",
+      "filePath": "hindi/yeshu-tu-achha-hai.cho",
+      "url": "/songs/hindi/yeshu-tu-achha-hai.cho",
+      "version": 1,
+      "checksum": "545b539f8f9646cf2844f0f063db7fa28adec96d560abeb261a900f879214249"
+    },
+    {
+      "id": "yeshu-tu-hai-mahaan",
+      "title": "Yeshu Tu Hai Mahaan",
+      "romanTitle": "यीशु तू है महान",
+      "normalizedTitles": [
+        "yeshu tu hai mahaan",
+        "यीशु तू है महान"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "C",
+      "filePath": "hindi/yeshu-tu-hai-mahaan.cho",
+      "url": "/songs/hindi/yeshu-tu-hai-mahaan.cho",
+      "version": 1,
+      "checksum": "7fe3f8e287a970dfa08e307d162f0084f237a488696aa4c08eb86287939d30cb"
+    },
+    {
+      "id": "yeshua-rajadhi-raaja",
+      "title": "Yeshua Rajadhi Raaja",
+      "romanTitle": "येशुआ राजाधि राजा",
+      "normalizedTitles": [
+        "yeshua rajadhi raaja",
+        "येशुआ राजाधि राजा"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "hindi/yeshua-rajadhi-raaja.cho",
+      "url": "/songs/hindi/yeshua-rajadhi-raaja.cho",
+      "version": 1,
+      "checksum": "69f94a058144a97527d08ad07c8e04f83664078e6be39be865bbbedc77e00ea2"
+    },
+    {
+      "id": "yeshuji-yeshuji",
+      "title": "Yeshuji Yeshuji",
+      "romanTitle": "यीशुजी यीशुजी",
+      "normalizedTitles": [
+        "yeshuji yeshuji",
+        "यीशुजी यीशुजी"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "hindi/yeshuji-yeshuji.cho",
+      "url": "/songs/hindi/yeshuji-yeshuji.cho",
+      "version": 1,
+      "checksum": "cd1510e5dd87f22ffc46c0b27ff3f8920c368e50afa22abce6485f1389856a0b"
+    },
+    {
+      "id": "yesu-ki-jai",
+      "title": "Yesu Ki Jai",
+      "romanTitle": "येशु की जय",
+      "normalizedTitles": [
+        "yesu ki jai",
+        "येशु की जय"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/yesu-ki-jai.cho",
+      "url": "/songs/hindi/yesu-ki-jai.cho",
+      "version": 1,
+      "checksum": "d406291caf7b512a85acefa4ac47b24d4bedcddfe69f52687a0c1c4910b2bcb9"
+    },
+    {
+      "id": "yishu-tu-mera-raaja-hai",
+      "title": "Yishu Tu Mera Raaja Hai",
+      "romanTitle": "यीशु तू मेरा राजा है",
+      "normalizedTitles": [
+        "yishu tu mera raaja hai",
+        "यीशु तू मेरा राजा है"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "hindi/yishu-tu-mera-raaja-hai.cho",
+      "url": "/songs/hindi/yishu-tu-mera-raaja-hai.cho",
+      "version": 1,
+      "checksum": "cd3d51c79ecf39adfae3eaefb0b9ccf99202f38ec9e9903bdf5091e7747b746c"
+    },
+    {
+      "id": "zinda-khuda",
+      "title": "Zinda Khuda",
+      "normalizedTitles": [
+        "zinda khuda"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Em",
+      "filePath": "hindi/zinda-khuda.cho",
+      "url": "/songs/hindi/zinda-khuda.cho",
+      "version": 1,
+      "checksum": "2ad0ec2f0336e9c2915237ee1c740ea74eeab6c4efca14184ca2654057b8dbda"
+    },
+    {
+      "id": "zindagi-tere-naam",
+      "title": "Zindagi Tere Naam",
+      "romanTitle": "ज़िन्दगी तेरे नाम",
+      "normalizedTitles": [
+        "zindagi tere naam",
+        "ज़िन्दगी तेरे नाम"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "hindi/zindagi-tere-naam.cho",
+      "url": "/songs/hindi/zindagi-tere-naam.cho",
+      "version": 1,
+      "checksum": "095a38887a7fa140d8931f737ae8ef1a3c176106747cd4a04bc684743f69dd53"
+    },
+    {
+      "id": "10000-reasons",
+      "title": "10,000 Reasons (Bless the Lord)",
+      "normalizedTitles": [
+        "10,000 reasons (bless the lord)"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/10000-reasons.cho",
+      "url": "/songs/english/10000-reasons.cho",
+      "version": 1,
+      "checksum": "50cb451a309c7ad476117cb5190227a3c673068f30e59ecd6254b2a9ed485028"
+    },
+    {
+      "id": "a-mighty-fortress-is-our-god",
+      "title": "A Mighty Fortress Is Our God",
+      "normalizedTitles": [
+        "a mighty fortress is our god"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/a-mighty-fortress-is-our-god.cho",
+      "url": "/songs/english/a-mighty-fortress-is-our-god.cho",
+      "version": 1,
+      "checksum": "ce6e44993eb43f2df82922b74b441b92a0bfe9a56ec063d6a89eec1120cf4262"
+    },
+    {
+      "id": "above-all",
+      "title": "Above All",
+      "normalizedTitles": [
+        "above all"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/above-all.cho",
+      "url": "/songs/english/above-all.cho",
+      "version": 1,
+      "checksum": "7858a6d40b0e04f9302067a0bd51b24f5879b51ef996ed8621a52a22d8a34d7b"
+    },
+    {
+      "id": "amazing-grace-my-chains-are-gone",
+      "title": "Amazing Grace (My Chains Are Gone)",
+      "normalizedTitles": [
+        "amazing grace (my chains are gone)"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/amazing-grace-my-chains-are-gone.cho",
+      "url": "/songs/english/amazing-grace-my-chains-are-gone.cho",
+      "version": 1,
+      "checksum": "77734b97b18a1b5e74af32a1306990da64e1aea79748ac47e729f23ddf7e7bcb"
+    },
+    {
+      "id": "amazing-grace",
+      "title": "Amazing Grace",
+      "normalizedTitles": [
+        "amazing grace"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/amazing-grace.cho",
+      "url": "/songs/english/amazing-grace.cho",
+      "version": 1,
+      "checksum": "1a56917cfc8cac28fd66e42aaaf43cbf377f65881db81aeb779c9bd8b5f577aa"
+    },
+    {
+      "id": "as-the-deer",
+      "title": "As The Deer",
+      "normalizedTitles": [
+        "as the deer"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "english/as-the-deer.cho",
+      "url": "/songs/english/as-the-deer.cho",
+      "version": 1,
+      "checksum": "c2f234cb0a277fcf0b5199c9ad33c5c593fba4110d3043693f2f4bc5fbce13f4"
+    },
+    {
+      "id": "at-the-cross-love-ran-red",
+      "title": "At the Cross (Love Ran Red)",
+      "normalizedTitles": [
+        "at the cross (love ran red)"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/at-the-cross-love-ran-red.cho",
+      "url": "/songs/english/at-the-cross-love-ran-red.cho",
+      "version": 1,
+      "checksum": "97ff9816713bf22cde58d8d8d70a9b84347182e8066c358abab33880bf9f7aad"
+    },
+    {
+      "id": "battle-belongs",
+      "title": "Battle Belongs",
+      "normalizedTitles": [
+        "battle belongs"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "C",
+      "filePath": "english/battle-belongs.cho",
+      "url": "/songs/english/battle-belongs.cho",
+      "version": 1,
+      "checksum": "a5a5019c8a7249b381950eaf5df37dfa79985e3e21b789d8c7acfd58bb3c1f6a"
+    },
+    {
+      "id": "be-thou-my-vision",
+      "title": "Be Thou My Vision",
+      "normalizedTitles": [
+        "be thou my vision"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "english/be-thou-my-vision.cho",
+      "url": "/songs/english/be-thou-my-vision.cho",
+      "version": 1,
+      "checksum": "b6f8437c67769f6209712ee46061a66c279b86ca9d1c50593f7c0bd6369446e0"
+    },
+    {
+      "id": "be-unto-your-name",
+      "title": "Be Unto Your Name",
+      "normalizedTitles": [
+        "be unto your name"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/be-unto-your-name.cho",
+      "url": "/songs/english/be-unto-your-name.cho",
+      "version": 1,
+      "checksum": "935b5c614fc44dc9ffe719f3fbb654c4c9712a2f6535f0b1c96aff9ac738f9cd"
+    },
+    {
+      "id": "because-he-lives",
+      "title": "Because He Lives",
+      "normalizedTitles": [
+        "because he lives"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/because-he-lives.cho",
+      "url": "/songs/english/because-he-lives.cho",
+      "version": 1,
+      "checksum": "fc8efb6985405b0feb161da7056eac64297c453e7847bb87cf7dc15d94d86f41"
+    },
+    {
+      "id": "before-the-throne-of-god-above",
+      "title": "Before The Throne Of God Above",
+      "normalizedTitles": [
+        "before the throne of god above"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/before-the-throne-of-god-above.cho",
+      "url": "/songs/english/before-the-throne-of-god-above.cho",
+      "version": 1,
+      "checksum": "5ac0de4f2dad4891890bed8982b3b1cc8ca962a575f87e2fac8571872b4c6082"
+    },
+    {
+      "id": "blessed-assurance",
+      "title": "Blessed Assurance",
+      "normalizedTitles": [
+        "blessed assurance"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "english/blessed-assurance.cho",
+      "url": "/songs/english/blessed-assurance.cho",
+      "version": 1,
+      "checksum": "bf46430fe2cb1e8467c7115289fcc5e9e948a819a67365464ca896d27c67f865"
+    },
+    {
+      "id": "blessed-be-your-name",
+      "title": "Blessed Be Your Name",
+      "normalizedTitles": [
+        "blessed be your name"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "english/blessed-be-your-name.cho",
+      "url": "/songs/english/blessed-be-your-name.cho",
+      "version": 1,
+      "checksum": "9521df4f8b4fafa63a10092c7ba2cea3e80f0e7744962e9c0359840da75453b5"
+    },
+    {
+      "id": "break-every-chain",
+      "title": "Break Every Chain",
+      "normalizedTitles": [
+        "break every chain"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "Em",
+      "filePath": "english/break-every-chain.cho",
+      "url": "/songs/english/break-every-chain.cho",
+      "version": 1,
+      "checksum": "4bc671d96de3011e5e5f36e5a54d756efd016c83c5a0d954878b31339f9a3b0a"
+    },
+    {
+      "id": "broken-vessels",
+      "title": "Broken Vessels (Amazing Grace)",
+      "normalizedTitles": [
+        "broken vessels (amazing grace)"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/broken-vessels.cho",
+      "url": "/songs/english/broken-vessels.cho",
+      "version": 1,
+      "checksum": "8eefda9d33a821d49bd724b8b764d1545de7c56aef0c996201710899dacb3fd7"
+    },
+    {
+      "id": "build-my-life",
+      "title": "Build My Life",
+      "normalizedTitles": [
+        "build my life"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/build-my-life.cho",
+      "url": "/songs/english/build-my-life.cho",
+      "version": 1,
+      "checksum": "5dc9c83bfa8390eeeb9fe9577b37b9ad3793e701fbb661be7cf78093044b74a2"
+    },
+    {
+      "id": "christ-is-enough",
+      "title": "Christ Is Enough",
+      "normalizedTitles": [
+        "christ is enough"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/christ-is-enough.cho",
+      "url": "/songs/english/christ-is-enough.cho",
+      "version": 1,
+      "checksum": "a2f0268d4e3057d267c82ed3ee6269dbb1bf24508c981bb08c700c467eb562a7"
+    },
+    {
+      "id": "cornerstone",
+      "title": "Cornerstone",
+      "normalizedTitles": [
+        "cornerstone"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/cornerstone.cho",
+      "url": "/songs/english/cornerstone.cho",
+      "version": 1,
+      "checksum": "04c2337ecdb845a6a8293a0dd7589d52d71773e69a98cb29c2943b3aa199b6f3"
+    },
+    {
+      "id": "crown-him-with-many-crowns",
+      "title": "Crown Him With Many Crowns",
+      "normalizedTitles": [
+        "crown him with many crowns"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "C",
+      "filePath": "english/crown-him-with-many-crowns.cho",
+      "url": "/songs/english/crown-him-with-many-crowns.cho",
+      "version": 1,
+      "checksum": "a2ca95e8bad4247e2b8e7c2448bff46e21b62d46113b2aceaf5a2130e698a2aa"
+    },
+    {
+      "id": "days-of-elijah",
+      "title": "Days of Elijah",
+      "normalizedTitles": [
+        "days of elijah"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "english/days-of-elijah.cho",
+      "url": "/songs/english/days-of-elijah.cho",
+      "version": 1,
+      "checksum": "728f5281d7cd81104f95c48513a6d4ba635b05612f5a9c93ce74386482725218"
+    },
+    {
+      "id": "draw-me-close",
+      "title": "Draw Me Close",
+      "normalizedTitles": [
+        "draw me close"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/draw-me-close.cho",
+      "url": "/songs/english/draw-me-close.cho",
+      "version": 1,
+      "checksum": "df0209a898e12cde39464f82db9c12a4016e095477b42779865c03383ec74794"
+    },
+    {
+      "id": "egypt",
+      "title": "Egypt",
+      "normalizedTitles": [
+        "egypt"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "english/egypt.cho",
+      "url": "/songs/english/egypt.cho",
+      "version": 1,
+      "checksum": "035a4019ca5b9ee1e78b8583dced935f7a3257bed17a01a5e17c8699e1b2e49b"
+    },
+    {
+      "id": "firm-foundation",
+      "title": "Firm Foundation (He Won't)",
+      "normalizedTitles": [
+        "firm foundation (he won't)"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/firm-foundation.cho",
+      "url": "/songs/english/firm-foundation.cho",
+      "version": 1,
+      "checksum": "b629fb59ed5d0f5873d7074c349cabdc6bb15d460cb274f3e8a202136355a164"
+    },
+    {
+      "id": "forever-kari-jobe",
+      "title": "Forever (We Sing Hallelujah)",
+      "normalizedTitles": [
+        "forever (we sing hallelujah)"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/forever-kari-jobe.cho",
+      "url": "/songs/english/forever-kari-jobe.cho",
+      "version": 1,
+      "checksum": "2aa3dd874bf25733f687136872103fd948984e6d8542ff328884abc29d8a8e04"
+    },
+    {
+      "id": "forever-reign",
+      "title": "Forever Reign",
+      "normalizedTitles": [
+        "forever reign"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/forever-reign.cho",
+      "url": "/songs/english/forever-reign.cho",
+      "version": 1,
+      "checksum": "79598be000eccd7f93cc37dbcd831419163158cccad576a595e47dd8b3b27778"
+    },
+    {
+      "id": "forever",
+      "title": "Forever",
+      "normalizedTitles": [
+        "forever"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "english/forever.cho",
+      "url": "/songs/english/forever.cho",
+      "version": 1,
+      "checksum": "434ce5ed914fca5cb9fae8ca1176e930cc360f904731828e551890b3feb82d3f"
+    },
+    {
+      "id": "from-the-inside-out",
+      "title": "From The Inside Out",
+      "normalizedTitles": [
+        "from the inside out"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/from-the-inside-out.cho",
+      "url": "/songs/english/from-the-inside-out.cho",
+      "version": 1,
+      "checksum": "3a4521a4cd7a7ff79a1273e47e5c4a21c89497b1d176885414a58e8425257feb"
+    },
+    {
+      "id": "give-thanks",
+      "title": "Give Thanks",
+      "normalizedTitles": [
+        "give thanks"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "F",
+      "filePath": "english/give-thanks.cho",
+      "url": "/songs/english/give-thanks.cho",
+      "version": 1,
+      "checksum": "11fcc34f0376d33eb9e59fd6135c2349c02fee49e621d4e1371f05eb6086675f"
+    },
+    {
+      "id": "god-will-make-a-way",
+      "title": "God Will Make A Way",
+      "normalizedTitles": [
+        "god will make a way"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/god-will-make-a-way.cho",
+      "url": "/songs/english/god-will-make-a-way.cho",
+      "version": 1,
+      "checksum": "238b74d0ec9213df3fc3b5c39f0690cb548ab648d9fc6502d9c4d0fcb04076b6"
+    },
+    {
+      "id": "good-good-father",
+      "title": "Good Good Father",
+      "normalizedTitles": [
+        "good good father"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "A",
+      "filePath": "english/good-good-father.cho",
+      "url": "/songs/english/good-good-father.cho",
+      "version": 1,
+      "checksum": "f3a37b4874222b30d03358969e20e36fc7d28183b00de24e6ede2668b4f295ae"
+    },
+    {
+      "id": "goodness-of-god",
+      "title": "Goodness of God",
+      "normalizedTitles": [
+        "goodness of god"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/goodness-of-god.cho",
+      "url": "/songs/english/goodness-of-god.cho",
+      "version": 1,
+      "checksum": "f47c026279455e954942e2f7fe43434c8665f5ffb7ecbec1f3c29bfc3a8c144e"
+    },
+    {
+      "id": "gratitude",
+      "title": "Gratitude",
+      "normalizedTitles": [
+        "gratitude"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/gratitude.cho",
+      "url": "/songs/english/gratitude.cho",
+      "version": 1,
+      "checksum": "59abf2d271c5dde4dc62d0cf9321bdecf7099c345a58b5afb7da4e4ffaa5398f"
+    },
+    {
+      "id": "graves-into-gardens",
+      "title": "Graves Into Gardens",
+      "normalizedTitles": [
+        "graves into gardens"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "english/graves-into-gardens.cho",
+      "url": "/songs/english/graves-into-gardens.cho",
+      "version": 1,
+      "checksum": "50bc4271f1c8985e9ce77e5ed61855d9fd7c182858bbddaa84972b20c6654497"
+    },
+    {
+      "id": "great-are-you-lord",
+      "title": "Great Are You Lord",
+      "normalizedTitles": [
+        "great are you lord"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/great-are-you-lord.cho",
+      "url": "/songs/english/great-are-you-lord.cho",
+      "version": 1,
+      "checksum": "5cc64517bee30bc3f039c353a311494dfb962384d38c26f25fbaa1bb3cf9b1a9"
+    },
+    {
+      "id": "great-is-thy-faithfulness",
+      "title": "Great Is Thy Faithfulness",
+      "normalizedTitles": [
+        "great is thy faithfulness"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/great-is-thy-faithfulness.cho",
+      "url": "/songs/english/great-is-thy-faithfulness.cho",
+      "version": 1,
+      "checksum": "d4ae749e672f39d6d0f4d3eb17472d2cc659700e3f52e60f6419afaa2f9b25de"
+    },
+    {
+      "id": "heart-of-worship",
+      "title": "The Heart of Worship",
+      "normalizedTitles": [
+        "the heart of worship"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "english/heart-of-worship.cho",
+      "url": "/songs/english/heart-of-worship.cho",
+      "version": 1,
+      "checksum": "7dcc22e3e231e3696b22795356e1f854d69c36037e71748f06618740e7913688"
+    },
+    {
+      "id": "here-i-am-to-worship",
+      "title": "Here I Am To Worship",
+      "normalizedTitles": [
+        "here i am to worship"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "english/here-i-am-to-worship.cho",
+      "url": "/songs/english/here-i-am-to-worship.cho",
+      "version": 1,
+      "checksum": "f1dce603eb716858e1a8a9378ac64a1e88bfc14394e2e4338adcc4b65145eab2"
+    },
+    {
+      "id": "holy-forever",
+      "title": "Holy Forever",
+      "normalizedTitles": [
+        "holy forever"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/holy-forever.cho",
+      "url": "/songs/english/holy-forever.cho",
+      "version": 1,
+      "checksum": "1a95079deb0769cb4626feeb0f6370679324991b7833c56c7427171fb6a40483"
+    },
+    {
+      "id": "holy-holy-holy",
+      "title": "Holy, Holy, Holy",
+      "normalizedTitles": [
+        "holy, holy, holy"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/holy-holy-holy.cho",
+      "url": "/songs/english/holy-holy-holy.cho",
+      "version": 1,
+      "checksum": "9d434f2f836864803216344517eb5319fca893d7a8ac22276227ede19ec0e981"
+    },
+    {
+      "id": "holy-spirit",
+      "title": "Holy Spirit",
+      "normalizedTitles": [
+        "holy spirit"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "A",
+      "filePath": "english/holy-spirit.cho",
+      "url": "/songs/english/holy-spirit.cho",
+      "version": 1,
+      "checksum": "372fbc9b98e62c28450dfc1ed9360252203c6d698c97bbf0c299f81a72ba33b4"
+    },
+    {
+      "id": "hosanna",
+      "title": "Hosanna",
+      "normalizedTitles": [
+        "hosanna"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "E",
+      "filePath": "english/hosanna.cho",
+      "url": "/songs/english/hosanna.cho",
+      "version": 1,
+      "checksum": "ea8c9fd3a2ee1c2c9be6d23e43323e0974462427a5350fce29dd4f230a381a7d"
+    },
+    {
+      "id": "house-of-the-lord",
+      "title": "House of the Lord",
+      "normalizedTitles": [
+        "house of the lord"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "english/house-of-the-lord.cho",
+      "url": "/songs/english/house-of-the-lord.cho",
+      "version": 1,
+      "checksum": "0f5447e9b88c991412ddd5aabe7c7439108d61d25c6c468dc221c2353cf24adc"
+    },
+    {
+      "id": "how-deep-the-fathers-love-for-us",
+      "title": "How Deep The Father's Love For Us",
+      "normalizedTitles": [
+        "how deep the father's love for us"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "english/how-deep-the-fathers-love-for-us.cho",
+      "url": "/songs/english/how-deep-the-fathers-love-for-us.cho",
+      "version": 1,
+      "checksum": "9dbcd88263136b2787fbb9e6e21b3509090125452434695528ac676d23d2f1dc"
+    },
+    {
+      "id": "how-great-is-our-god",
+      "title": "How Great Is Our God",
+      "normalizedTitles": [
+        "how great is our god"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "english/how-great-is-our-god.cho",
+      "url": "/songs/english/how-great-is-our-god.cho",
+      "version": 1,
+      "checksum": "7aeedf106306d18490b073bebb3f44f946755cbeb3a6aa09f4a873a230c81c2e"
+    },
+    {
+      "id": "how-great-thou-art",
+      "title": "How Great Thou Art",
+      "normalizedTitles": [
+        "how great thou art"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/how-great-thou-art.cho",
+      "url": "/songs/english/how-great-thou-art.cho",
+      "version": 1,
+      "checksum": "0dd7cefd194d236bdb0771dbd2bd99d568afa24f9e0da98767b0cca2dfbc521a"
+    },
+    {
+      "id": "how-he-loves",
+      "title": "How He Loves",
+      "normalizedTitles": [
+        "how he loves"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/how-he-loves.cho",
+      "url": "/songs/english/how-he-loves.cho",
+      "version": 1,
+      "checksum": "c4f0be937ab539a26ebf02ab7df901406a406b0c3ca03893255e2844d7fe0cc3"
+    },
+    {
+      "id": "i-exalt-thee",
+      "title": "I Exalt Thee",
+      "normalizedTitles": [
+        "i exalt thee"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/i-exalt-thee.cho",
+      "url": "/songs/english/i-exalt-thee.cho",
+      "version": 1,
+      "checksum": "8dc337f8b00ad6f32a8a31121ac0dfd44848231698d1e79bef49e472dbfb6d44"
+    },
+    {
+      "id": "i-love-you-lord",
+      "title": "I Love You Lord",
+      "normalizedTitles": [
+        "i love you lord"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/i-love-you-lord.cho",
+      "url": "/songs/english/i-love-you-lord.cho",
+      "version": 1,
+      "checksum": "46dd3fd7ef252ec4915fe5fcd14eb18e4914dd15833568662dab18fea7273da0"
+    },
+    {
+      "id": "i-speak-jesus",
+      "title": "I Speak Jesus",
+      "normalizedTitles": [
+        "i speak jesus"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "english/i-speak-jesus.cho",
+      "url": "/songs/english/i-speak-jesus.cho",
+      "version": 1,
+      "checksum": "46e4a4204a9ea731241392fff9245104c417a5091adb00b77467db31c8fc398b"
+    },
+    {
+      "id": "i-surrender-all",
+      "title": "I Surrender All",
+      "normalizedTitles": [
+        "i surrender all"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "english/i-surrender-all.cho",
+      "url": "/songs/english/i-surrender-all.cho",
+      "version": 1,
+      "checksum": "ef2a27f12a6ade901d102820b17fdcf7a37a29d2edf2298950331449a3d1fe24"
+    },
+    {
+      "id": "i-surrender",
+      "title": "I Surrender",
+      "normalizedTitles": [
+        "i surrender"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "F",
+      "filePath": "english/i-surrender.cho",
+      "url": "/songs/english/i-surrender.cho",
+      "version": 1,
+      "checksum": "998f4bf3459a82ac0b4bcf88a5856294f6218aced41bfe74d71f6c8c81341dbd"
+    },
+    {
+      "id": "in-christ-alone",
+      "title": "In Christ Alone",
+      "normalizedTitles": [
+        "in christ alone"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/in-christ-alone.cho",
+      "url": "/songs/english/in-christ-alone.cho",
+      "version": 1,
+      "checksum": "6540c7d8f60a945452672158f6740ed7579de5167ebfa334a1d7695992eadc99"
+    },
+    {
+      "id": "in-the-garden",
+      "title": "In The Garden",
+      "normalizedTitles": [
+        "in the garden"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/in-the-garden.cho",
+      "url": "/songs/english/in-the-garden.cho",
+      "version": 1,
+      "checksum": "02f101e7e717336616756e5b2c1a628e5593a23edb591c235c593902737a8296"
+    },
+    {
+      "id": "in-the-river",
+      "title": "In The River",
+      "normalizedTitles": [
+        "in the river"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "F",
+      "filePath": "english/in-the-river.cho",
+      "url": "/songs/english/in-the-river.cho",
+      "version": 1,
+      "checksum": "a5dd9d6274993c54d8e47408c4606a64e0f5e1fd6410e03e59b6387ec466a1d0"
+    },
+    {
+      "id": "it-is-well",
+      "title": "It Is Well With My Soul",
+      "normalizedTitles": [
+        "it is well with my soul"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/it-is-well.cho",
+      "url": "/songs/english/it-is-well.cho",
+      "version": 1,
+      "checksum": "710211ea8e03cbf944a4cd45034797fdf2eef5bb44966d5db417feb5472e0f32"
+    },
+    {
+      "id": "jesus-loves-me",
+      "title": "Jesus Loves Me",
+      "normalizedTitles": [
+        "jesus loves me"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/jesus-loves-me.cho",
+      "url": "/songs/english/jesus-loves-me.cho",
+      "version": 1,
+      "checksum": "70b3433b07eb929ee6169eee4f3d8ed23990beaf6316fee0288e1c853f86fc6c"
+    },
+    {
+      "id": "jireh",
+      "title": "Jireh",
+      "normalizedTitles": [
+        "jireh"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/jireh.cho",
+      "url": "/songs/english/jireh.cho",
+      "version": 1,
+      "checksum": "007a0393920f70e4347803f088f10fdec1f718e8d6bdeee02cb60d87583855fd"
+    },
+    {
+      "id": "joyful-joyful-we-adore-thee",
+      "title": "Joyful, Joyful, We Adore Thee",
+      "normalizedTitles": [
+        "joyful, joyful, we adore thee"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "D",
+      "filePath": "english/joyful-joyful-we-adore-thee.cho",
+      "url": "/songs/english/joyful-joyful-we-adore-thee.cho",
+      "version": 1,
+      "checksum": "88f18e35565fdcd692e935c3454d7152f7afcbc444dabcb6d21b5e91692fbb86"
+    },
+    {
+      "id": "king-of-kings",
+      "title": "King of Kings",
+      "normalizedTitles": [
+        "king of kings"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "english/king-of-kings.cho",
+      "url": "/songs/english/king-of-kings.cho",
+      "version": 1,
+      "checksum": "5cd5aea260007d85a7652f23526d670a663a9c3175e9c447c98cb84fecbe6763"
+    },
+    {
+      "id": "lion-and-the-lamb",
+      "title": "Lion and the Lamb",
+      "normalizedTitles": [
+        "lion and the lamb"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "english/lion-and-the-lamb.cho",
+      "url": "/songs/english/lion-and-the-lamb.cho",
+      "version": 1,
+      "checksum": "92c5a658e2c48b36fa89a6a248dae9487d92b9cad06e6aab05fea7eb2814db60"
+    },
+    {
+      "id": "living-hope",
+      "title": "Living Hope",
+      "normalizedTitles": [
+        "living hope"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/living-hope.cho",
+      "url": "/songs/english/living-hope.cho",
+      "version": 1,
+      "checksum": "367dab14a80aa701f4fa9bd2b074a989fda81fb8011cadd82833b7caeed09a4e"
+    },
+    {
+      "id": "lord-i-lift-your-name-on-high",
+      "title": "Lord I Lift Your Name On High",
+      "normalizedTitles": [
+        "lord i lift your name on high"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "english/lord-i-lift-your-name-on-high.cho",
+      "url": "/songs/english/lord-i-lift-your-name-on-high.cho",
+      "version": 1,
+      "checksum": "09fbdb55c4339e7ae85ded0f6744968977aa75a3b71c01eab7e9ec9f4eb05f01"
+    },
+    {
+      "id": "lord-i-need-you",
+      "title": "Lord I Need You",
+      "normalizedTitles": [
+        "lord i need you"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/lord-i-need-you.cho",
+      "url": "/songs/english/lord-i-need-you.cho",
+      "version": 1,
+      "checksum": "975ae3205598321967fd0167cdfeca7d27f7b61503b8413cb94532c954877335"
+    },
+    {
+      "id": "majesty",
+      "title": "Majesty",
+      "normalizedTitles": [
+        "majesty"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/majesty.cho",
+      "url": "/songs/english/majesty.cho",
+      "version": 1,
+      "checksum": "5d1462ff7632dd56d27c289bd34918b303fa0e411f3b6c69c7fd1e07f865a996"
+    },
+    {
+      "id": "mighty-to-save",
+      "title": "Mighty To Save",
+      "normalizedTitles": [
+        "mighty to save"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "A",
+      "filePath": "english/mighty-to-save.cho",
+      "url": "/songs/english/mighty-to-save.cho",
+      "version": 1,
+      "checksum": "4d90e923e06a3b1cdf253919bb50b4bb7e197cffb11d20561bf7b998b17095d5"
+    },
+    {
+      "id": "no-longer-slaves",
+      "title": "No Longer Slaves",
+      "normalizedTitles": [
+        "no longer slaves"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/no-longer-slaves.cho",
+      "url": "/songs/english/no-longer-slaves.cho",
+      "version": 1,
+      "checksum": "ea5c4bf1662c9201fef1dd84754e77473df39c1f282e61d339d4b5b910f44cf0"
+    },
+    {
+      "id": "nothing-but-the-blood",
+      "title": "Nothing But The Blood of Jesus",
+      "normalizedTitles": [
+        "nothing but the blood of jesus"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/nothing-but-the-blood.cho",
+      "url": "/songs/english/nothing-but-the-blood.cho",
+      "version": 1,
+      "checksum": "e8441d917237709c55444e7d26f6beab8dec4e8ccb417e596cb5d77655513f31"
+    },
+    {
+      "id": "nothing-else",
+      "title": "Nothing Else",
+      "normalizedTitles": [
+        "nothing else"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "A",
+      "filePath": "english/nothing-else.cho",
+      "url": "/songs/english/nothing-else.cho",
+      "version": 1,
+      "checksum": "7768d24bb0b4f34bc75f1fef1005e6b702e5ce19efc638f8d149cc5c5ff311d5"
+    },
+    {
+      "id": "o-for-a-thousand-tongues",
+      "title": "O For A Thousand Tongues To Sing",
+      "normalizedTitles": [
+        "o for a thousand tongues to sing"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "english/o-for-a-thousand-tongues.cho",
+      "url": "/songs/english/o-for-a-thousand-tongues.cho",
+      "version": 1,
+      "checksum": "e3f99d9cc910f334200b2a2d75145eb7177c5cbff54ba257e82ab4d4d776f67e"
+    },
+    {
+      "id": "o-praise-the-name",
+      "title": "O Praise The Name (Anastasis)",
+      "normalizedTitles": [
+        "o praise the name (anastasis)"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/o-praise-the-name.cho",
+      "url": "/songs/english/o-praise-the-name.cho",
+      "version": 1,
+      "checksum": "f70e4569b6bf3680fa4766fc493c0fcfcfc75dc1550e12fb584a0a4555697f3e"
+    },
+    {
+      "id": "oceans",
+      "title": "Oceans (Where Feet May Fail)",
+      "normalizedTitles": [
+        "oceans (where feet may fail)"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "english/oceans.cho",
+      "url": "/songs/english/oceans.cho",
+      "version": 1,
+      "checksum": "640996d7be23ae4cc7e0fe8d6b230a018d757a7643728decabbcaff9eb2997bc"
+    },
+    {
+      "id": "one-thing-remains",
+      "title": "One Thing Remains",
+      "normalizedTitles": [
+        "one thing remains"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/one-thing-remains.cho",
+      "url": "/songs/english/one-thing-remains.cho",
+      "version": 1,
+      "checksum": "b71e7ae27bc02cd37b1453e7b58d406001b6e9261c76f867efaaf15b97b7749f"
+    },
+    {
+      "id": "open-the-eyes-of-my-heart",
+      "title": "Open the Eyes of My Heart",
+      "normalizedTitles": [
+        "open the eyes of my heart"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "english/open-the-eyes-of-my-heart.cho",
+      "url": "/songs/english/open-the-eyes-of-my-heart.cho",
+      "version": 1,
+      "checksum": "b527805ac51f51a9f1a4394b4689f7ca5dd975c8ce6a050226b669c5efe634fd"
+    },
+    {
+      "id": "our-god",
+      "title": "Our God",
+      "normalizedTitles": [
+        "our god"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "english/our-god.cho",
+      "url": "/songs/english/our-god.cho",
+      "version": 1,
+      "checksum": "66257ee422973535bf59fcb283658396a07c1c82ba1c1378470ff95a8b0ebb61"
+    },
+    {
+      "id": "praise",
+      "title": "Praise",
+      "normalizedTitles": [
+        "praise"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "A",
+      "filePath": "english/praise.cho",
+      "url": "/songs/english/praise.cho",
+      "version": 1,
+      "checksum": "6cfe22f56417c7cc6958db0ff61b9cc2cab4ec93e01d2b86b58c4e999976b95c"
+    },
+    {
+      "id": "raise-a-hallelujah",
+      "title": "Raise A Hallelujah",
+      "normalizedTitles": [
+        "raise a hallelujah"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "C",
+      "filePath": "english/raise-a-hallelujah.cho",
+      "url": "/songs/english/raise-a-hallelujah.cho",
+      "version": 1,
+      "checksum": "266028273a1b98632d1387e2581f5b265958361e70df4b3ac58b4e9b6205f0fa"
+    },
+    {
+      "id": "reckless-love",
+      "title": "Reckless Love",
+      "normalizedTitles": [
+        "reckless love"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/reckless-love.cho",
+      "url": "/songs/english/reckless-love.cho",
+      "version": 1,
+      "checksum": "2fc0731b2bf32d5985de9657f6b0540907c44fddbaa0e71e1227ee76c968049d"
+    },
+    {
+      "id": "run-to-the-father",
+      "title": "Run To The Father",
+      "normalizedTitles": [
+        "run to the father"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/run-to-the-father.cho",
+      "url": "/songs/english/run-to-the-father.cho",
+      "version": 1,
+      "checksum": "e5165c2f677c25c94a1378e647670628ceb97cf0362aff2ba5d0ded16435d615"
+    },
+    {
+      "id": "same-god",
+      "title": "Same God",
+      "normalizedTitles": [
+        "same god"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/same-god.cho",
+      "url": "/songs/english/same-god.cho",
+      "version": 1,
+      "checksum": "337fc212a4a321d2c2c6c5e379ec9226e910c04b45aab462dcb722f4987d22ff"
+    },
+    {
+      "id": "sanctuary",
+      "title": "Sanctuary (Lord Prepare Me)",
+      "normalizedTitles": [
+        "sanctuary (lord prepare me)"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "english/sanctuary.cho",
+      "url": "/songs/english/sanctuary.cho",
+      "version": 1,
+      "checksum": "5266431ca2a5648b136d8dab2ecdd58aa87e1b21bfb0aa7c559135bb50c44e80"
+    },
+    {
+      "id": "shine-jesus-shine",
+      "title": "Shine, Jesus, Shine",
+      "normalizedTitles": [
+        "shine, jesus, shine"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "english/shine-jesus-shine.cho",
+      "url": "/songs/english/shine-jesus-shine.cho",
+      "version": 1,
+      "checksum": "e081f3674ab0a91b446fe3ebb46f1c952f8696025f2dfc940038d694b2c55383"
+    },
+    {
+      "id": "shout-to-the-lord",
+      "title": "Shout To The Lord",
+      "normalizedTitles": [
+        "shout to the lord"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "A",
+      "filePath": "english/shout-to-the-lord.cho",
+      "url": "/songs/english/shout-to-the-lord.cho",
+      "version": 1,
+      "checksum": "5ed2b62661643a2e4d2ae807a810cd4e45a79d9d5c1e522c7c7d66e6ae02e68e"
+    },
+    {
+      "id": "so-will-i",
+      "title": "So Will I (100 Billion X)",
+      "normalizedTitles": [
+        "so will i (100 billion x)"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "A",
+      "filePath": "english/so-will-i.cho",
+      "url": "/songs/english/so-will-i.cho",
+      "version": 1,
+      "checksum": "4a5880d1fd2154c5b675e4768d1bcbf3d2e105978cd003c0fbb0e4d07f5343e0"
+    },
+    {
+      "id": "thank-you-jesus-for-the-blood",
+      "title": "Thank You Jesus For The Blood",
+      "normalizedTitles": [
+        "thank you jesus for the blood"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/thank-you-jesus-for-the-blood.cho",
+      "url": "/songs/english/thank-you-jesus-for-the-blood.cho",
+      "version": 1,
+      "checksum": "dec76abd3835fd1aa6bcf030d517a8b994c60abe34dd309639c48b9452156f36"
+    },
+    {
+      "id": "the-old-rugged-cross",
+      "title": "The Old Rugged Cross",
+      "normalizedTitles": [
+        "the old rugged cross"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/the-old-rugged-cross.cho",
+      "url": "/songs/english/the-old-rugged-cross.cho",
+      "version": 1,
+      "checksum": "9c7226493344b307248d2191ac1085386979d60fc0f623740d96ef4ecfbbb030"
+    },
+    {
+      "id": "this-is-amazing-grace",
+      "title": "This Is Amazing Grace",
+      "normalizedTitles": [
+        "this is amazing grace"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "C",
+      "filePath": "english/this-is-amazing-grace.cho",
+      "url": "/songs/english/this-is-amazing-grace.cho",
+      "version": 1,
+      "checksum": "57ad7b707437e49ce3f68e276c4f0d602995a858d3d1ee07b03d9eb8f879b10b"
+    },
+    {
+      "id": "tis-so-sweet-to-trust-in-jesus",
+      "title": "'Tis So Sweet To Trust In Jesus",
+      "normalizedTitles": [
+        "'tis so sweet to trust in jesus"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/tis-so-sweet-to-trust-in-jesus.cho",
+      "url": "/songs/english/tis-so-sweet-to-trust-in-jesus.cho",
+      "version": 1,
+      "checksum": "52b5ab5cbc56eb1671a8bc335fbe03f25a546f0102672b52f237966404a6b296"
+    },
+    {
+      "id": "to-god-be-the-glory",
+      "title": "To God Be The Glory",
+      "normalizedTitles": [
+        "to god be the glory"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "english/to-god-be-the-glory.cho",
+      "url": "/songs/english/to-god-be-the-glory.cho",
+      "version": 1,
+      "checksum": "7d0f26513e27573e4007d89c62b2f1931f5e6aa6369e4fb48bc327f07815e8f8"
+    },
+    {
+      "id": "tremble",
+      "title": "Tremble",
+      "normalizedTitles": [
+        "tremble"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/tremble.cho",
+      "url": "/songs/english/tremble.cho",
+      "version": 1,
+      "checksum": "05ba5b861654a1935bd9612285f94368678fa60096b66f7539fbe4d004cc250b"
+    },
+    {
+      "id": "trust-in-god",
+      "title": "Trust In God",
+      "normalizedTitles": [
+        "trust in god"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/trust-in-god.cho",
+      "url": "/songs/english/trust-in-god.cho",
+      "version": 1,
+      "checksum": "0c8864ce2c595b6ceaf7b6a2820d561a3c7cfc64420f064569d0a5e4be8796ed"
+    },
+    {
+      "id": "turn-your-eyes-upon-jesus",
+      "title": "Turn Your Eyes Upon Jesus",
+      "normalizedTitles": [
+        "turn your eyes upon jesus"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "english/turn-your-eyes-upon-jesus.cho",
+      "url": "/songs/english/turn-your-eyes-upon-jesus.cho",
+      "version": 1,
+      "checksum": "9405d78153bdca08f81a024721c1d4acd49f8a36566e4adc171bc9a95dabf514"
+    },
+    {
+      "id": "victory-in-jesus",
+      "title": "Victory In Jesus",
+      "normalizedTitles": [
+        "victory in jesus"
+      ],
+      "language": "English",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "english/victory-in-jesus.cho",
+      "url": "/songs/english/victory-in-jesus.cho",
+      "version": 1,
+      "checksum": "976f1d52dfc715ac2e6ae7babe578671ad554d9fcff6a9d683e579cd8aeba0fc"
+    },
+    {
+      "id": "way-maker",
+      "title": "Way Maker",
+      "normalizedTitles": [
+        "way maker"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "english/way-maker.cho",
+      "url": "/songs/english/way-maker.cho",
+      "version": 1,
+      "checksum": "a3366c65af66055d506c328c435fd2ae58aa14cbf80844e161e22f08a13d97f3"
+    },
+    {
+      "id": "what-a-beautiful-name",
+      "title": "What A Beautiful Name",
+      "normalizedTitles": [
+        "what a beautiful name"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "english/what-a-beautiful-name.cho",
+      "url": "/songs/english/what-a-beautiful-name.cho",
+      "version": 1,
+      "checksum": "3d8b8df96d9aa6f5102163c0dd2e54ba4386e66dad43f95ff6cb33af7c4c8b3e"
+    },
+    {
+      "id": "what-a-friend-we-have-in-jesus",
+      "title": "What A Friend We Have In Jesus",
+      "normalizedTitles": [
+        "what a friend we have in jesus"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/what-a-friend-we-have-in-jesus.cho",
+      "url": "/songs/english/what-a-friend-we-have-in-jesus.cho",
+      "version": 1,
+      "checksum": "ba15f15169e33ba1e47e9e56b166e834769604d9cc599f8a43451e955d0c8fa5"
+    },
+    {
+      "id": "who-you-say-i-am",
+      "title": "Who You Say I Am",
+      "normalizedTitles": [
+        "who you say i am"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/who-you-say-i-am.cho",
+      "url": "/songs/english/who-you-say-i-am.cho",
+      "version": 1,
+      "checksum": "15c0ba2f91408efd5f751a938d89cbdd31ab2612595d795cf8e82f4dc7dd931e"
+    },
+    {
+      "id": "whom-shall-i-fear",
+      "title": "Whom Shall I Fear (God of Angel Armies)",
+      "normalizedTitles": [
+        "whom shall i fear (god of angel armies)"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/whom-shall-i-fear.cho",
+      "url": "/songs/english/whom-shall-i-fear.cho",
+      "version": 1,
+      "checksum": "a17981b33ecf53b71ab3143e85e423edd415442a9bf1baf2fef3388631405f2f"
+    },
+    {
+      "id": "you-are-my-all-in-all",
+      "title": "You Are My All In All",
+      "normalizedTitles": [
+        "you are my all in all"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "english/you-are-my-all-in-all.cho",
+      "url": "/songs/english/you-are-my-all-in-all.cho",
+      "version": 1,
+      "checksum": "b0b88a1b53534e16a9e29d4e368be9af61f5311e38b29a3b86a7f9c140df110d"
+    },
+    {
+      "id": "you-are-my-king",
+      "title": "You Are My King (Amazing Love)",
+      "normalizedTitles": [
+        "you are my king (amazing love)"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "english/you-are-my-king.cho",
+      "url": "/songs/english/you-are-my-king.cho",
+      "version": 1,
+      "checksum": "d4db800128d06950595366d1ea97d3a9b2955d04526e92e91a278badc08736a9"
+    },
+    {
+      "id": "aaj-dhanya-dhanya-mi-zalo",
+      "title": "Aaj Dhanya Dhanya Mi Zalo",
+      "romanTitle": "आज धन्य धन्य मी झालो",
+      "normalizedTitles": [
+        "aaj dhanya dhanya mi zalo",
+        "आज धन्य धन्य मी झालो"
+      ],
+      "language": "Marathi",
+      "category": "Praise",
+      "originalKey": "Bb",
+      "filePath": "marathi/aaj-dhanya-dhanya-mi-zalo.cho",
+      "url": "/songs/marathi/aaj-dhanya-dhanya-mi-zalo.cho",
+      "version": 1,
+      "checksum": "03291406c490ebfa0167c1cc4bdb088c7142f8a94afb9afa1e75a5f6aec81122"
+    },
+    {
+      "id": "aalo-tujhya-darshanala-deva",
+      "title": "Aalo Tujhya Darshanala Deva",
+      "romanTitle": "आलो तुझ्या दर्शनाला देवा",
+      "normalizedTitles": [
+        "aalo tujhya darshanala deva",
+        "आलो तुझ्या दर्शनाला देवा"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "F",
+      "filePath": "marathi/aalo-tujhya-darshanala-deva.cho",
+      "url": "/songs/marathi/aalo-tujhya-darshanala-deva.cho",
+      "version": 1,
+      "checksum": "294213994baad09104abdf606f89fc547551fd6a1618fe202961b20cbc67317c"
+    },
+    {
+      "id": "aami-abhari-re",
+      "title": "Aami Abhari Re",
+      "normalizedTitles": [
+        "aami abhari re"
+      ],
+      "language": "Marathi",
+      "category": "Praise",
+      "originalKey": "E",
+      "filePath": "marathi/aami-abhari-re.cho",
+      "url": "/songs/marathi/aami-abhari-re.cho",
+      "version": 1,
+      "checksum": "fcaf22dc9cc49e5ef1bd672a8f4c5578364d737de9e702657b66864e0163109f"
+    },
+    {
+      "id": "aradhana-ya-sarv-miluni",
+      "title": "Aradhana (Ya Sarv Miluni)",
+      "romanTitle": "आराधना",
+      "normalizedTitles": [
+        "aradhana (ya sarv miluni)",
+        "आराधना"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "marathi/aradhana-ya-sarv-miluni.cho",
+      "url": "/songs/marathi/aradhana-ya-sarv-miluni.cho",
+      "version": 1,
+      "checksum": "fe4b384559ccdc0d3eee85e218c419d40e30e6361be591d240c0f9ee2f53e94a"
+    },
+    {
+      "id": "aswana-kalena",
+      "title": "Aswana Kalena",
+      "romanTitle": "आसवांना कळेना",
+      "normalizedTitles": [
+        "aswana kalena",
+        "आसवांना कळेना"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "Cm",
+      "filePath": "marathi/aswana-kalena.cho",
+      "url": "/songs/marathi/aswana-kalena.cho",
+      "version": 1,
+      "checksum": "71c51c2f10005c18ebd821bea35a1b14d637e91d1c7a2e1a1d76610fb5881810"
+    },
+    {
+      "id": "avinashi-sukh-te-maj-pamarala",
+      "title": "Avinashi Sukh Te Maj Pamarala",
+      "romanTitle": "अविनाशी सुख तें मज पामराला",
+      "normalizedTitles": [
+        "avinashi sukh te maj pamarala",
+        "अविनाशी सुख तें मज पामराला"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "marathi/avinashi-sukh-te-maj-pamarala.cho",
+      "url": "/songs/marathi/avinashi-sukh-te-maj-pamarala.cho",
+      "version": 1,
+      "checksum": "f96e2ab3b5720c616f2a361c8cf1e84adc271929020ea9684708aa9ba188eedf"
+    },
+    {
+      "id": "dev-maza-mendhpal",
+      "title": "Dev Maza Mendhpal",
+      "romanTitle": "देव माझा मेंढपाळ",
+      "normalizedTitles": [
+        "dev maza mendhpal",
+        "देव माझा मेंढपाळ"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "marathi/dev-maza-mendhpal.cho",
+      "url": "/songs/marathi/dev-maza-mendhpal.cho",
+      "version": 1,
+      "checksum": "94da3a464e8adb1b736aab52426cb621e24f75bda4eea18e1a28fbb2871d620e"
+    },
+    {
+      "id": "deva-tujhya-charani-jamlo",
+      "title": "Deva Tujhya Charani Jamlo",
+      "romanTitle": "देवा तुझ्या चरणी जमलो",
+      "normalizedTitles": [
+        "deva tujhya charani jamlo",
+        "देवा तुझ्या चरणी जमलो"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "marathi/deva-tujhya-charani-jamlo.cho",
+      "url": "/songs/marathi/deva-tujhya-charani-jamlo.cho",
+      "version": 1,
+      "checksum": "88c307a9ff0b417548386a2138d7cd36daa9552ece3b41f8a9dc08de9d255972"
+    },
+    {
+      "id": "devacha-mahima-varanava",
+      "title": "Devacha Mahima Varanava",
+      "romanTitle": "देवाचा महिमा वर्णावा",
+      "normalizedTitles": [
+        "devacha mahima varanava",
+        "देवाचा महिमा वर्णावा"
+      ],
+      "language": "Marathi",
+      "category": "Praise",
+      "originalKey": "C",
+      "filePath": "marathi/devacha-mahima-varanava.cho",
+      "url": "/songs/marathi/devacha-mahima-varanava.cho",
+      "version": 1,
+      "checksum": "56f28e0591756a7a9c64338e5191f94d995d9c88686c0f35209c7af49ba7c62f"
+    },
+    {
+      "id": "devachi-satpriti-kiti-mahaniya",
+      "title": "Devachi Satpriti Kiti Mahaniya",
+      "romanTitle": "देवाची सत्प्रीती किती महानीय",
+      "normalizedTitles": [
+        "devachi satpriti kiti mahaniya",
+        "देवाची सत्प्रीती किती महानीय"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "marathi/devachi-satpriti-kiti-mahaniya.cho",
+      "url": "/songs/marathi/devachi-satpriti-kiti-mahaniya.cho",
+      "version": 1,
+      "checksum": "2582625674559e104eeb3dfc486281d440d926ce8a56c66784efe0c3053ae5aa"
+    },
+    {
+      "id": "dhanyawad-yeshula",
+      "title": "Dhanyawad Yeshula",
+      "normalizedTitles": [
+        "dhanyawad yeshula"
+      ],
+      "language": "Marathi",
+      "category": "Praise",
+      "originalKey": "E",
+      "filePath": "marathi/dhanyawad-yeshula.cho",
+      "url": "/songs/marathi/dhanyawad-yeshula.cho",
+      "version": 1,
+      "checksum": "3fa289f3c2178ee84673beca1acb5eacc1a805e570333c0042302f90fa2b7d3b"
+    },
+    {
+      "id": "gain-mi-upkar-tujhe-he-prabhuraya",
+      "title": "Gain Mi Upkar Tujhe He Prabhuraya",
+      "romanTitle": "गाईन मी उपकार तुझे हे प्रभूराया",
+      "normalizedTitles": [
+        "gain mi upkar tujhe he prabhuraya",
+        "गाईन मी उपकार तुझे हे प्रभूराया"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "marathi/gain-mi-upkar-tujhe-he-prabhuraya.cho",
+      "url": "/songs/marathi/gain-mi-upkar-tujhe-he-prabhuraya.cho",
+      "version": 1,
+      "checksum": "66c8f9bfce8eda5c2ddba4027ee5b8ea8b7f65fdc333f69f38ba32b048c5d6ac"
+    },
+    {
+      "id": "he-yeshu-raja-hoto-tula-mi-samarpan",
+      "title": "He Yeshu Raja Hoto Tula Mi Samarpan",
+      "romanTitle": "हे येशू राजा येशू होतो तूला मी समर्पण",
+      "normalizedTitles": [
+        "he yeshu raja hoto tula mi samarpan",
+        "हे येशू राजा येशू होतो तूला मी समर्पण"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "Bbm",
+      "filePath": "marathi/he-yeshu-raja-hoto-tula-mi-samarpan.cho",
+      "url": "/songs/marathi/he-yeshu-raja-hoto-tula-mi-samarpan.cho",
+      "version": 1,
+      "checksum": "d99bfeb18760e71c7a3d64b3618b1028ad5afc715b865f418bde6e6e9bd7ba89"
+    },
+    {
+      "id": "he-yeshu",
+      "title": "He Yeshu",
+      "romanTitle": "हे येशू",
+      "normalizedTitles": [
+        "he yeshu",
+        "हे येशू"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "Bbm",
+      "filePath": "marathi/he-yeshu.cho",
+      "url": "/songs/marathi/he-yeshu.cho",
+      "version": 1,
+      "checksum": "80ca1c025bd4bdda21170ea9ccfcd4d2841f69bbe463ddd07bc6d38d3c44716b"
+    },
+    {
+      "id": "jagi-tarak-janma-aala",
+      "title": "Jagi Tarak Janma Aala",
+      "romanTitle": "जगी तारक जन्मा आला",
+      "normalizedTitles": [
+        "jagi tarak janma aala",
+        "जगी तारक जन्मा आला"
+      ],
+      "language": "Marathi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "marathi/jagi-tarak-janma-aala.cho",
+      "url": "/songs/marathi/jagi-tarak-janma-aala.cho",
+      "version": 1,
+      "checksum": "4b3ef26ba4a91fc370cb604dc5ae089403615402c34f5b2979eae432394be497"
+    },
+    {
+      "id": "jeevan-ghe-he-majhe-saare",
+      "title": "Jeevan Ghe He Majhe Saare",
+      "romanTitle": "जीवन घे हे माझे सारे",
+      "normalizedTitles": [
+        "jeevan ghe he majhe saare",
+        "जीवन घे हे माझे सारे"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "marathi/jeevan-ghe-he-majhe-saare.cho",
+      "url": "/songs/marathi/jeevan-ghe-he-majhe-saare.cho",
+      "version": 1,
+      "checksum": "f31da097d915677e421c60e8d7ecd6b37f7d682508fc77e77528cce20ed93297"
+    },
+    {
+      "id": "jivnat-mazhya-ye-na",
+      "title": "Jivnat Mazhya Ye Na",
+      "romanTitle": "जीवनात माझ्या ये ना",
+      "normalizedTitles": [
+        "jivnat mazhya ye na",
+        "जीवनात माझ्या ये ना"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "marathi/jivnat-mazhya-ye-na.cho",
+      "url": "/songs/marathi/jivnat-mazhya-ye-na.cho",
+      "version": 1,
+      "checksum": "4feb87fd4e619a4cd96fde5b3e589ab79c0798f7204b4a60b9c4ec1789531d9d"
+    },
+    {
+      "id": "khrist-maza-tho-sarvancha",
+      "title": "Khrist Maza Tho Sarvancha",
+      "romanTitle": "ख्रिस्त माझा तो सर्वांचा",
+      "normalizedTitles": [
+        "khrist maza tho sarvancha",
+        "ख्रिस्त माझा तो सर्वांचा"
+      ],
+      "language": "Marathi",
+      "category": "Praise",
+      "originalKey": "Em",
+      "filePath": "marathi/khrist-maza-tho-sarvancha.cho",
+      "url": "/songs/marathi/khrist-maza-tho-sarvancha.cho",
+      "version": 1,
+      "checksum": "85ec1fa306c7925cb60e3a5eeafd8a012f9b76bbd5650c5c932b5721c05256fd"
+    },
+    {
+      "id": "kiti-god-kiti-re-god-naam",
+      "title": "Kiti God Kiti Re God Naam",
+      "romanTitle": "किती गोड किती रे गोड नाम तव वाटे",
+      "normalizedTitles": [
+        "kiti god kiti re god naam",
+        "किती गोड किती रे गोड नाम तव वाटे"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "marathi/kiti-god-kiti-re-god-naam.cho",
+      "url": "/songs/marathi/kiti-god-kiti-re-god-naam.cho",
+      "version": 1,
+      "checksum": "01eddcc41bdee757faeb923c251880bf231381be7b47fd92d3f1719adb40bda5"
+    },
+    {
+      "id": "maajha-yeshu-mark-tribhuvan",
+      "title": "Maajha Yeshu (Mark Tribhuvan)",
+      "romanTitle": "माझा येशू",
+      "normalizedTitles": [
+        "maajha yeshu (mark tribhuvan)",
+        "माझा येशू"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "marathi/maajha-yeshu-mark-tribhuvan.cho",
+      "url": "/songs/marathi/maajha-yeshu-mark-tribhuvan.cho",
+      "version": 1,
+      "checksum": "a0e981ed0fddea03619be227e6222e733e3958036b8d29a632d9e26cffdfb26e"
+    },
+    {
+      "id": "majhyach-sathi-yeshu",
+      "title": "Majhyach Sathi Yeshu",
+      "romanTitle": "माझ्याच साठी येशू",
+      "normalizedTitles": [
+        "majhyach sathi yeshu",
+        "माझ्याच साठी येशू"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "marathi/majhyach-sathi-yeshu.cho",
+      "url": "/songs/marathi/majhyach-sathi-yeshu.cho",
+      "version": 1,
+      "checksum": "871d6e1984aa9db1cdb959e1219ddd840f442d24482f7e429a05894c853c82f1"
+    },
+    {
+      "id": "majhyavar-tujha-prem-ahe-yeshu",
+      "title": "Majhyavar Tujha Prem Ahe Yeshu",
+      "romanTitle": "माझ्यावर तुझं प्रेम आहे येशू",
+      "normalizedTitles": [
+        "majhyavar tujha prem ahe yeshu",
+        "माझ्यावर तुझं प्रेम आहे येशू"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "Cm",
+      "filePath": "marathi/majhyavar-tujha-prem-ahe-yeshu.cho",
+      "url": "/songs/marathi/majhyavar-tujha-prem-ahe-yeshu.cho",
+      "version": 1,
+      "checksum": "3642cec4d2b17ff34b025c06a0e10ada0576ae1d7de5ba9e2929833f0d2c2370"
+    },
+    {
+      "id": "mala-mukta-karnya-papatuni",
+      "title": "Mala Mukta Karnya Papatuni",
+      "romanTitle": "मला मुक्त करण्या पापातूनी",
+      "normalizedTitles": [
+        "mala mukta karnya papatuni",
+        "मला मुक्त करण्या पापातूनी"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "marathi/mala-mukta-karnya-papatuni.cho",
+      "url": "/songs/marathi/mala-mukta-karnya-papatuni.cho",
+      "version": 1,
+      "checksum": "43d97cbde70a4c918232b0ef1c10ecc138eb3794c7350ed307d7971d643e412f"
+    },
+    {
+      "id": "mi-vechile-fulana",
+      "title": "Mi Vechile Fulana",
+      "romanTitle": "मी वेचिले फुलांना",
+      "normalizedTitles": [
+        "mi vechile fulana",
+        "मी वेचिले फुलांना"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "Dm",
+      "filePath": "marathi/mi-vechile-fulana.cho",
+      "url": "/songs/marathi/mi-vechile-fulana.cho",
+      "version": 1,
+      "checksum": "1e90075cd726d498e901188ed5994d969a9e50658c2442659eaef2d2199f5941"
+    },
+    {
+      "id": "namra-hoouni-prabhu",
+      "title": "Namra Hoouni Prabhu",
+      "romanTitle": "नम्र होऊनी प्रभु",
+      "normalizedTitles": [
+        "namra hoouni prabhu",
+        "नम्र होऊनी प्रभु"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "marathi/namra-hoouni-prabhu.cho",
+      "url": "/songs/marathi/namra-hoouni-prabhu.cho",
+      "version": 1,
+      "checksum": "94afaedd1618dcd8deba4997b54743286725c39b72b47edddf03e05dba3e9567"
+    },
+    {
+      "id": "prabhu-maza-tarnara",
+      "title": "Prabhu Maza Tarnara",
+      "romanTitle": "प्रभु माझा तारणारा",
+      "normalizedTitles": [
+        "prabhu maza tarnara",
+        "प्रभु माझा तारणारा"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "marathi/prabhu-maza-tarnara.cho",
+      "url": "/songs/marathi/prabhu-maza-tarnara.cho",
+      "version": 1,
+      "checksum": "e9e30bb485829e5a3b60802c258832fe09dfaa009e9eab84792ee1ef57b5ee30"
+    },
+    {
+      "id": "prabhuji-tav-thor-namala",
+      "title": "Prabhuji Tav Thor Namala",
+      "romanTitle": "प्रभुजी तव थोर नामाला स्तवन वंदन करितो",
+      "normalizedTitles": [
+        "prabhuji tav thor namala",
+        "प्रभुजी तव थोर नामाला स्तवन वंदन करितो"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "marathi/prabhuji-tav-thor-namala.cho",
+      "url": "/songs/marathi/prabhuji-tav-thor-namala.cho",
+      "version": 1,
+      "checksum": "c22152e833f2a74b2a939564ca1476cce69b0abfaf40dc8994cde6b0684bd1b6"
+    },
+    {
+      "id": "raja-yeshu-aala",
+      "title": "Raja Yeshu Aala",
+      "romanTitle": "राजा येशू आला",
+      "normalizedTitles": [
+        "raja yeshu aala",
+        "राजा येशू आला"
+      ],
+      "language": "Marathi",
+      "category": "Praise",
+      "originalKey": "E",
+      "filePath": "marathi/raja-yeshu-aala.cho",
+      "url": "/songs/marathi/raja-yeshu-aala.cho",
+      "version": 1,
+      "checksum": "bab1f673ce1cb812ade9afd4d9bd0ffcd5df966da5290b231630a6275bfa1b2f"
+    },
+    {
+      "id": "shanti-de-bal-de-va-arogya-de",
+      "title": "Shanti De Bal De Va Arogya De",
+      "romanTitle": "शांती दे बळ दे व आरोग्य दे",
+      "normalizedTitles": [
+        "shanti de bal de va arogya de",
+        "शांती दे बळ दे व आरोग्य दे"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "marathi/shanti-de-bal-de-va-arogya-de.cho",
+      "url": "/songs/marathi/shanti-de-bal-de-va-arogya-de.cho",
+      "version": 1,
+      "checksum": "f14888a9144598fb3dbeaa3f77560af5a468e2542067b2b47a77b2dc449ad1de"
+    },
+    {
+      "id": "swargatun-to-mazyasathi",
+      "title": "Swargatun To Mazyasathi",
+      "romanTitle": "स्वर्गातून तो माझ्यासाठी",
+      "normalizedTitles": [
+        "swargatun to mazyasathi",
+        "स्वर्गातून तो माझ्यासाठी"
+      ],
+      "language": "Marathi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "marathi/swargatun-to-mazyasathi.cho",
+      "url": "/songs/marathi/swargatun-to-mazyasathi.cho",
+      "version": 1,
+      "checksum": "ff32a03136c5d95f531973b24b47ce4dbf92ffddf96449e80c0a90aa9e876205"
+    },
+    {
+      "id": "tarak-to-samarthya-to",
+      "title": "Tarak To Samarthya To",
+      "romanTitle": "तारक तो सामर्थ्य तो",
+      "normalizedTitles": [
+        "tarak to samarthya to",
+        "तारक तो सामर्थ्य तो"
+      ],
+      "language": "Marathi",
+      "category": "Praise",
+      "originalKey": "Em",
+      "filePath": "marathi/tarak-to-samarthya-to.cho",
+      "url": "/songs/marathi/tarak-to-samarthya-to.cho",
+      "version": 1,
+      "checksum": "4f72ad34ca413412e1512b010c776e65d334c15f783fcb8a50583f5ff7d3ad80"
+    },
+    {
+      "id": "tu-kiti-kiti-re-sundar",
+      "title": "Tu Kiti Kiti Re Sundar",
+      "romanTitle": "तू किती किती रे सुंदर असशील ख्रिस्ता",
+      "normalizedTitles": [
+        "tu kiti kiti re sundar",
+        "तू किती किती रे सुंदर असशील ख्रिस्ता"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "C#m",
+      "filePath": "marathi/tu-kiti-kiti-re-sundar.cho",
+      "url": "/songs/marathi/tu-kiti-kiti-re-sundar.cho",
+      "version": 1,
+      "checksum": "267a6a2ee106b1efaba9f5a5b8ea97bfa28b6b957ae389b1ba7da5a4c4b9100d"
+    },
+    {
+      "id": "tujhi-stuti-karto",
+      "title": "Tujhi Stuti Karto",
+      "romanTitle": "तुझी स्तुती करतो उपासना करतो",
+      "normalizedTitles": [
+        "tujhi stuti karto",
+        "तुझी स्तुती करतो उपासना करतो"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "marathi/tujhi-stuti-karto.cho",
+      "url": "/songs/marathi/tujhi-stuti-karto.cho",
+      "version": 1,
+      "checksum": "7bc911f75c5c489c43795a603c5112e674b66266d7f36bc1c2ecbc7f03659588"
+    },
+    {
+      "id": "tujhyavina-mala-koni-naahi",
+      "title": "Tujhyavina Mala Koni Naahi",
+      "romanTitle": "तुझ्याविना मला कोणी नाही",
+      "normalizedTitles": [
+        "tujhyavina mala koni naahi",
+        "तुझ्याविना मला कोणी नाही"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "marathi/tujhyavina-mala-koni-naahi.cho",
+      "url": "/songs/marathi/tujhyavina-mala-koni-naahi.cho",
+      "version": 1,
+      "checksum": "38fde9c51ba92738f281b6a50bcf67760a21c4ebc0a5e080ede289c254cf4aaa"
+    },
+    {
+      "id": "tuzhsa",
+      "title": "Tuzhsa Koni Naahi",
+      "romanTitle": "तुझसा कोणी नाही",
+      "normalizedTitles": [
+        "tuzhsa koni naahi",
+        "तुझसा कोणी नाही"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "marathi/tuzhsa.cho",
+      "url": "/songs/marathi/tuzhsa.cho",
+      "version": 1,
+      "checksum": "bc495e353aea031805dbc960a03934388a2cff1fe920e3dea46c4d3e7aac10ed"
+    },
+    {
+      "id": "upakar-tuzhe-kase-visru-mi",
+      "title": "Upakar Tuzhe Kase Visru Mi",
+      "romanTitle": "उपकार तुझे कसे विसरू मी",
+      "normalizedTitles": [
+        "upakar tuzhe kase visru mi",
+        "उपकार तुझे कसे विसरू मी"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "marathi/upakar-tuzhe-kase-visru-mi.cho",
+      "url": "/songs/marathi/upakar-tuzhe-kase-visru-mi.cho",
+      "version": 1,
+      "checksum": "f573339474a788963a50df79fab419bbd4ca84e6c4fb0c1b1892c223763f0b0d"
+    },
+    {
+      "id": "ved-lagla-yeshucha-premach",
+      "title": "Ved Lagla Yeshucha Premach",
+      "romanTitle": "वेड लागलं येशुच्या प्रेमाच",
+      "normalizedTitles": [
+        "ved lagla yeshucha premach",
+        "वेड लागलं येशुच्या प्रेमाच"
+      ],
+      "language": "Marathi",
+      "category": "Worship",
+      "originalKey": "C",
+      "filePath": "marathi/ved-lagla-yeshucha-premach.cho",
+      "url": "/songs/marathi/ved-lagla-yeshucha-premach.cho",
+      "version": 1,
+      "checksum": "2c013312c3d9a26d91efca198a50c025d1b4bcf2ce398fe89e6536c6763e5165"
+    },
+    {
+      "id": "yeshu-majha-mendhpal",
+      "title": "Yeshu Majha Mendhpal",
+      "romanTitle": "येशू माझा मेंढपाळ",
+      "normalizedTitles": [
+        "yeshu majha mendhpal",
+        "येशू माझा मेंढपाळ"
+      ],
+      "language": "Marathi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "marathi/yeshu-majha-mendhpal.cho",
+      "url": "/songs/marathi/yeshu-majha-mendhpal.cho",
+      "version": 1,
+      "checksum": "47adcd72ca2ac480c2651b4b2cec19c9cea7fd854fae1cb0b8e574870f5cb0e5"
+    }
+  ]
+}
