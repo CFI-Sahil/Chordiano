@@ -44,7 +44,7 @@ export function Header() {
 
         {!Capacitor.isNativePlatform() && (
           <a
-            href="https://github.com/CFI-Sahil/Chordkey/releases/latest/download/app-debug.apk"
+            href="https://github.com/CFI-Sahil/Chordkey/releases/latest/download/Chordkey.apk"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 rounded-sm bg-primary px-2 py-2.5 text-xs font-semibold text-on-primary shadow-sm transition-all duration-200 hover:bg-primary-container active:scale-95"
