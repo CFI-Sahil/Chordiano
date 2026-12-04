@@ -243,8 +243,21 @@ export function SongListActionModal() {
           aria-live="polite"
           className="pointer-events-none fixed inset-x-0 bottom-20 z-50 flex justify-center px-4"
         >
-          <div className="rounded-full bg-on-surface px-4 py-2 text-xs font-semibold text-surface shadow-lg">
-            {toastMessage}
+          <div className="flex max-w-sm animate-[fadeSlideIn_0.2s_ease-out] items-center gap-2.5 rounded-2xl border border-outline-variant/80 bg-surface-container-lowest/95 px-4 py-2.5 text-xs font-semibold text-on-surface shadow-xl backdrop-blur-md">
+            {toastMessage.toLowerCase().includes('already exists') ? (
+              <span className="inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-secondary/15 text-secondary">
+                <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M12 9v4m0 4h.01M12 3a9 9 0 100 18 9 9 0 000-18z" />
+                </svg>
+              </span>
+            ) : (
+              <span className="inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary/15 text-primary">
+                <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" />
+                </svg>
+              </span>
+            )}
+            <span className="leading-snug">{toastMessage}</span>
           </div>
         </div>
       )}
