@@ -4,16 +4,21 @@
 
 ## Features
 
-- **327+ Worship & Praise Songs** across Hindi, English, and Marathi.
+- **337+ Worship & Praise Songs** across Hindi, English, and Marathi.
 - **Instant Search & Language Filtering** (`All`, `English`, `Hindi`, `Marathi`) with Romanized and Devanagari script support.
-- **Live Transposition & Capo Support** for guitar and keyboard.
+- **Live Transposition, Capo & Smooth Autoscroll** for guitar and keyboard.
+- **Personal Song Lists (Setlists)** stored locally on your device (no login required) with `+` / `−` quick-add, confirmation dialogs, and hold-and-drag reordering.
+- **Keep Screen Awake** toggle on every song page so your screen stays on while playing.
+- **Offline PDF Downloads** for individual songs (with transposed keys) and entire Song Lists as one combined PDF, supporting Hindi, Marathi, and English scripts.
+- **Song & List Sharing** via direct song links or PDF attachments using the native Android share sheet and Web Share API.
 - **Offline-First Android App (Capacitor)** with incremental **GitHub → Vercel → Android** song updates (no APK reinstall needed when new songs are added).
 - **PWA Support** for web installation.
 
 ## Tech Stack
 
 - **Frontend:** React 19, TypeScript, Vite 6, Tailwind CSS 4, React Router 7
-- **Mobile:** Capacitor 8 (`com.chordkey.app`) with `@capacitor/filesystem` and `@capacitor/network`
+- **PDF & Utilities:** jsPDF (with bundled `NotoSansDevanagari`), Screen Wake Lock API
+- **Mobile:** Capacitor (`com.chordkey.app`) with `@capacitor/app`, `@capacitor/filesystem`, `@capacitor/network`, `@capacitor/share`, and `@capacitor-community/keep-awake`
 - **Testing:** Vitest + React Testing Library
 
 ## Getting Started
@@ -43,5 +48,3 @@ npx cap sync android
 cd android
 ./gradlew assembleDebug
 ```
-
-See [ANDROID_UPDATES_GUIDE.md](ANDROID_UPDATES_GUIDE.md) for details on adding new songs and pushing OTA catalogue updates.
