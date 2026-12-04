@@ -3,7 +3,7 @@
 {category: Worship}
 {key: C}
 
-[Verse 1]
+{comment: Verse 1}
 [C]I've carried a [Dm7]burden
 [Am7]For too long on my [F2]own
 [C]I wasn't cre[Dm7]ated
@@ -13,7 +13,7 @@
 I see it [C]now, I'm laying it [Dm7]down
 I know that [Am7]I [G]need [F2]You
 
-[Chorus]
+{comment: Chorus}
 I run to the [C]Father
 I fall into [Dm7]grace
 I'm done with the [Am7]hiding
@@ -24,7 +24,7 @@ So I'll run to the [Am7]Father
 Again and a[F2]gain
 And again and a[C]gain
 
-[Verse 2]
+{comment: Verse 2}
 [C]You saw my con[Dm7]dition
 [Am7]Had a plan from the [F2]start
 [C]Your Son for re[Dm7]demption
@@ -34,7 +34,7 @@ And again and a[C]gain
 I don't under[C]stand, I can't compre[Dm7]hend
 All I [Am7]know is [G]I need [F2]You
 
-[Bridge]
+{comment: Bridge}
 My [Am7]heart has been in Your hands
 Our [F2]lives are defined by Your plans
 And [C]I'll never be put to shame

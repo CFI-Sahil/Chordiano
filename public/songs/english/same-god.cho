@@ -3,7 +3,7 @@
 {category: Worship}
 {key: C}
 
-[Verse 1]
+{comment: Verse 1}
 [C]I'm calling on the God of Jacob
 [C]Whose love endures through generations
 [Am7]I know that You will keep Your covenant
@@ -11,14 +11,14 @@
 [C]The One who opened up the ocean
 [Am7]I need You now to do the same thing for me [F]
 
-[Chorus]
+{comment: Chorus}
 [C]O God, my God, I need You
 [Am7]O God, my God, I need You now
 [F]How I need You now
 [C]O Rock, O Rock of Ages
 [Am7]I'm standing on Your faithfulness [F]
 
-[Verse 2]
+{comment: Verse 2}
 [C]I'm calling on the God of Mary
 [C]Whose favor rests upon the lowly
 [Am7]I know with You all things are possible
@@ -27,7 +27,7 @@
 [Am7]I may not face Goliath
 [F]But I've got my own giants
 
-[Bridge]
+{comment: Bridge}
 [C]You heard Your children then, [Am7]You hear Your children now
 [F]You are the same God, [G]You are the same God
 [C]You answered prayers back then, [Am7]and You will answer now

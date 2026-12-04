@@ -80,6 +80,8 @@ export function parseChordPro(rawContent: string, id = 'unknown'): ParsedSong {
         case 'language':
           if (directiveValue.toLowerCase() === 'marathi') {
             language = 'Marathi';
+          } else if (directiveValue.toLowerCase() === 'english') {
+            language = 'English';
           } else if (directiveValue.toLowerCase() === 'hindi') {
             language = 'Hindi';
           }

@@ -3,7 +3,7 @@
 {category: Worship}
 {key: C}
 
-[Verse 1]
+{comment: Verse 1}
 [C]I love You, Lord
 Oh, Your [F]mercy never [C]fails me
 [G/B]All my [Am]days, I've been [F]held in Your [G]hands
@@ -11,13 +11,13 @@ From the [Am]moment that I [F]wake up
 Un[C]til I [G/B]lay my [Am]head
 I will [F]sing of the [G]goodness of [C]God
 
-[Chorus]
+{comment: Chorus}
 All my [F]life You have been [C]faithful
 All my [F]life You have been [C]so, so [G]good
 With every [F]breath that I am [C/E]able
 Oh, I will [F]sing of the [G]goodness of [C]God
 
-[Verse 2]
+{comment: Verse 2}
 [C]I love Your voice
 You have [F]led me through the [C]fire
 [G/B]In darkest [Am]night
@@ -26,7 +26,7 @@ I've [Am]known You as a [F]Father
 I've [C]known You [G/B]as a [Am]friend
 And I have [F]lived in the [G]goodness of [C]God
 
-[Bridge]
+{comment: Bridge}
 [C/E]Your goodness is [F]running after, [G]it's running after [C]me
 [C/E]Your goodness is [F]running after, [G]it's running after [C]me
 [C/E]With my life laid [F]down, I'm surrendered now, [G]I give You every[Am]thing

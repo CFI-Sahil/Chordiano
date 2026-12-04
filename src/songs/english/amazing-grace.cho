@@ -3,25 +3,25 @@
 {category: Worship}
 {key: G}
 
-[Verse 1]
+{comment: Verse 1}
 [G]Amazing grace! How [C]sweet the [G]sound
 That saved a wretch like [D]me!
 [G]I once was lost, but [C]now am [G]found;
 Was [Em]blind, but [D]now I [G]see.
 
-[Verse 2]
+{comment: Verse 2}
 [G]'Twas grace that taught my [C]heart to [G]fear,
 And grace my fears re[D]lieved;
 [G]How precious did that [C]grace ap[G]pear
 The [Em]hour I [D]first be[G]lieved.
 
-[Verse 3]
+{comment: Verse 3}
 [G]Through many dangers, [C]toils, and [G]snares,
 I have already [D]come;
 [G]'Tis grace hath brought me [C]safe thus [G]far,
 And [Em]grace will [D]lead me [G]home.
 
-[Verse 4]
+{comment: Verse 4}
 [G]When we've been there ten [C]thousand [G]years,
 Bright shining as the [D]sun,
 [G]We've no less days to [C]sing God's [G]praise

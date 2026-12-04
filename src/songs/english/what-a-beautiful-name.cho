@@ -3,13 +3,13 @@
 {category: Worship}
 {key: D}
 
-[Verse 1]
+{comment: Verse 1}
 [D]You were the Word at the beginning
 One with [G]God the [Bm]Lord Most [A]High
 [Bm]Your hidden [A/C#]glory in cre[D]ation
 Now re[G]vealed in [Bm]You our [A]Christ
 
-[Chorus 1]
+{comment: Chorus 1}
 What a beautiful Name it [D]is
 What a beautiful Name it [A]is
 The Name of [Bm]Jesus [A]Christ my [G]King
@@ -17,13 +17,13 @@ What a beautiful Name it [D/F#]is
 Nothing compares to [A]this
 What a beautiful Name it [Bm]is, the [A]Name of [G]Jesus
 
-[Verse 2]
+{comment: Verse 2}
 [D]You didn't want heaven without us
 So Jesus [G]You brought [Bm]heaven [A]down
 [Bm]My sin was [A/C#]great, Your love was [D]greater
 What could sepa[G]rate us [Bm]now [A]
 
-[Chorus 2]
+{comment: Chorus 2}
 What a wonderful Name it [D]is
 What a wonderful Name it [A]is
 The Name of [Bm]Jesus [A]Christ my [G]King
@@ -31,7 +31,7 @@ What a wonderful Name it [D/F#]is
 Nothing compares to [A]this
 What a wonderful Name it [Bm]is, the [A]Name of [G]Jesus
 
-[Bridge]
+{comment: Bridge}
 [G]Death could not hold You, the veil tore before You
 [A]You silenced the boast of sin and grave
 [Bm7]The heavens are roaring the praise of Your glory
@@ -41,7 +41,7 @@ What a wonderful Name it [Bm]is, the [A]Name of [G]Jesus
 [Bm7]Yours is the kingdom, Yours is the glory
 [A]Yours is the Name above all names
 
-[Chorus 3]
+{comment: Chorus 3}
 What a powerful Name it [D]is
 What a powerful Name it [A]is
 The Name of [Bm7]Jesus [A]Christ my [G]King

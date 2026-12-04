@@ -21,8 +21,11 @@ android/app/build/
 android/captures/
 android/local.properties
 
-# Internal research / planning docs (not needed in web/app)
+# Internal research / planning docs & raw source files (not needed in web/app)
 PHASE_*.md
 PDF_INVENTORY.md
 PRD.md
+CHORD_IMAGE_EXTRACTION_REPORT.md
 import-manifest.json
+song chords/
+All songs Chord.pdf

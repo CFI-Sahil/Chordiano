@@ -3,21 +3,21 @@
 {category: Worship}
 {key: C}
 
-[Verse 1]
+{comment: Verse 1}
 [C]A mighty fortress is our God, [F]a bulwark never failing
 [C]Our helper He, amid the flood, [F]of mortal ills prevailing
 [Am]For still our ancient foe, [D]doth seek to work us [G]woe
 [Am]His craft and power are great, [Em]and, armed with cruel hate
 [F]On earth is not his [C]equal
 
-[Verse 2]
+{comment: Verse 2}
 [C]Did we in our own strength confide, [F]our striving would be losing
 [C]Were not the right Man on our side, [F]the Man of God's own choosing
 [Am]Dost ask who that may be? [D]Christ Jesus, it is [G]He
 [Am]Lord Sabaoth His name, [Em]from age to age the same
 [F]And He must win the [C]battle
 
-[Verse 3]
+{comment: Verse 3}
 [C]And though this world, with devils filled, [F]should threaten to undo us
 [C]We will not fear, for God hath willed [F]His truth to triumph through us
 [Am]The Prince of Darkness grim, [D]we tremble not for [G]him

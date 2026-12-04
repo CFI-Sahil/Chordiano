@@ -3,7 +3,7 @@
 {category: Worship}
 {key: C}
 
-[Verse 1]
+{comment: Verse 1}
 [F]A thousand times I've failed
 Still Your [C]mercy re[G]mains
 [F]And should I stumble again
@@ -11,7 +11,7 @@ I'm [C]caught in Your [G]grace
 [Am]Everlasting, [F]Your light will shine when all [C]else [G]fades
 [Am]Never-ending, [F]Your glory goes be[C]yond all [G]fame
 
-[Verse 2]
+{comment: Verse 2}
 [F]Your will above all else
 My [C]purpose re[G]mains
 [F]The art of losing myself
@@ -19,7 +19,7 @@ In [C]bringing You [G]praise
 [Am]Everlasting, [F]Your light will shine when all [C]else [G]fades
 [Am]Never-ending, [F]Your glory goes be[C]yond all [G]fame
 
-[Chorus]
+{comment: Chorus}
 [F]In my heart, [C]in my soul
 [Am]I give You control
 Con[G]sume me from the inside out, Lord
@@ -27,7 +27,7 @@ Con[G]sume me from the inside out, Lord
 Be[G]come my embrace
 To [Dm]love You from the inside out
 
-[Bridge]
+{comment: Bridge}
 [C]And the cry of my [F]heart
 Is to [G]bring You [Am]praise
 [F]From the inside [G]out

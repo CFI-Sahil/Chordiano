@@ -3,7 +3,7 @@
 {category: Praise}
 {key: A}
 
-[Verse]
+{comment: Verse}
 [A]My Jesus, my [E]Saviour
 [F#m]Lord there is [E]none like [D]You
 [A/C#]All of my [D]days, I want to [A/E]praise
@@ -13,7 +13,7 @@
 [A/E]Let every breath, all that I am
 [F#m]Never [A/C#]cease to [D]wor[G]ship [D/F#]You [Esus] [E]
 
-[Chorus]
+{comment: Chorus}
 [A]Shout to the [F#m]Lord, all the [D]earth let us [Esus]sing [E]
 [A]Power and [F#m]majesty, [D]praise to the [Esus]King [E]
 [F#m]Mountains bow down, and the [D]seas will roar

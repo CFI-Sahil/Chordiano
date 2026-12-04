@@ -3,7 +3,7 @@
 {category: Worship}
 {key: D}
 
-[Verse 1]
+{comment: Verse 1}
 [D]In the [D/F#]darkness, we were [G]waiting
 Without [A]hope, without [D]light
 Till from [D/F#]heaven, You came [G]running
@@ -13,13 +13,13 @@ To a [A]virgin came the [D]Word
 From a [D/F#]throne of endless [G]glory
 To a [A]cradle in the [D]dirt
 
-[Chorus]
+{comment: Chorus}
 [D]Praise the Father, [G2]praise the Son
 [Bm7]Praise the Spirit, [D/A]Three in [A]One
 [D]God of glory, [G2]Majesty
 [Bm7]Praise forever [G2]to the [A]King of [D]Kings
 
-[Verse 2]
+{comment: Verse 2}
 [D]To re[D/F#]veal the kingdom [G]coming
 And to [A]reconcile the [D]lost
 To re[D/F#]deem the whole cre[G]ation
@@ -29,7 +29,7 @@ You [A]saw to the other [D]side
 Knowing [D/F#]this was our sal[G]vation
 Jesus, [A]for our sake You [D]died
 
-[Verse 3]
+{comment: Verse 3}
 [Bm]And the morning that You [G]rose
 All of [A]heaven held its [D]breath
 Till that [Bm]stone was moved for [G]good

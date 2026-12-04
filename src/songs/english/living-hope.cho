@@ -3,7 +3,7 @@
 {category: Worship}
 {key: G}
 
-[Verse 1]
+{comment: Verse 1}
 [G]How great the chasm that [Dsus]lay between us
 [C2]How high the mountain I [Em7]could not [Dsus]climb
 [G]In desperation I [Dsus]turned to heaven
@@ -13,7 +13,7 @@
 [G]The work is finished, the [Dsus]end is written
 [C]Jesus [Dsus]Christ, my living [G]hope
 
-[Verse 2]
+{comment: Verse 2}
 [G]Who could imagine so [Dsus]great a mercy
 [C2]What heart could fathom such [Em7]boundless [Dsus]grace
 [G]The God of ages stepped [Dsus]down from glory
@@ -23,14 +23,14 @@
 [G]Beautiful Savior, I'm [Dsus]Yours forever
 [C]Jesus [Dsus]Christ, my living [G]hope
 
-[Chorus]
+{comment: Chorus}
 [C2]Halle[G]lujah, [Dsus]praise the One who [Em7]set me free
 [C2]Halle[G]lujah, [D]death has lost its [Em7]grip on me
 [C2]You have broken every [G]chain
 [D]There's salvation in Your [Em7]name
 [G/D]Jesus [C2]Christ, my [Dsus]living [G]hope
 
-[Verse 3]
+{comment: Verse 3}
 [G]Then came the morning that [Dsus]sealed the promise
 [C2]Your buried body be[Em]gan to [Dsus]breathe
 [G]Out of the silence, the [Dsus]Roaring Lion

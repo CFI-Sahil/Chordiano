@@ -3,7 +3,7 @@
 {category: Praise}
 {key: G}
 
-[Verse 1]
+{comment: Verse 1}
 [G]We worship the God who was
 We worship the God who is
 [Em]We worship the [D]God who evermore will [C]be
@@ -11,7 +11,7 @@ We worship the God who is
 He parted the raging sea
 [Em]My God, He [D]holds the victo[C]ry
 
-[Chorus]
+{comment: Chorus}
 There's [G]joy in the house of the Lord
 There's [D]joy in the house of the Lord today
 And we [C]won't be quiet, we shout out Your praise
@@ -19,7 +19,7 @@ There's [G]joy in the house of the Lord
 Our [D]God is surely in this place
 And we [C]won't be quiet, we shout out Your praise
 
-[Verse 2]
+{comment: Verse 2}
 [G]We sing to the God who heals
 We sing to the God who saves
 [Em]We sing to the [D]God who always makes a [C]way
@@ -27,7 +27,7 @@ We sing to the God who saves
 Then He rose up from that grave
 [Em]My God's still [D]rolling stones a[C]way
 
-[Bridge]
+{comment: Bridge}
 [G]We were the beggars, [D/F#]now we're royalty
 [Em]We were the prisoners, [C]now we're running free
 [G]We are forgiven, [D/F#]accepted

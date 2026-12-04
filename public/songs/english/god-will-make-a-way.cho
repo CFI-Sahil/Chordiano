@@ -3,7 +3,7 @@
 {category: Worship}
 {key: G}
 
-[Chorus]
+{comment: Chorus}
 [G]God will make a [D]way
 [C]Where there seems to be no [G]way
 [C]He works in ways we [G]cannot see
@@ -14,7 +14,7 @@
 [C]He will make a [D]way
 [C]He will [D]make a [G]way
 
-[Bridge]
+{comment: Bridge}
 [Eb]By a roadway in the [F]wilderness He'll [Bb]lead me
 [Eb]And rivers in the [F]desert will I [Gm]see
 [C]Heaven and earth will [D]fade

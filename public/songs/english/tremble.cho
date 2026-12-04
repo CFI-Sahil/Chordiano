@@ -3,25 +3,25 @@
 {category: Worship}
 {key: C}
 
-[Verse 1]
+{comment: Verse 1}
 [Am]Peace, [F]bring it all to [C]peace, the storms surrounding me
 [G]Let it break at Your name
 
-[Verse 2]
+{comment: Verse 2}
 [Am]Still, [F]call the sea to [C]still, the rage in me to still
 [G]Every wave at Your name
 
-[Chorus]
+{comment: Chorus}
 [F]Jesus, [Am]Jesus, You make the [G]darkness tremble
 [F]Jesus, [Am]Jesus, You silence [G]fear
 [F]Jesus, [Am]Jesus, You make the [G]darkness tremble
 [F]Jesus, [Am]Je[G]sus
 
-[Verse 3]
+{comment: Verse 3}
 [Am]Breathe, [F]call these bones to [C]live, call these lungs to sing
 [Em]Once again, I will praise
 
-[Bridge]
+{comment: Bridge}
 [F]Your name is a [C]light that the [G]shadows can't deny
 [F]Your name cannot be [Am]overcome
 [F]Your name is a[C]live forever [G]lifted high

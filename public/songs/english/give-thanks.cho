@@ -3,13 +3,13 @@
 {category: Worship}
 {key: F}
 
-[Verse]
+{comment: Verse}
 [F]Give thanks with a [C/E]grateful heart
 [Dm]Give thanks to the [Am]Holy One
 [Bb]Give thanks because He's [F]given
 [Eb]Jesus [Dm]Christ, His [Csus4]Son [C]
 
-[Chorus]
+{comment: Chorus}
 [Am]And now let the [Dm]weak say, "I am [Gm]strong"
 Let the [C7]poor say, "I am [Am]rich"
 Be[Dm]cause of what the [Bb]Lord has done for [C]us
@@ -17,5 +17,5 @@ Be[Dm]cause of what the [Bb]Lord has done for [C]us
 Let the [C7]poor say, "I am [Am]rich"
 Be[Dm]cause of what the [Bb]Lord has done for [Csus4]us [C]
 
-[Outro]
+{comment: Outro}
 Give [F]thanks

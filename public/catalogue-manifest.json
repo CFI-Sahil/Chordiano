@@ -1,7 +1,7 @@
 {
-  "catalogueVersion": "3ee2e80f742c",
-  "generatedAt": "2026-12-03T17:42:15.086Z",
-  "totalSongs": 327,
+  "catalogueVersion": "d8ee15772312",
+  "generatedAt": "2026-12-04T13:34:46.493Z",
+  "totalSongs": 337,
   "songs": [
     {
       "id": "aa-prabhu-yeshu-aa",
@@ -93,7 +93,7 @@
       "filePath": "hindi/aao-milke-stuthi-karenge.cho",
       "url": "/songs/hindi/aao-milke-stuthi-karenge.cho",
       "version": 1,
-      "checksum": "e368f9d57e5c351ab15727acc8cb0c45f4df4d5faa994be38b32a716d89d2ea0"
+      "checksum": "2c97b75501e22a70538829a97451bd9b1cc1ef445f1a1c499a079e4a9c2996c4"
     },
     {
       "id": "aao-stuti-karen-naachen-aur-gaaye",
@@ -224,8 +224,10 @@
     {
       "id": "aatma-mandrata",
       "title": "Aatma Mandrata",
+      "romanTitle": "आत्मा मंडराता",
       "normalizedTitles": [
-        "aatma mandrata"
+        "aatma mandrata",
+        "आत्मा मंडराता"
       ],
       "language": "Hindi",
       "category": "Worship",
@@ -233,7 +235,7 @@
       "filePath": "hindi/aatma-mandrata.cho",
       "url": "/songs/hindi/aatma-mandrata.cho",
       "version": 1,
-      "checksum": "980dfd20d327062d81795cfe5c55d0b0e246bc2b7534552b0f3617e8e25b9112"
+      "checksum": "60c78ed774449ece3b1392bb4aa8125c126f04b280f2f0b585c053523e6e79b2"
     },
     {
       "id": "aatma-se-bhar-de-mujhe",
@@ -279,7 +281,7 @@
       "filePath": "hindi/alpha-or-omega-aadi-or-anat.cho",
       "url": "/songs/hindi/alpha-or-omega-aadi-or-anat.cho",
       "version": 1,
-      "checksum": "d3ad510fa6526dcfd73b4d0e9d731d851ab5fdd7c1db6d731cc8b2106db74a68"
+      "checksum": "4355f96889b33c2e6b54123f0c76e8680cda1c9964a49ff959a16fbe9befebd0"
     },
     {
       "id": "anand-hi-anand",
@@ -340,6 +342,22 @@
       "url": "/songs/hindi/aya-hun-main-tere-dar-par.cho",
       "version": 1,
       "checksum": "ae704fd7a06fe0d9ed558c89a094765e36cd6ea74ba33e4f04674f2e85e77d3b"
+    },
+    {
+      "id": "aye-mere-dil-kyun-hai-udaas",
+      "title": "Aye Mere Dil Kyun Hai Udaas",
+      "romanTitle": "ए मेरे दिल क्यों है उदास",
+      "normalizedTitles": [
+        "aye mere dil kyun hai udaas",
+        "ए मेरे दिल क्यों है उदास"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Gm",
+      "filePath": "hindi/aye-mere-dil-kyun-hai-udaas.cho",
+      "url": "/songs/hindi/aye-mere-dil-kyun-hai-udaas.cho",
+      "version": 1,
+      "checksum": "526ac66713e40960b0dc4f2c3ac2db4ebb76cc4d427b65c8833c631e74e7c644"
     },
     {
       "id": "azaad-hoon",
@@ -413,7 +431,7 @@
       "filePath": "hindi/chahe-tum-ko-dilse.cho",
       "url": "/songs/hindi/chahe-tum-ko-dilse.cho",
       "version": 1,
-      "checksum": "1cfde08e622991e63d03a5d2ba0f025d8bbdad87e5869cfe7883f8471c0ab534"
+      "checksum": "ec22795a5a1e48d494173fffd527e9a184328e94f8ae9a030335fd0a2fff5b28"
     },
     {
       "id": "chala-main-tha",
@@ -819,7 +837,7 @@
       "filePath": "hindi/ho-mahima.cho",
       "url": "/songs/hindi/ho-mahima.cho",
       "version": 1,
-      "checksum": "52cb3929efa51cef4e4d3c44d25dc51d66351596b73b03b8f77b188438774e04"
+      "checksum": "40872fc2bd7d4f0cebfdc75a42c6c54bcb321cb624f0e73c48a66a3793b1f664"
     },
     {
       "id": "ho-teri-stuti-aur-aradhana",
@@ -896,6 +914,22 @@
       "checksum": "956376de318e816b973a51e55841554fce4f837455ccb257774e051644581853"
     },
     {
+      "id": "jai-dene-wale-prabhu-yeshu-ko",
+      "title": "Jai Dene Wale Prabhu Yeshu Ko",
+      "romanTitle": "जय देने वाले प्रभु यीशु को",
+      "normalizedTitles": [
+        "jai dene wale prabhu yeshu ko",
+        "जय देने वाले प्रभु यीशु को"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "C",
+      "filePath": "hindi/jai-dene-wale-prabhu-yeshu-ko.cho",
+      "url": "/songs/hindi/jai-dene-wale-prabhu-yeshu-ko.cho",
+      "version": 1,
+      "checksum": "203f388c767c089d9775c0b9906eb5f2a8de095b6b64fd3ac1da068e4876a63d"
+    },
+    {
       "id": "jai-jai-naam",
       "title": "Jai Jai Naam",
       "romanTitle": "जय जय नाम",
@@ -970,6 +1004,22 @@
       "url": "/songs/hindi/jeevan-se-bhi-uttam-teri-karuna.cho",
       "version": 1,
       "checksum": "f1753f49e2a83efd4ffd2c48cff4072d3968320e7673a558445f975c37b7da83"
+    },
+    {
+      "id": "jhoomo-nacho-khushi-se-aaj",
+      "title": "Jhoomo Nacho Khushi Se Aaj",
+      "romanTitle": "झूमो नाचो खुशी से आज",
+      "normalizedTitles": [
+        "jhoomo nacho khushi se aaj",
+        "झूमो नाचो खुशी से आज"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "Em",
+      "filePath": "hindi/jhoomo-nacho-khushi-se-aaj.cho",
+      "url": "/songs/hindi/jhoomo-nacho-khushi-se-aaj.cho",
+      "version": 1,
+      "checksum": "b8cde6b7ea677aba09295846104a1e2bcf1783cda453c8d0540b4501a0134de9"
     },
     {
       "id": "kaisa-anokha-tera-pyar-hai",
@@ -1158,6 +1208,22 @@
       "checksum": "7f4f244cdc86e0ae7fff802f5af6677a7b98c0d50d18e696b1592f757bc92dfc"
     },
     {
+      "id": "kya-din-khushi-ka-aaya",
+      "title": "Kya Din Khushi Ka Aaya",
+      "romanTitle": "क्या दिन खुशी का आया",
+      "normalizedTitles": [
+        "kya din khushi ka aaya",
+        "क्या दिन खुशी का आया"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "A",
+      "filePath": "hindi/kya-din-khushi-ka-aaya.cho",
+      "url": "/songs/hindi/kya-din-khushi-ka-aaya.cho",
+      "version": 1,
+      "checksum": "7f910627397a0f5daed3d0660b67a72628ca7bc3ec7aa79ad731abf2f5df0b51"
+    },
+    {
       "id": "le-chal-muje",
       "title": "Le Chal Muje",
       "normalizedTitles": [
@@ -1186,6 +1252,22 @@
       "url": "/songs/hindi/mahan-tu-hai-mahan.cho",
       "version": 1,
       "checksum": "afa5168ebf05b4db61074023d8da335793133e5c42b0895c7218b7924adae0d2"
+    },
+    {
+      "id": "mahima-ho-prashansa-ho",
+      "title": "Mahima Ho Prashansa Ho",
+      "romanTitle": "महिमा हो प्रशंसा हो",
+      "normalizedTitles": [
+        "mahima ho prashansa ho",
+        "महिमा हो प्रशंसा हो"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/mahima-ho-prashansa-ho.cho",
+      "url": "/songs/hindi/mahima-ho-prashansa-ho.cho",
+      "version": 1,
+      "checksum": "86f2a73b15164cda2f701297c1aff8f04de5a87b52b1c31c024536bb4bfcec30"
     },
     {
       "id": "mahima-mahima-ho-teri",
@@ -1233,7 +1315,7 @@
       "filePath": "hindi/man-mandir-mein-yeshu-aaya.cho",
       "url": "/songs/hindi/man-mandir-mein-yeshu-aaya.cho",
       "version": 1,
-      "checksum": "29516e3d52826faba5b5570bbc98b0c619c04e8813600599734ea706cc988294"
+      "checksum": "b82c4417d03dbea7aecc9187e386a26b121928735b84947ee02f27bcd8f8a03f"
     },
     {
       "id": "mera-dil-bane-tera-sinhasan",
@@ -1511,7 +1593,7 @@
       "filePath": "hindi/neele-aasman-ke-paar-jayenge.cho",
       "url": "/songs/hindi/neele-aasman-ke-paar-jayenge.cho",
       "version": 1,
-      "checksum": "f72a186f8658c49422d23461673829827de1634e9b23b8816b8fbb9cf634c73c"
+      "checksum": "35da7f7d30c54f3dfb85a5542c3f46fe66dff8e83d67f058cb3270c1143fc637"
     },
     {
       "id": "papa-bridge-music",
@@ -1558,6 +1640,38 @@
       "url": "/songs/hindi/pavitra-aatma-aa.cho",
       "version": 1,
       "checksum": "b28b32494def49628ea24fa9d0b7719ec24001bbce68a7bbafda41ef4d488ec8"
+    },
+    {
+      "id": "pavitra-pavitra-hai-tu-prabhu",
+      "title": "Pavitra Pavitra Hai Tu Prabhu",
+      "romanTitle": "पवित्र पवित्र है तू प्रभु",
+      "normalizedTitles": [
+        "pavitra pavitra hai tu prabhu",
+        "पवित्र पवित्र है तू प्रभु"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/pavitra-pavitra-hai-tu-prabhu.cho",
+      "url": "/songs/hindi/pavitra-pavitra-hai-tu-prabhu.cho",
+      "version": 1,
+      "checksum": "9193543e095c2ee1aa3441f6e8c528a7c5c1c3bfbbe70533289dfadb98e76077"
+    },
+    {
+      "id": "phir-ek-baar",
+      "title": "Phir Ek Baar",
+      "romanTitle": "फिर एक बार",
+      "normalizedTitles": [
+        "phir ek baar",
+        "फिर एक बार"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "hindi/phir-ek-baar.cho",
+      "url": "/songs/hindi/phir-ek-baar.cho",
+      "version": 1,
+      "checksum": "9acce3867c031c74f03efc1643a5eaa026dec3810bbcf0420c097beaed62dcfb"
     },
     {
       "id": "prabhu-ka-dhanyawad-karunga",
@@ -1714,6 +1828,22 @@
       "url": "/songs/hindi/rooh-e-paak-khudawanda.cho",
       "version": 1,
       "checksum": "4c1194934304f07b6b86c92692b220ce2d8ee85cb3a709f14706093a443dd47a"
+    },
+    {
+      "id": "saari-shristi-ke-malik",
+      "title": "Saari Shristi Ke Malik",
+      "romanTitle": "सारी सृष्टि के मालिक",
+      "normalizedTitles": [
+        "saari shristi ke malik",
+        "सारी सृष्टि के मालिक"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "E",
+      "filePath": "hindi/saari-shristi-ke-malik.cho",
+      "url": "/songs/hindi/saari-shristi-ke-malik.cho",
+      "version": 1,
+      "checksum": "d885694aa77a4ef8e1f91feb07583b95fe53a81018fcdbe38b132e32ebaaf70b"
     },
     {
       "id": "sada-main-stuti-karunga",
@@ -1883,7 +2013,7 @@
       "filePath": "hindi/shor-duniya-mein.cho",
       "url": "/songs/hindi/shor-duniya-mein.cho",
       "version": 1,
-      "checksum": "cbb6711d9769204ca1f97a430f044b9cfa23b7ed8f358973403a0ad66c7293b2"
+      "checksum": "9c58834cf4ad246cc61b06741b8d1d269f9fedce096ca75b7486fa466ee80cd1"
     },
     {
       "id": "shukriya",
@@ -2022,6 +2152,22 @@
       "url": "/songs/hindi/tere-bina-yeshua.cho",
       "version": 1,
       "checksum": "44f4c4e172bd21a43c16bb298c183b9c3431cb14e0a0d242c4d8a7774967d63d"
+    },
+    {
+      "id": "tere-chhune-se-yeshu",
+      "title": "Tere Chhune Se Yeshu",
+      "romanTitle": "तेरे छूने से यीशु",
+      "normalizedTitles": [
+        "tere chhune se yeshu",
+        "तेरे छूने से यीशु"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "Em",
+      "filePath": "hindi/tere-chhune-se-yeshu.cho",
+      "url": "/songs/hindi/tere-chhune-se-yeshu.cho",
+      "version": 1,
+      "checksum": "964d57f2bf77e618f7b5abf24b9db4980931650b8d4932bfcc64260cfe963b15"
     },
     {
       "id": "tere-jaisa-kaun-hai",
@@ -2363,7 +2509,7 @@
       "filePath": "hindi/tu-pyar-ka-sagar.cho",
       "url": "/songs/hindi/tu-pyar-ka-sagar.cho",
       "version": 1,
-      "checksum": "4525ebbe9a526b1db9aefc29b2eec9578cf4be14f01a59f917ac22d01c16ef19"
+      "checksum": "567b5236e55187d331d4c09a05b6b433f7d2ebcc152c2578f109facfe9764139"
     },
     {
       "id": "tu-raj-kare",
@@ -2441,7 +2587,7 @@
       "filePath": "hindi/uthate-hain-tera-naam.cho",
       "url": "/songs/hindi/uthate-hain-tera-naam.cho",
       "version": 1,
-      "checksum": "3de3495c7b0972f331eacf2697b219ec1778a268aabe93e9f1cf396fc230a6a7"
+      "checksum": "5a52b05efa0087db445db7894007afbaa0da3d3e268ca140ee2a80fdb4e70f39"
     },
     {
       "id": "utho-jawano-tum",
@@ -2689,7 +2835,7 @@
       "filePath": "hindi/yeshu-masih-deta-khushi.cho",
       "url": "/songs/hindi/yeshu-masih-deta-khushi.cho",
       "version": 1,
-      "checksum": "c4a92add1cedf47771a6bcd1c8e1a8ba4a7fe89179f28deae2fa46a9e847f793"
+      "checksum": "05d15245de8c34901f0d6898db3166535c671260c874a478c3d4290984a7d271"
     },
     {
       "id": "yeshu-masih-tere-jaisa-koi-nahi",
@@ -2705,7 +2851,7 @@
       "filePath": "hindi/yeshu-masih-tere-jaisa-koi-nahi.cho",
       "url": "/songs/hindi/yeshu-masih-tere-jaisa-koi-nahi.cho",
       "version": 1,
-      "checksum": "6b67bdac67dd774a4cf61c3765362defbad736c0095a1970ea8f3ba88febbf10"
+      "checksum": "40619fabab132aa4f24a294745577fd2937bb55c3a472171cf66747c7b456051"
     },
     {
       "id": "yeshu-mera-raja",
@@ -2939,7 +3085,7 @@
       "filePath": "english/10000-reasons.cho",
       "url": "/songs/english/10000-reasons.cho",
       "version": 1,
-      "checksum": "50cb451a309c7ad476117cb5190227a3c673068f30e59ecd6254b2a9ed485028"
+      "checksum": "010b6e8d08d0e3eebaf0a4a3db9552c1246dd30b48909f69594b769b2c7ddf07"
     },
     {
       "id": "a-mighty-fortress-is-our-god",
@@ -2953,7 +3099,7 @@
       "filePath": "english/a-mighty-fortress-is-our-god.cho",
       "url": "/songs/english/a-mighty-fortress-is-our-god.cho",
       "version": 1,
-      "checksum": "ce6e44993eb43f2df82922b74b441b92a0bfe9a56ec063d6a89eec1120cf4262"
+      "checksum": "5d5ca64873c7182f1cf4c7cbab2ec63be04d5f305e1f5598691b4cad0f3270b4"
     },
     {
       "id": "above-all",
@@ -2967,7 +3113,7 @@
       "filePath": "english/above-all.cho",
       "url": "/songs/english/above-all.cho",
       "version": 1,
-      "checksum": "7858a6d40b0e04f9302067a0bd51b24f5879b51ef996ed8621a52a22d8a34d7b"
+      "checksum": "6bba740a98da758749cf2be9577e37632f4f32828809694864397ac018c8f9d8"
     },
     {
       "id": "amazing-grace-my-chains-are-gone",
@@ -2981,7 +3127,7 @@
       "filePath": "english/amazing-grace-my-chains-are-gone.cho",
       "url": "/songs/english/amazing-grace-my-chains-are-gone.cho",
       "version": 1,
-      "checksum": "77734b97b18a1b5e74af32a1306990da64e1aea79748ac47e729f23ddf7e7bcb"
+      "checksum": "0799130b28ec08d50b72730246a48daa0e85f4e200331c89547ccd26db8b6311"
     },
     {
       "id": "amazing-grace",
@@ -2995,7 +3141,7 @@
       "filePath": "english/amazing-grace.cho",
       "url": "/songs/english/amazing-grace.cho",
       "version": 1,
-      "checksum": "1a56917cfc8cac28fd66e42aaaf43cbf377f65881db81aeb779c9bd8b5f577aa"
+      "checksum": "51856f4f5541fa1b94d17851e1e59af93727749f8cb3a0bb3ef02bca6ec288d5"
     },
     {
       "id": "as-the-deer",
@@ -3009,7 +3155,7 @@
       "filePath": "english/as-the-deer.cho",
       "url": "/songs/english/as-the-deer.cho",
       "version": 1,
-      "checksum": "c2f234cb0a277fcf0b5199c9ad33c5c593fba4110d3043693f2f4bc5fbce13f4"
+      "checksum": "8cbbf31d7290a5001c4376d1a41e85cd842c88de9046d58f7d6a32ed3a2fa577"
     },
     {
       "id": "at-the-cross-love-ran-red",
@@ -3023,7 +3169,7 @@
       "filePath": "english/at-the-cross-love-ran-red.cho",
       "url": "/songs/english/at-the-cross-love-ran-red.cho",
       "version": 1,
-      "checksum": "97ff9816713bf22cde58d8d8d70a9b84347182e8066c358abab33880bf9f7aad"
+      "checksum": "f9490888c5efb92edb74e18a734b656cf76852cb870a605232ae626628d59f30"
     },
     {
       "id": "battle-belongs",
@@ -3037,7 +3183,7 @@
       "filePath": "english/battle-belongs.cho",
       "url": "/songs/english/battle-belongs.cho",
       "version": 1,
-      "checksum": "a5a5019c8a7249b381950eaf5df37dfa79985e3e21b789d8c7acfd58bb3c1f6a"
+      "checksum": "2a620b5e8552894c648b9e23c5f04a7e8b23f668f65ccbe34aaf2478a0e86e21"
     },
     {
       "id": "be-thou-my-vision",
@@ -3051,7 +3197,7 @@
       "filePath": "english/be-thou-my-vision.cho",
       "url": "/songs/english/be-thou-my-vision.cho",
       "version": 1,
-      "checksum": "b6f8437c67769f6209712ee46061a66c279b86ca9d1c50593f7c0bd6369446e0"
+      "checksum": "61599fa4e363f40fb369369ca087ded36f084ac20a50235bbb81f10ad84efaf7"
     },
     {
       "id": "be-unto-your-name",
@@ -3065,7 +3211,7 @@
       "filePath": "english/be-unto-your-name.cho",
       "url": "/songs/english/be-unto-your-name.cho",
       "version": 1,
-      "checksum": "935b5c614fc44dc9ffe719f3fbb654c4c9712a2f6535f0b1c96aff9ac738f9cd"
+      "checksum": "7951ca1e68f326cd07ace247a23a937f1a29f50159cd286ce4e7a67be73cc6e6"
     },
     {
       "id": "because-he-lives",
@@ -3079,7 +3225,7 @@
       "filePath": "english/because-he-lives.cho",
       "url": "/songs/english/because-he-lives.cho",
       "version": 1,
-      "checksum": "fc8efb6985405b0feb161da7056eac64297c453e7847bb87cf7dc15d94d86f41"
+      "checksum": "6a9bf3960728da38379f21c8d6346e4ec2c8681f352b56593404412be8108d52"
     },
     {
       "id": "before-the-throne-of-god-above",
@@ -3093,7 +3239,7 @@
       "filePath": "english/before-the-throne-of-god-above.cho",
       "url": "/songs/english/before-the-throne-of-god-above.cho",
       "version": 1,
-      "checksum": "5ac0de4f2dad4891890bed8982b3b1cc8ca962a575f87e2fac8571872b4c6082"
+      "checksum": "6f2ed52168539115c224a69b7c8918c8a6d2e16856432de2b21929f1d63f663a"
     },
     {
       "id": "blessed-assurance",
@@ -3107,7 +3253,7 @@
       "filePath": "english/blessed-assurance.cho",
       "url": "/songs/english/blessed-assurance.cho",
       "version": 1,
-      "checksum": "bf46430fe2cb1e8467c7115289fcc5e9e948a819a67365464ca896d27c67f865"
+      "checksum": "b3cfceb45d17c36e07903a71180097d6eae01ce74819e3f79d4deeb6b004e905"
     },
     {
       "id": "blessed-be-your-name",
@@ -3121,7 +3267,7 @@
       "filePath": "english/blessed-be-your-name.cho",
       "url": "/songs/english/blessed-be-your-name.cho",
       "version": 1,
-      "checksum": "9521df4f8b4fafa63a10092c7ba2cea3e80f0e7744962e9c0359840da75453b5"
+      "checksum": "1e905a9f47197944ed091c475ef39d8f977d266d00184a8f908afa053a4a652a"
     },
     {
       "id": "break-every-chain",
@@ -3135,7 +3281,7 @@
       "filePath": "english/break-every-chain.cho",
       "url": "/songs/english/break-every-chain.cho",
       "version": 1,
-      "checksum": "4bc671d96de3011e5e5f36e5a54d756efd016c83c5a0d954878b31339f9a3b0a"
+      "checksum": "381afa4b2c544776baa94ff2de07947c3813a3c0884afc6c3a16b24a5739ee72"
     },
     {
       "id": "broken-vessels",
@@ -3149,7 +3295,7 @@
       "filePath": "english/broken-vessels.cho",
       "url": "/songs/english/broken-vessels.cho",
       "version": 1,
-      "checksum": "8eefda9d33a821d49bd724b8b764d1545de7c56aef0c996201710899dacb3fd7"
+      "checksum": "83d1c77f7d6052e6e1d48b06e084244645df21e195538efebb3006829fe51ca6"
     },
     {
       "id": "build-my-life",
@@ -3163,7 +3309,7 @@
       "filePath": "english/build-my-life.cho",
       "url": "/songs/english/build-my-life.cho",
       "version": 1,
-      "checksum": "5dc9c83bfa8390eeeb9fe9577b37b9ad3793e701fbb661be7cf78093044b74a2"
+      "checksum": "0510019926fef10ee0a4f1d5c592521958bb0b5b8c9c28baaf714a270ae1fdf4"
     },
     {
       "id": "christ-is-enough",
@@ -3177,7 +3323,7 @@
       "filePath": "english/christ-is-enough.cho",
       "url": "/songs/english/christ-is-enough.cho",
       "version": 1,
-      "checksum": "a2f0268d4e3057d267c82ed3ee6269dbb1bf24508c981bb08c700c467eb562a7"
+      "checksum": "968e0f8fd050c0a66642534aedb30f49e74eb78043f5520de3d668aea1a036e5"
     },
     {
       "id": "cornerstone",
@@ -3191,7 +3337,7 @@
       "filePath": "english/cornerstone.cho",
       "url": "/songs/english/cornerstone.cho",
       "version": 1,
-      "checksum": "04c2337ecdb845a6a8293a0dd7589d52d71773e69a98cb29c2943b3aa199b6f3"
+      "checksum": "4d45ef17a90a48ae6a970806b40b05617c92d36ab4e7397773b1979644dacde7"
     },
     {
       "id": "crown-him-with-many-crowns",
@@ -3205,7 +3351,7 @@
       "filePath": "english/crown-him-with-many-crowns.cho",
       "url": "/songs/english/crown-him-with-many-crowns.cho",
       "version": 1,
-      "checksum": "a2ca95e8bad4247e2b8e7c2448bff46e21b62d46113b2aceaf5a2130e698a2aa"
+      "checksum": "5323eaf11c86961f787ca5f2e81c1f084488e1f53c38d3f01f054aca3018a8f3"
     },
     {
       "id": "days-of-elijah",
@@ -3219,7 +3365,7 @@
       "filePath": "english/days-of-elijah.cho",
       "url": "/songs/english/days-of-elijah.cho",
       "version": 1,
-      "checksum": "728f5281d7cd81104f95c48513a6d4ba635b05612f5a9c93ce74386482725218"
+      "checksum": "7a5e775ef480615e22970ce3b52c25da518cddd3c9e079d92008eccffd57098a"
     },
     {
       "id": "draw-me-close",
@@ -3233,7 +3379,7 @@
       "filePath": "english/draw-me-close.cho",
       "url": "/songs/english/draw-me-close.cho",
       "version": 1,
-      "checksum": "df0209a898e12cde39464f82db9c12a4016e095477b42779865c03383ec74794"
+      "checksum": "0f77935e16ef4a9fe064c35ada460e68336e59e1fb25d3077dbea03eefaf6c6a"
     },
     {
       "id": "egypt",
@@ -3247,7 +3393,7 @@
       "filePath": "english/egypt.cho",
       "url": "/songs/english/egypt.cho",
       "version": 1,
-      "checksum": "035a4019ca5b9ee1e78b8583dced935f7a3257bed17a01a5e17c8699e1b2e49b"
+      "checksum": "2677d62b742da2bc180ff9f414d3c43722714909d9b73ffc8fb9c2aa82e3ba5f"
     },
     {
       "id": "firm-foundation",
@@ -3261,7 +3407,7 @@
       "filePath": "english/firm-foundation.cho",
       "url": "/songs/english/firm-foundation.cho",
       "version": 1,
-      "checksum": "b629fb59ed5d0f5873d7074c349cabdc6bb15d460cb274f3e8a202136355a164"
+      "checksum": "5e4fcd79673d02386e82477146873cf12527bd6746ea8007cc00b3c410e25fbe"
     },
     {
       "id": "forever-kari-jobe",
@@ -3275,7 +3421,7 @@
       "filePath": "english/forever-kari-jobe.cho",
       "url": "/songs/english/forever-kari-jobe.cho",
       "version": 1,
-      "checksum": "2aa3dd874bf25733f687136872103fd948984e6d8542ff328884abc29d8a8e04"
+      "checksum": "bd5795b460379a98112add3fdaff2ae288b191673eb2bca43d81d5fa781931bf"
     },
     {
       "id": "forever-reign",
@@ -3289,7 +3435,7 @@
       "filePath": "english/forever-reign.cho",
       "url": "/songs/english/forever-reign.cho",
       "version": 1,
-      "checksum": "79598be000eccd7f93cc37dbcd831419163158cccad576a595e47dd8b3b27778"
+      "checksum": "9b45f03f8ea8678cc288b81479ae2af4e82f2e6538c19b76a398651e56364907"
     },
     {
       "id": "forever",
@@ -3303,7 +3449,7 @@
       "filePath": "english/forever.cho",
       "url": "/songs/english/forever.cho",
       "version": 1,
-      "checksum": "434ce5ed914fca5cb9fae8ca1176e930cc360f904731828e551890b3feb82d3f"
+      "checksum": "2f8f04a34a48b8cf197a84ff44d93b112f89311a5ec8c3b398b35fa3a7b72398"
     },
     {
       "id": "from-the-inside-out",
@@ -3317,7 +3463,7 @@
       "filePath": "english/from-the-inside-out.cho",
       "url": "/songs/english/from-the-inside-out.cho",
       "version": 1,
-      "checksum": "3a4521a4cd7a7ff79a1273e47e5c4a21c89497b1d176885414a58e8425257feb"
+      "checksum": "d12a431b23198fb391f9fac099c0299f75d7dda26e76e63b309d62a83a86d8c6"
     },
     {
       "id": "give-thanks",
@@ -3331,7 +3477,7 @@
       "filePath": "english/give-thanks.cho",
       "url": "/songs/english/give-thanks.cho",
       "version": 1,
-      "checksum": "11fcc34f0376d33eb9e59fd6135c2349c02fee49e621d4e1371f05eb6086675f"
+      "checksum": "55acbbc91b8e8cd9458e2d52420099d395e1a3e857e48c6c726575a99d6203fa"
     },
     {
       "id": "god-will-make-a-way",
@@ -3345,7 +3491,7 @@
       "filePath": "english/god-will-make-a-way.cho",
       "url": "/songs/english/god-will-make-a-way.cho",
       "version": 1,
-      "checksum": "238b74d0ec9213df3fc3b5c39f0690cb548ab648d9fc6502d9c4d0fcb04076b6"
+      "checksum": "c9a7d1d378c33312a09500dd531f8c2ea6a654cc9e80272fd6b8572d02ef7313"
     },
     {
       "id": "good-good-father",
@@ -3359,7 +3505,7 @@
       "filePath": "english/good-good-father.cho",
       "url": "/songs/english/good-good-father.cho",
       "version": 1,
-      "checksum": "f3a37b4874222b30d03358969e20e36fc7d28183b00de24e6ede2668b4f295ae"
+      "checksum": "4666f272c16badafb87e0b3d4ebba54c8959066bffe41517324a9990ef6c6b91"
     },
     {
       "id": "goodness-of-god",
@@ -3373,7 +3519,7 @@
       "filePath": "english/goodness-of-god.cho",
       "url": "/songs/english/goodness-of-god.cho",
       "version": 1,
-      "checksum": "f47c026279455e954942e2f7fe43434c8665f5ffb7ecbec1f3c29bfc3a8c144e"
+      "checksum": "d306f2b647cdd934110a5635aee0f142754711288a723753b5f0681c1e0e5c6f"
     },
     {
       "id": "gratitude",
@@ -3387,7 +3533,7 @@
       "filePath": "english/gratitude.cho",
       "url": "/songs/english/gratitude.cho",
       "version": 1,
-      "checksum": "59abf2d271c5dde4dc62d0cf9321bdecf7099c345a58b5afb7da4e4ffaa5398f"
+      "checksum": "94c5902968d33e25962f252c559bb97ea32ca5a4742f5425fa07f8fe06c3529c"
     },
     {
       "id": "graves-into-gardens",
@@ -3401,7 +3547,7 @@
       "filePath": "english/graves-into-gardens.cho",
       "url": "/songs/english/graves-into-gardens.cho",
       "version": 1,
-      "checksum": "50bc4271f1c8985e9ce77e5ed61855d9fd7c182858bbddaa84972b20c6654497"
+      "checksum": "77e7bc37145f8322dbb36e5e1e7da1de8c5c1b0d1dd3ea72d6440339019f09cd"
     },
     {
       "id": "great-are-you-lord",
@@ -3415,7 +3561,7 @@
       "filePath": "english/great-are-you-lord.cho",
       "url": "/songs/english/great-are-you-lord.cho",
       "version": 1,
-      "checksum": "5cc64517bee30bc3f039c353a311494dfb962384d38c26f25fbaa1bb3cf9b1a9"
+      "checksum": "9b0811c57e6f8089b51eeb64c47a336193560d40bef0c3b5e51b9d4e1091e40e"
     },
     {
       "id": "great-is-thy-faithfulness",
@@ -3429,7 +3575,7 @@
       "filePath": "english/great-is-thy-faithfulness.cho",
       "url": "/songs/english/great-is-thy-faithfulness.cho",
       "version": 1,
-      "checksum": "d4ae749e672f39d6d0f4d3eb17472d2cc659700e3f52e60f6419afaa2f9b25de"
+      "checksum": "0802e311941f1d82188850df7ff8a9d585bc12874b3d7f2fbe66356fec13a96f"
     },
     {
       "id": "heart-of-worship",
@@ -3443,7 +3589,7 @@
       "filePath": "english/heart-of-worship.cho",
       "url": "/songs/english/heart-of-worship.cho",
       "version": 1,
-      "checksum": "7dcc22e3e231e3696b22795356e1f854d69c36037e71748f06618740e7913688"
+      "checksum": "bf746df4fa4fe98820eb741d34fc3d178b3c55c8de0038b902ddf971b5e0cc0b"
     },
     {
       "id": "here-i-am-to-worship",
@@ -3457,7 +3603,7 @@
       "filePath": "english/here-i-am-to-worship.cho",
       "url": "/songs/english/here-i-am-to-worship.cho",
       "version": 1,
-      "checksum": "f1dce603eb716858e1a8a9378ac64a1e88bfc14394e2e4338adcc4b65145eab2"
+      "checksum": "9c1e92efb57c213001203df315afae2f707112a8669c7d3121ac9a787f696c50"
     },
     {
       "id": "holy-forever",
@@ -3471,7 +3617,7 @@
       "filePath": "english/holy-forever.cho",
       "url": "/songs/english/holy-forever.cho",
       "version": 1,
-      "checksum": "1a95079deb0769cb4626feeb0f6370679324991b7833c56c7427171fb6a40483"
+      "checksum": "51f0fb135ae66673eb61d4784a0f095bc69221ed308cb5b6446fc1867aada8d3"
     },
     {
       "id": "holy-holy-holy",
@@ -3485,7 +3631,7 @@
       "filePath": "english/holy-holy-holy.cho",
       "url": "/songs/english/holy-holy-holy.cho",
       "version": 1,
-      "checksum": "9d434f2f836864803216344517eb5319fca893d7a8ac22276227ede19ec0e981"
+      "checksum": "4a1d18c43f0eef3eb82aae7c849bc62e73af13eeabc616034320cf46642f869c"
     },
     {
       "id": "holy-spirit",
@@ -3499,7 +3645,7 @@
       "filePath": "english/holy-spirit.cho",
       "url": "/songs/english/holy-spirit.cho",
       "version": 1,
-      "checksum": "372fbc9b98e62c28450dfc1ed9360252203c6d698c97bbf0c299f81a72ba33b4"
+      "checksum": "4d1ef03f36e1631034b2887f04775768f7b78b438658a3519f75bf9ec849a094"
     },
     {
       "id": "hosanna",
@@ -3513,7 +3659,7 @@
       "filePath": "english/hosanna.cho",
       "url": "/songs/english/hosanna.cho",
       "version": 1,
-      "checksum": "ea8c9fd3a2ee1c2c9be6d23e43323e0974462427a5350fce29dd4f230a381a7d"
+      "checksum": "8a19d299d0ff52850c3422bd15ebb1ad1fdd552082b6fd68bf465883790e6f3e"
     },
     {
       "id": "house-of-the-lord",
@@ -3527,7 +3673,7 @@
       "filePath": "english/house-of-the-lord.cho",
       "url": "/songs/english/house-of-the-lord.cho",
       "version": 1,
-      "checksum": "0f5447e9b88c991412ddd5aabe7c7439108d61d25c6c468dc221c2353cf24adc"
+      "checksum": "683ad151044e004c5835738b3b449e481f89bd9c7431315a6dc1afc79af01606"
     },
     {
       "id": "how-deep-the-fathers-love-for-us",
@@ -3541,7 +3687,7 @@
       "filePath": "english/how-deep-the-fathers-love-for-us.cho",
       "url": "/songs/english/how-deep-the-fathers-love-for-us.cho",
       "version": 1,
-      "checksum": "9dbcd88263136b2787fbb9e6e21b3509090125452434695528ac676d23d2f1dc"
+      "checksum": "aaf3de2be06a7d1ef34e97c14bb491df37de93fdbba579155a2b380a01dd3922"
     },
     {
       "id": "how-great-is-our-god",
@@ -3555,7 +3701,7 @@
       "filePath": "english/how-great-is-our-god.cho",
       "url": "/songs/english/how-great-is-our-god.cho",
       "version": 1,
-      "checksum": "7aeedf106306d18490b073bebb3f44f946755cbeb3a6aa09f4a873a230c81c2e"
+      "checksum": "298847d734095f6712124c9a320703081dba4599546ab52e66369f8f7a3f5d6f"
     },
     {
       "id": "how-great-thou-art",
@@ -3569,7 +3715,7 @@
       "filePath": "english/how-great-thou-art.cho",
       "url": "/songs/english/how-great-thou-art.cho",
       "version": 1,
-      "checksum": "0dd7cefd194d236bdb0771dbd2bd99d568afa24f9e0da98767b0cca2dfbc521a"
+      "checksum": "d56d690a95099589b8b19da199856f1ef07240c446516c25bc41509b801c1506"
     },
     {
       "id": "how-he-loves",
@@ -3583,7 +3729,7 @@
       "filePath": "english/how-he-loves.cho",
       "url": "/songs/english/how-he-loves.cho",
       "version": 1,
-      "checksum": "c4f0be937ab539a26ebf02ab7df901406a406b0c3ca03893255e2844d7fe0cc3"
+      "checksum": "1cd90c6043e090212202f6914c104f798a216ccf3e012b214419471891231968"
     },
     {
       "id": "i-exalt-thee",
@@ -3597,7 +3743,7 @@
       "filePath": "english/i-exalt-thee.cho",
       "url": "/songs/english/i-exalt-thee.cho",
       "version": 1,
-      "checksum": "8dc337f8b00ad6f32a8a31121ac0dfd44848231698d1e79bef49e472dbfb6d44"
+      "checksum": "c43054dccc2e51335628aa71fee7c04df76c6106c75920f0b23463a5204d2120"
     },
     {
       "id": "i-love-you-lord",
@@ -3611,7 +3757,7 @@
       "filePath": "english/i-love-you-lord.cho",
       "url": "/songs/english/i-love-you-lord.cho",
       "version": 1,
-      "checksum": "46dd3fd7ef252ec4915fe5fcd14eb18e4914dd15833568662dab18fea7273da0"
+      "checksum": "f086c302f48bd79dd46fd0e6f19cd9906e279bdc0eb84364700170b8b66c5ccf"
     },
     {
       "id": "i-speak-jesus",
@@ -3625,7 +3771,21 @@
       "filePath": "english/i-speak-jesus.cho",
       "url": "/songs/english/i-speak-jesus.cho",
       "version": 1,
-      "checksum": "46e4a4204a9ea731241392fff9245104c417a5091adb00b77467db31c8fc398b"
+      "checksum": "bc6cd4fde110423829a561d01d4f58df7f990d74fb638a75d6948d42ff469f83"
+    },
+    {
+      "id": "i-stand-in-awe-of-you",
+      "title": "I Stand in Awe of You",
+      "normalizedTitles": [
+        "i stand in awe of you"
+      ],
+      "language": "English",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "english/i-stand-in-awe-of-you.cho",
+      "url": "/songs/english/i-stand-in-awe-of-you.cho",
+      "version": 1,
+      "checksum": "07f8a96361d4b717948843107a82045f748aaf0e52ff11d225fbc600fe064414"
     },
     {
       "id": "i-surrender-all",
@@ -3639,7 +3799,7 @@
       "filePath": "english/i-surrender-all.cho",
       "url": "/songs/english/i-surrender-all.cho",
       "version": 1,
-      "checksum": "ef2a27f12a6ade901d102820b17fdcf7a37a29d2edf2298950331449a3d1fe24"
+      "checksum": "f81b60b9ec9f06389655dc442c04d8422611a6855a74b72e9783dee40f9b2377"
     },
     {
       "id": "i-surrender",
@@ -3653,7 +3813,7 @@
       "filePath": "english/i-surrender.cho",
       "url": "/songs/english/i-surrender.cho",
       "version": 1,
-      "checksum": "998f4bf3459a82ac0b4bcf88a5856294f6218aced41bfe74d71f6c8c81341dbd"
+      "checksum": "d24702c287fa59ec93bbaae2df1f6d82a71f8525f2af60723027412ab3cc2224"
     },
     {
       "id": "in-christ-alone",
@@ -3667,7 +3827,7 @@
       "filePath": "english/in-christ-alone.cho",
       "url": "/songs/english/in-christ-alone.cho",
       "version": 1,
-      "checksum": "6540c7d8f60a945452672158f6740ed7579de5167ebfa334a1d7695992eadc99"
+      "checksum": "5983061cf6aeb4d20b852211a3d4ac5402e171f3535bf93ba8afa602a8132b61"
     },
     {
       "id": "in-the-garden",
@@ -3681,7 +3841,7 @@
       "filePath": "english/in-the-garden.cho",
       "url": "/songs/english/in-the-garden.cho",
       "version": 1,
-      "checksum": "02f101e7e717336616756e5b2c1a628e5593a23edb591c235c593902737a8296"
+      "checksum": "7a7d4900c18ea26732ea2ec6502f206031e228b0dcd7b3003dbd1ad62d53e64b"
     },
     {
       "id": "in-the-river",
@@ -3695,7 +3855,7 @@
       "filePath": "english/in-the-river.cho",
       "url": "/songs/english/in-the-river.cho",
       "version": 1,
-      "checksum": "a5dd9d6274993c54d8e47408c4606a64e0f5e1fd6410e03e59b6387ec466a1d0"
+      "checksum": "e3f34286e15b48739f15a4f47eb44916ea6b4d50b2a7358b8c09befa2a2febb5"
     },
     {
       "id": "it-is-well",
@@ -3709,7 +3869,7 @@
       "filePath": "english/it-is-well.cho",
       "url": "/songs/english/it-is-well.cho",
       "version": 1,
-      "checksum": "710211ea8e03cbf944a4cd45034797fdf2eef5bb44966d5db417feb5472e0f32"
+      "checksum": "5b3ca926c63800495f197903dcd2ab544c3257673ff7ed0ab8df15f24af21b71"
     },
     {
       "id": "jesus-loves-me",
@@ -3723,7 +3883,7 @@
       "filePath": "english/jesus-loves-me.cho",
       "url": "/songs/english/jesus-loves-me.cho",
       "version": 1,
-      "checksum": "70b3433b07eb929ee6169eee4f3d8ed23990beaf6316fee0288e1c853f86fc6c"
+      "checksum": "467b41b0917a1e9444801b55476eaec61fcc865aa1d56a309aad2e4560da73c7"
     },
     {
       "id": "jireh",
@@ -3737,7 +3897,7 @@
       "filePath": "english/jireh.cho",
       "url": "/songs/english/jireh.cho",
       "version": 1,
-      "checksum": "007a0393920f70e4347803f088f10fdec1f718e8d6bdeee02cb60d87583855fd"
+      "checksum": "c809fbd5e7881796e3dc0749be731d8e52c3f860c1eb89a6be8713322aaf4d16"
     },
     {
       "id": "joyful-joyful-we-adore-thee",
@@ -3751,7 +3911,7 @@
       "filePath": "english/joyful-joyful-we-adore-thee.cho",
       "url": "/songs/english/joyful-joyful-we-adore-thee.cho",
       "version": 1,
-      "checksum": "88f18e35565fdcd692e935c3454d7152f7afcbc444dabcb6d21b5e91692fbb86"
+      "checksum": "5eebfe572fc36320e67ff8ec05a5ce75fe1cec6dcc303fbe38a2d9735277b08b"
     },
     {
       "id": "king-of-kings",
@@ -3765,7 +3925,7 @@
       "filePath": "english/king-of-kings.cho",
       "url": "/songs/english/king-of-kings.cho",
       "version": 1,
-      "checksum": "5cd5aea260007d85a7652f23526d670a663a9c3175e9c447c98cb84fecbe6763"
+      "checksum": "65df6eced54f8bf7cff9876f3c6bc8e749bf8252cafefc2805080d33ccb687a1"
     },
     {
       "id": "lion-and-the-lamb",
@@ -3779,7 +3939,7 @@
       "filePath": "english/lion-and-the-lamb.cho",
       "url": "/songs/english/lion-and-the-lamb.cho",
       "version": 1,
-      "checksum": "92c5a658e2c48b36fa89a6a248dae9487d92b9cad06e6aab05fea7eb2814db60"
+      "checksum": "38480abfdc99439df4e365ea4080f4f7229055aa6c0c77307d03a658ed267556"
     },
     {
       "id": "living-hope",
@@ -3793,7 +3953,7 @@
       "filePath": "english/living-hope.cho",
       "url": "/songs/english/living-hope.cho",
       "version": 1,
-      "checksum": "367dab14a80aa701f4fa9bd2b074a989fda81fb8011cadd82833b7caeed09a4e"
+      "checksum": "1f81373d77954c4bf8eb4cabf933a493d7a4c309159be50da3d94a6ed24f3518"
     },
     {
       "id": "lord-i-lift-your-name-on-high",
@@ -3807,7 +3967,7 @@
       "filePath": "english/lord-i-lift-your-name-on-high.cho",
       "url": "/songs/english/lord-i-lift-your-name-on-high.cho",
       "version": 1,
-      "checksum": "09fbdb55c4339e7ae85ded0f6744968977aa75a3b71c01eab7e9ec9f4eb05f01"
+      "checksum": "e43d36131860665d7448f16bb25da7a07eef90949e8b821b98666f843c1df397"
     },
     {
       "id": "lord-i-need-you",
@@ -3821,7 +3981,7 @@
       "filePath": "english/lord-i-need-you.cho",
       "url": "/songs/english/lord-i-need-you.cho",
       "version": 1,
-      "checksum": "975ae3205598321967fd0167cdfeca7d27f7b61503b8413cb94532c954877335"
+      "checksum": "2b8add38f78824f22ace0761a9d4618991f35f9dff93f75ac134f75b3c1adf4c"
     },
     {
       "id": "majesty",
@@ -3835,7 +3995,7 @@
       "filePath": "english/majesty.cho",
       "url": "/songs/english/majesty.cho",
       "version": 1,
-      "checksum": "5d1462ff7632dd56d27c289bd34918b303fa0e411f3b6c69c7fd1e07f865a996"
+      "checksum": "24abf0402e6c93d82976636b725ba917bcc43a2a7da4b82929309d1391aca236"
     },
     {
       "id": "mighty-to-save",
@@ -3849,7 +4009,7 @@
       "filePath": "english/mighty-to-save.cho",
       "url": "/songs/english/mighty-to-save.cho",
       "version": 1,
-      "checksum": "4d90e923e06a3b1cdf253919bb50b4bb7e197cffb11d20561bf7b998b17095d5"
+      "checksum": "19b125ee0e4664ed24e51f57f97331deafcedd69d629e79d90276bed57d1ca07"
     },
     {
       "id": "no-longer-slaves",
@@ -3863,7 +4023,7 @@
       "filePath": "english/no-longer-slaves.cho",
       "url": "/songs/english/no-longer-slaves.cho",
       "version": 1,
-      "checksum": "ea5c4bf1662c9201fef1dd84754e77473df39c1f282e61d339d4b5b910f44cf0"
+      "checksum": "9b731ca8bf9fc41cdedfb930b2c8863ed100abda18d2657d8349afa23da249e6"
     },
     {
       "id": "nothing-but-the-blood",
@@ -3877,7 +4037,7 @@
       "filePath": "english/nothing-but-the-blood.cho",
       "url": "/songs/english/nothing-but-the-blood.cho",
       "version": 1,
-      "checksum": "e8441d917237709c55444e7d26f6beab8dec4e8ccb417e596cb5d77655513f31"
+      "checksum": "f7dd495cd14a4648e841376f36504fe887ce9b09c0cb03bd1a74524b37b7ea40"
     },
     {
       "id": "nothing-else",
@@ -3891,7 +4051,7 @@
       "filePath": "english/nothing-else.cho",
       "url": "/songs/english/nothing-else.cho",
       "version": 1,
-      "checksum": "7768d24bb0b4f34bc75f1fef1005e6b702e5ce19efc638f8d149cc5c5ff311d5"
+      "checksum": "1d3387f33f94f52090e79a20786fdfa432955b1cf78e94f61229f228775cfcf6"
     },
     {
       "id": "o-for-a-thousand-tongues",
@@ -3905,7 +4065,7 @@
       "filePath": "english/o-for-a-thousand-tongues.cho",
       "url": "/songs/english/o-for-a-thousand-tongues.cho",
       "version": 1,
-      "checksum": "e3f99d9cc910f334200b2a2d75145eb7177c5cbff54ba257e82ab4d4d776f67e"
+      "checksum": "f9f416144d2a8b9f7cd5532665c487682446db63c4e221591fcfa322bf838390"
     },
     {
       "id": "o-praise-the-name",
@@ -3919,7 +4079,7 @@
       "filePath": "english/o-praise-the-name.cho",
       "url": "/songs/english/o-praise-the-name.cho",
       "version": 1,
-      "checksum": "f70e4569b6bf3680fa4766fc493c0fcfcfc75dc1550e12fb584a0a4555697f3e"
+      "checksum": "7296a6666b022dfc40379c9ef7e8b2aec5d1be13ba6c716aaeb4d8a9d8051bc9"
     },
     {
       "id": "oceans",
@@ -3933,7 +4093,7 @@
       "filePath": "english/oceans.cho",
       "url": "/songs/english/oceans.cho",
       "version": 1,
-      "checksum": "640996d7be23ae4cc7e0fe8d6b230a018d757a7643728decabbcaff9eb2997bc"
+      "checksum": "e3ac6a6f32dc64a5e7159c19a5eca1db1bbaabec2d6c8b16efcd94117df60bfb"
     },
     {
       "id": "one-thing-remains",
@@ -3947,7 +4107,7 @@
       "filePath": "english/one-thing-remains.cho",
       "url": "/songs/english/one-thing-remains.cho",
       "version": 1,
-      "checksum": "b71e7ae27bc02cd37b1453e7b58d406001b6e9261c76f867efaaf15b97b7749f"
+      "checksum": "ce040e0cbb8b22b2eba71fcef1718454a1aff1a25a5649eee8af769866168212"
     },
     {
       "id": "open-the-eyes-of-my-heart",
@@ -3961,7 +4121,7 @@
       "filePath": "english/open-the-eyes-of-my-heart.cho",
       "url": "/songs/english/open-the-eyes-of-my-heart.cho",
       "version": 1,
-      "checksum": "b527805ac51f51a9f1a4394b4689f7ca5dd975c8ce6a050226b669c5efe634fd"
+      "checksum": "6313cb9f9855c0e6613c1a0e6a62464c7c7edd44f249d58ddec5c2a8d21155df"
     },
     {
       "id": "our-god",
@@ -3975,7 +4135,7 @@
       "filePath": "english/our-god.cho",
       "url": "/songs/english/our-god.cho",
       "version": 1,
-      "checksum": "66257ee422973535bf59fcb283658396a07c1c82ba1c1378470ff95a8b0ebb61"
+      "checksum": "f060d315ec28de7f977096ddcab8e6a95747cacff388589695b696743cf84645"
     },
     {
       "id": "praise",
@@ -3989,7 +4149,7 @@
       "filePath": "english/praise.cho",
       "url": "/songs/english/praise.cho",
       "version": 1,
-      "checksum": "6cfe22f56417c7cc6958db0ff61b9cc2cab4ec93e01d2b86b58c4e999976b95c"
+      "checksum": "8ac21a82c37862d4be4367f34e3237d1f9399faa2c95e13265b541ac7a89c701"
     },
     {
       "id": "raise-a-hallelujah",
@@ -4003,7 +4163,7 @@
       "filePath": "english/raise-a-hallelujah.cho",
       "url": "/songs/english/raise-a-hallelujah.cho",
       "version": 1,
-      "checksum": "266028273a1b98632d1387e2581f5b265958361e70df4b3ac58b4e9b6205f0fa"
+      "checksum": "e857c81c2fdc16091515581bb6374e4cd13af45ae9653db481114c500bff52cc"
     },
     {
       "id": "reckless-love",
@@ -4017,7 +4177,7 @@
       "filePath": "english/reckless-love.cho",
       "url": "/songs/english/reckless-love.cho",
       "version": 1,
-      "checksum": "2fc0731b2bf32d5985de9657f6b0540907c44fddbaa0e71e1227ee76c968049d"
+      "checksum": "63ec19feafbde324794eff284aa147da8fc31b3ca85631e5653378aa1363d2a5"
     },
     {
       "id": "run-to-the-father",
@@ -4031,7 +4191,7 @@
       "filePath": "english/run-to-the-father.cho",
       "url": "/songs/english/run-to-the-father.cho",
       "version": 1,
-      "checksum": "e5165c2f677c25c94a1378e647670628ceb97cf0362aff2ba5d0ded16435d615"
+      "checksum": "47ad1a8f5821b9debeee1bb33d5c5e1d1c0b3a8b52cfa9c778126be60bddbd0a"
     },
     {
       "id": "same-god",
@@ -4045,7 +4205,7 @@
       "filePath": "english/same-god.cho",
       "url": "/songs/english/same-god.cho",
       "version": 1,
-      "checksum": "337fc212a4a321d2c2c6c5e379ec9226e910c04b45aab462dcb722f4987d22ff"
+      "checksum": "60158ae3d8312b322c7021610ca032f9eea3a019755bfefe37d2137df058052d"
     },
     {
       "id": "sanctuary",
@@ -4059,7 +4219,7 @@
       "filePath": "english/sanctuary.cho",
       "url": "/songs/english/sanctuary.cho",
       "version": 1,
-      "checksum": "5266431ca2a5648b136d8dab2ecdd58aa87e1b21bfb0aa7c559135bb50c44e80"
+      "checksum": "f8e6088b4f060d6b2d1193da989801c0a1dd797abf0bb33ee5bcb3ae54b940d6"
     },
     {
       "id": "shine-jesus-shine",
@@ -4073,7 +4233,7 @@
       "filePath": "english/shine-jesus-shine.cho",
       "url": "/songs/english/shine-jesus-shine.cho",
       "version": 1,
-      "checksum": "e081f3674ab0a91b446fe3ebb46f1c952f8696025f2dfc940038d694b2c55383"
+      "checksum": "4b5804df3a6e063df0383c8f1c6f1f1a2d81cb5b3e5103bea1bbdc8729a06182"
     },
     {
       "id": "shout-to-the-lord",
@@ -4087,7 +4247,7 @@
       "filePath": "english/shout-to-the-lord.cho",
       "url": "/songs/english/shout-to-the-lord.cho",
       "version": 1,
-      "checksum": "5ed2b62661643a2e4d2ae807a810cd4e45a79d9d5c1e522c7c7d66e6ae02e68e"
+      "checksum": "dcc3fe2e2a9b12a2ba91b3dcb537b4b976cbc5c4d3c4355fd955096b0f21a392"
     },
     {
       "id": "so-will-i",
@@ -4101,7 +4261,7 @@
       "filePath": "english/so-will-i.cho",
       "url": "/songs/english/so-will-i.cho",
       "version": 1,
-      "checksum": "4a5880d1fd2154c5b675e4768d1bcbf3d2e105978cd003c0fbb0e4d07f5343e0"
+      "checksum": "d788c52936c864b21195e7e828e10938abf79acfdb915dfe4e950bac41fe8cfb"
     },
     {
       "id": "thank-you-jesus-for-the-blood",
@@ -4115,7 +4275,7 @@
       "filePath": "english/thank-you-jesus-for-the-blood.cho",
       "url": "/songs/english/thank-you-jesus-for-the-blood.cho",
       "version": 1,
-      "checksum": "dec76abd3835fd1aa6bcf030d517a8b994c60abe34dd309639c48b9452156f36"
+      "checksum": "4306591bd9450ac8ab33e3a8d4e4f8310ee680a5742447d59b1bae3b60e2727b"
     },
     {
       "id": "the-old-rugged-cross",
@@ -4129,7 +4289,7 @@
       "filePath": "english/the-old-rugged-cross.cho",
       "url": "/songs/english/the-old-rugged-cross.cho",
       "version": 1,
-      "checksum": "9c7226493344b307248d2191ac1085386979d60fc0f623740d96ef4ecfbbb030"
+      "checksum": "b1dc4571630627a209b961036f5785611a83d6bc2c547f86801a657ef9254e47"
     },
     {
       "id": "this-is-amazing-grace",
@@ -4143,7 +4303,7 @@
       "filePath": "english/this-is-amazing-grace.cho",
       "url": "/songs/english/this-is-amazing-grace.cho",
       "version": 1,
-      "checksum": "57ad7b707437e49ce3f68e276c4f0d602995a858d3d1ee07b03d9eb8f879b10b"
+      "checksum": "f7ec736cddd2878f1665d3f62711e8fd130c00c693efe373413b8028b129f818"
     },
     {
       "id": "tis-so-sweet-to-trust-in-jesus",
@@ -4157,7 +4317,7 @@
       "filePath": "english/tis-so-sweet-to-trust-in-jesus.cho",
       "url": "/songs/english/tis-so-sweet-to-trust-in-jesus.cho",
       "version": 1,
-      "checksum": "52b5ab5cbc56eb1671a8bc335fbe03f25a546f0102672b52f237966404a6b296"
+      "checksum": "b03a22363454a72cb6b09e207d927093816e2037f1557ee1966beb56c4dbe5c8"
     },
     {
       "id": "to-god-be-the-glory",
@@ -4171,7 +4331,7 @@
       "filePath": "english/to-god-be-the-glory.cho",
       "url": "/songs/english/to-god-be-the-glory.cho",
       "version": 1,
-      "checksum": "7d0f26513e27573e4007d89c62b2f1931f5e6aa6369e4fb48bc327f07815e8f8"
+      "checksum": "40271b085da7a0ad8a361d7cbabdf37127c7ea5c4bec810fcb0cab77a0f53458"
     },
     {
       "id": "tremble",
@@ -4185,7 +4345,7 @@
       "filePath": "english/tremble.cho",
       "url": "/songs/english/tremble.cho",
       "version": 1,
-      "checksum": "05ba5b861654a1935bd9612285f94368678fa60096b66f7539fbe4d004cc250b"
+      "checksum": "8c97aa91e21f671132579f188500b7a597d3c77bf29ee374c627d8d95323b443"
     },
     {
       "id": "trust-in-god",
@@ -4199,7 +4359,7 @@
       "filePath": "english/trust-in-god.cho",
       "url": "/songs/english/trust-in-god.cho",
       "version": 1,
-      "checksum": "0c8864ce2c595b6ceaf7b6a2820d561a3c7cfc64420f064569d0a5e4be8796ed"
+      "checksum": "2c0c1adf31048a8e87e590414c35cfadeab987ae854b318c235a7000874bfad5"
     },
     {
       "id": "turn-your-eyes-upon-jesus",
@@ -4213,7 +4373,7 @@
       "filePath": "english/turn-your-eyes-upon-jesus.cho",
       "url": "/songs/english/turn-your-eyes-upon-jesus.cho",
       "version": 1,
-      "checksum": "9405d78153bdca08f81a024721c1d4acd49f8a36566e4adc171bc9a95dabf514"
+      "checksum": "b2fd2cc035465cea7ff484fda40bb0aff6b77a86f66977d9022b6a53a6feee97"
     },
     {
       "id": "victory-in-jesus",
@@ -4227,7 +4387,7 @@
       "filePath": "english/victory-in-jesus.cho",
       "url": "/songs/english/victory-in-jesus.cho",
       "version": 1,
-      "checksum": "976f1d52dfc715ac2e6ae7babe578671ad554d9fcff6a9d683e579cd8aeba0fc"
+      "checksum": "f0e20c5e59c9eedd15b965f22856bc6169a413a7d514d3e12282af9d42a88d2c"
     },
     {
       "id": "way-maker",
@@ -4241,7 +4401,7 @@
       "filePath": "english/way-maker.cho",
       "url": "/songs/english/way-maker.cho",
       "version": 1,
-      "checksum": "a3366c65af66055d506c328c435fd2ae58aa14cbf80844e161e22f08a13d97f3"
+      "checksum": "72eca20b98c0f0e58364e21ddc9e8e1c3c2a97972128405b69bde701e441cf24"
     },
     {
       "id": "what-a-beautiful-name",
@@ -4255,7 +4415,7 @@
       "filePath": "english/what-a-beautiful-name.cho",
       "url": "/songs/english/what-a-beautiful-name.cho",
       "version": 1,
-      "checksum": "3d8b8df96d9aa6f5102163c0dd2e54ba4386e66dad43f95ff6cb33af7c4c8b3e"
+      "checksum": "ae12983da33ad8a2854b35cccceb256c9e243d8ca5294b84e98448097825619b"
     },
     {
       "id": "what-a-friend-we-have-in-jesus",
@@ -4269,7 +4429,7 @@
       "filePath": "english/what-a-friend-we-have-in-jesus.cho",
       "url": "/songs/english/what-a-friend-we-have-in-jesus.cho",
       "version": 1,
-      "checksum": "ba15f15169e33ba1e47e9e56b166e834769604d9cc599f8a43451e955d0c8fa5"
+      "checksum": "7338c2117ceb8aa2c2c30954386ddb104664967e459a6258d32a2c77649edf5f"
     },
     {
       "id": "who-you-say-i-am",
@@ -4283,7 +4443,7 @@
       "filePath": "english/who-you-say-i-am.cho",
       "url": "/songs/english/who-you-say-i-am.cho",
       "version": 1,
-      "checksum": "15c0ba2f91408efd5f751a938d89cbdd31ab2612595d795cf8e82f4dc7dd931e"
+      "checksum": "beecfae39324798b294c6dbfcf8f5ddd014aee0e487de3968a0cb21efa81e5cc"
     },
     {
       "id": "whom-shall-i-fear",
@@ -4297,7 +4457,7 @@
       "filePath": "english/whom-shall-i-fear.cho",
       "url": "/songs/english/whom-shall-i-fear.cho",
       "version": 1,
-      "checksum": "a17981b33ecf53b71ab3143e85e423edd415442a9bf1baf2fef3388631405f2f"
+      "checksum": "a2126dce4ecf2a35ada0a83e34fda3e8715ccc49e1d68abdf51c7c888dc780b2"
     },
     {
       "id": "you-are-my-all-in-all",
@@ -4311,7 +4471,7 @@
       "filePath": "english/you-are-my-all-in-all.cho",
       "url": "/songs/english/you-are-my-all-in-all.cho",
       "version": 1,
-      "checksum": "b0b88a1b53534e16a9e29d4e368be9af61f5311e38b29a3b86a7f9c140df110d"
+      "checksum": "9c48776192879cf2d86245e1e04dcd7fb747b0021a729b25fb5c98dd10ae6828"
     },
     {
       "id": "you-are-my-king",
@@ -4325,7 +4485,7 @@
       "filePath": "english/you-are-my-king.cho",
       "url": "/songs/english/you-are-my-king.cho",
       "version": 1,
-      "checksum": "d4db800128d06950595366d1ea97d3a9b2955d04526e92e91a278badc08736a9"
+      "checksum": "5dbd40b1814ac8093b35ff8215e132035d62670777c131c93392fa764ca2f8fd"
     },
     {
       "id": "aaj-dhanya-dhanya-mi-zalo",
@@ -4371,7 +4531,7 @@
       "filePath": "marathi/aami-abhari-re.cho",
       "url": "/songs/marathi/aami-abhari-re.cho",
       "version": 1,
-      "checksum": "fcaf22dc9cc49e5ef1bd672a8f4c5578364d737de9e702657b66864e0163109f"
+      "checksum": "32309ec2571ebcb979ac90764a5e2793f36febd32cd7f490f6dafc999337a72d"
     },
     {
       "id": "aradhana-ya-sarv-miluni",
@@ -4497,7 +4657,7 @@
       "filePath": "marathi/dhanyawad-yeshula.cho",
       "url": "/songs/marathi/dhanyawad-yeshula.cho",
       "version": 1,
-      "checksum": "3fa289f3c2178ee84673beca1acb5eacc1a805e570333c0042302f90fa2b7d3b"
+      "checksum": "3c03837eba0cba66da66088725fbdfe9f33b5a6e338af879b31229086e18d6bc"
     },
     {
       "id": "gain-mi-upkar-tujhe-he-prabhuraya",

@@ -3,16 +3,16 @@
 {category: Worship}
 {key: G}
 
-[Verse]
+{comment: Verse}
 [G]Majesty, [C]worship His [Am]majesty
 [G]Unto [Em7]Jesus be all [Am7]glory, honour, and [D]praise
 [G]Majesty, [C]kingdom au[Am7]thority
 [G]Flows from His [Em7]throne unto His [Am]own, His [D]anthem [G]raise
 
-[Chorus]
+{comment: Chorus}
 [D]So exalt, [A7]lift up on [Am]high the [C/D]name of [D]Je[G]sus
 [D]Magnify, [A7]come glori[Am]fy [C]Christ Jesus the [D]King [G]
 
-[Outro]
+{comment: Outro}
 [G]Majesty, [C]worship His [Am]majesty
 [G]Jesus who [Em]died, now glori[Am7]fied, King [D]of all [G]kings

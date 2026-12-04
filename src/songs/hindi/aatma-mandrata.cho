@@ -1,16 +1,95 @@
 {title: Aatma Mandrata}
+{devanagari_title: आत्मा मंडराता}
 {language: Hindi}
 {category: Worship}
 {key: A}
 
-[A]Aatma mandrata [D]pavitra [E]aatma mand[A]rata
-[A]Pindekos ke din [E]saman [D]aatma [E]mand[A]rata
-[A]Andhe dekhte [D]hai, gunge [E]bolte [A]hai
-[A]Yeshu masih ke [E]naam se, [D]gunge bolte [A]hai
+{comment: Chorus}
+[A]आत्मा मंडरा[D]ता पवित्र [E]आत्मा मंडरा[A]ता
+[A]पिन्तेकुस के दिन [E]समान [D]आत्मा मंडरा[A]ता
 
-Aatma.....
-[A]Langde chalte [D]hai, papi [E]kshama pata [A]hai
-[A]Yeshu masih ke [E]naam se [D]papi kshama [E]pata [A]hai
-[A]Abhishek milta [D]hai, samarth [E]milti [A]hai
-[A]Yeshu masih ke [E]naam se, [D]samarth milti [A]hai
-Aatma.....
+{comment: Verse 1}
+[A]अंधे देखते [D]हैं, [E]गूँगे बोलते [A]हैं
+[A]यीशु मसीह के [E]नाम से, [D]गूँगे बोलते [A]हैं
+
+{comment: Chorus}
+[A]आत्मा मंडरा[D]ता पवित्र [E]आत्मा मंडरा[A]ता
+[A]पिन्तेकुस के दिन [E]समान [D]आत्मा मंडरा[A]ता
+
+{comment: Verse 2}
+[A]लंगड़े चलते [D]हैं, [E]पापी क्षमा पाते [A]हैं
+[A]यीशु मसीह के [E]नाम से, [D]पापी क्षमा पाते [A]हैं
+
+{comment: Chorus}
+[A]आत्मा मंडरा[D]ता पवित्र [E]आत्मा मंडरा[A]ता
+[A]पिन्तेकुस के दिन [E]समान [D]आत्मा मंडरा[A]ता
+
+{comment: Verse 3}
+[A]अभिषेक मिलता [D]है, [E]सामर्थ मिलती [A]है
+[A]यीशु मसीह के [E]नाम से, [D]सामर्थ मिलती [A]है
+
+{comment: Chorus}
+[A]आत्मा मंडरा[D]ता पवित्र [E]आत्मा मंडरा[A]ता
+[A]पिन्तेकुस के दिन [E]समान [D]आत्मा मंडरा[A]ता
+
+{comment: Verse 4}
+[A]आनन्द मिलता [D]है, [E]शान्ति मिलती [A]है
+[A]यीशु मसीह के [E]नाम से, [D]शान्ति मिलती [A]है
+
+{comment: Chorus}
+[A]आत्मा मंडरा[D]ता पवित्र [E]आत्मा मंडरा[A]ता
+[A]पिन्तेकुस के दिन [E]समान [D]आत्मा मंडरा[A]ता
+
+{comment: Verse 5}
+[A]ज्योति मिलती [D]है, [E]जय भी मिलती [A]है
+[A]यीशु मसीह के [E]नाम से, [D]ज्योति मिलती [A]है
+
+{comment: Chorus}
+[A]आत्मा मंडरा[D]ता पवित्र [E]आत्मा मंडरा[A]ता
+[A]पिन्तेकुस के दिन [E]समान [D]आत्मा मंडरा[A]ता
+
+{start_of_roman}
+{comment: Chorus}
+[A]Aatma mandra[D]ta Pavitra [E]aatma mandra[A]ta
+[A]Pintekus ke din [E]samaan [D]Aatma mandra[A]ta
+
+{comment: Verse 1}
+[A]Andhe dekhte [D]hai, [E]gunge bolte [A]hai
+[A]Yeshu Masih ke [E]naam se, [D]gunge bolte [A]hai
+
+{comment: Chorus}
+[A]Aatma mandra[D]ta Pavitra [E]aatma mandra[A]ta
+[A]Pintekus ke din [E]samaan [D]Aatma mandra[A]ta
+
+{comment: Verse 2}
+[A]Langde chalte [D]hai, [E]papi kshama pate [A]hain
+[A]Yeshu Masih ke [E]naam se, [D]papi kshama pate [A]hai
+
+{comment: Chorus}
+[A]Aatma mandra[D]ta Pavitra [E]aatma mandra[A]ta
+[A]Pintekus ke din [E]samaan [D]Aatma mandra[A]ta
+
+{comment: Verse 3}
+[A]Abhishek milta [D]hai, [E]samarth milti [A]hai
+[A]Yeshu Masih ke [E]naam se, [D]samarth milti [A]hai
+
+{comment: Chorus}
+[A]Aatma mandra[D]ta Pavitra [E]aatma mandra[A]ta
+[A]Pintekus ke din [E]samaan [D]Aatma mandra[A]ta
+
+{comment: Verse 4}
+[A]Aanand milta [D]hai, [E]shanti milti [A]hai
+[A]Yeshu Masih ke [E]naam se, [D]shanti milti [A]hai
+
+{comment: Chorus}
+[A]Aatma mandra[D]ta Pavitra [E]aatma mandra[A]ta
+[A]Pintekus ke din [E]samaan [D]Aatma mandra[A]ta
+
+{comment: Verse 5}
+[A]Jyoti milti [D]hai, [E]jai bhi milti [A]hai
+[A]Yeshu Masih ke [E]naam se, [D]Jyoti milti [A]hai
+
+{comment: Chorus}
+[A]Aatma mandra[D]ta Pavitra [E]aatma mandra[A]ta
+[A]Pintekus ke din [E]samaan [D]Aatma mandra[A]ta
+{end_of_roman}

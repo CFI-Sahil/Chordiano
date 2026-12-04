@@ -40,11 +40,10 @@ export function TransposeControls({
           <button
             type="button"
             onClick={onToggleAutoscroll}
-            className={`inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
-              isScrolling
+            className={`inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-full px-4 py-2 text-sm font-semibold transition-colors ${isScrolling
                 ? 'bg-secondary text-on-secondary'
                 : 'bg-primary text-on-primary hover:bg-primary-container'
-            }`}
+              }`}
           >
             {isScrolling ? (
               <svg className="h-4 w-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">

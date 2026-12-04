@@ -3,13 +3,13 @@
 {category: Worship}
 {key: A}
 
-[Verse 1]
+{comment: Verse 1}
 [D]Everyone needs compassion, [A]love that's never failing
 [F#m]Let mercy fall on [E]me
 [D]Everyone needs forgiveness, [A]the kindness of a Savior
 [F#m]The hope of [E]nations
 
-[Chorus]
+{comment: Chorus}
 [A]Savior, He can move the [E]mountains
 [D]My God is mighty to [A]save
 [F#m]He is mighty to [E]save
@@ -17,12 +17,12 @@
 [D]He rose and conquered the [A]grave
 [F#m]Jesus conquered the [E]grave
 
-[Verse 2]
+{comment: Verse 2}
 [D]So take me as You find me, [A]all my fears and failures
 [F#m]Fill my life a[E]gain
 [D]I give my life to follow, [A]everything I believe in
 [F#m]Now I sur[E]render
 
-[Bridge]
+{comment: Bridge}
 [D]Shine your [A]light and [E]let the whole world see
 [F#m]We're [D]singing for the [A]glory of the risen [E]King, Jesus

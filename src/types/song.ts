@@ -1,4 +1,4 @@
-export type SongLanguage = 'Hindi' | 'Marathi';
+export type SongLanguage = 'Hindi' | 'English' | 'Marathi';
 export type SongCategory = 'Worship' | 'Praise' | 'Other';
 
 export interface SongIndexEntry {

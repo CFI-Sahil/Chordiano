@@ -3,7 +3,7 @@
 {category: Worship}
 {key: C}
 
-[Verse 1]
+{comment: Verse 1}
 [C]In Christ a[F]lone my [C]hope is [F]found, [G]
 [C]He is my [F]light, my [C]strength, [Dm]my [F]song; [C]
 [F]This Corner[C]stone, this [F]solid [G]Ground,
@@ -13,7 +13,7 @@
 [C]My [F]Comfor[C]ter, my [F]All in [G]All,
 [C]Here in the [F]love of [C]Christ [Dm]I [F]stand. [C]
 
-[Verse 2]
+{comment: Verse 2}
 [C]In Christ a[F]lone! who [C]took on [F]flesh, [G]
 [C]Fullness of [F]God in [C]helpless [Dm]babe. [F] [C]
 [F]This gift of [C]love and [F]righteous[G]ness,
@@ -23,7 +23,7 @@
 [C]For [F]every [C]sin on [F]Him was [G]laid,
 [C]Here in the [F]death of [C]Christ [Dm]I [F]live. [C]
 
-[Verse 3]
+{comment: Verse 3}
 [C]There in the [F]ground His [C]body [F]lay, [G]
 [C]Light of the [F]world by [C]darkness [Dm]slain: [F] [C]
 [F]Then bursting [C]forth in [F]glorious [G]Day,
@@ -33,7 +33,7 @@
 [C]For [F]I am [C]His and [F]He is [G]mine,
 [C]Bought with the [F]precious [C]blood [Dm]of [F]Christ. [C]
 
-[Verse 4]
+{comment: Verse 4}
 [C]No guilt in [F]life, no [C]fear in [F]death, [G]
 [C]This is the [F]power of [C]Christ [Dm]in [F]me; [C]
 [F]From life's first [C]cry to [F]final [G]breath,

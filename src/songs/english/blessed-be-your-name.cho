@@ -3,7 +3,7 @@
 {category: Praise}
 {key: G}
 
-[Verse 1]
+{comment: Verse 1}
 [G]Blessed be Your [D]name, in the land that is plentiful
 [Em]Where Your streams of a[C]bundance flow
 [G]Blessed be Your [D]name [C]
@@ -11,19 +11,19 @@
 [Em]Though I walk through the [C]wilderness
 [G]Blessed be Your [D]name [C]
 
-[Pre-Chorus]
+{comment: Pre-Chorus}
 [G]Every blessing You [D]pour out, I'll
 [Em]Turn back to [C]praise
 [G]When the darkness closes [D]in, Lord
 [Em]Still I will [C]say
 
-[Chorus]
+{comment: Chorus}
 [G]Blessed be the [D]name of the Lord
 [Em]Blessed be Your [C]name
 [G]Blessed be the [D]name of the Lord
 [Em]Blessed be Your [C]glorious [G]name
 
-[Verse 2]
+{comment: Verse 2}
 [G]Blessed be Your [D]name, when the sun's shining down on me
 [Em]When the world's all as [C]it should be
 [G]Blessed be Your [D]name [C]
@@ -31,7 +31,7 @@
 [Em]Though there's pain in the [C]offering
 [G]Blessed be Your [D]name [C]
 
-[Bridge]
+{comment: Bridge}
 [G]You give and take a[D]way
 [Em]You give and take a[C]way
 [G]My heart will choose to [D]say

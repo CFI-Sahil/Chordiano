@@ -178,8 +178,10 @@
   {
     "id": "aatma-mandrata",
     "title": "Aatma Mandrata",
+    "romanTitle": "आत्मा मंडराता",
     "normalizedTitles": [
-      "aatma mandrata"
+      "aatma mandrata",
+      "आत्मा मंडराता"
     ],
     "language": "Hindi",
     "category": "Worship",
@@ -270,6 +272,19 @@
     "category": "Worship",
     "originalKey": "B",
     "filePath": "hindi/aya-hun-main-tere-dar-par.cho"
+  },
+  {
+    "id": "aye-mere-dil-kyun-hai-udaas",
+    "title": "Aye Mere Dil Kyun Hai Udaas",
+    "romanTitle": "ए मेरे दिल क्यों है उदास",
+    "normalizedTitles": [
+      "aye mere dil kyun hai udaas",
+      "ए मेरे दिल क्यों है उदास"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Gm",
+    "filePath": "hindi/aye-mere-dil-kyun-hai-udaas.cho"
   },
   {
     "id": "azaad-hoon",
@@ -718,6 +733,19 @@
     "filePath": "hindi/jai-bolo.cho"
   },
   {
+    "id": "jai-dene-wale-prabhu-yeshu-ko",
+    "title": "Jai Dene Wale Prabhu Yeshu Ko",
+    "romanTitle": "जय देने वाले प्रभु यीशु को",
+    "normalizedTitles": [
+      "jai dene wale prabhu yeshu ko",
+      "जय देने वाले प्रभु यीशु को"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "C",
+    "filePath": "hindi/jai-dene-wale-prabhu-yeshu-ko.cho"
+  },
+  {
     "id": "jai-jai-naam",
     "title": "Jai Jai Naam",
     "romanTitle": "जय जय नाम",
@@ -777,6 +805,19 @@
     "category": "Worship",
     "originalKey": "C",
     "filePath": "hindi/jeevan-se-bhi-uttam-teri-karuna.cho"
+  },
+  {
+    "id": "jhoomo-nacho-khushi-se-aaj",
+    "title": "Jhoomo Nacho Khushi Se Aaj",
+    "romanTitle": "झूमो नाचो खुशी से आज",
+    "normalizedTitles": [
+      "jhoomo nacho khushi se aaj",
+      "झूमो नाचो खुशी से आज"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "Em",
+    "filePath": "hindi/jhoomo-nacho-khushi-se-aaj.cho"
   },
   {
     "id": "kaisa-anokha-tera-pyar-hai",
@@ -929,6 +970,19 @@
     "filePath": "hindi/kuch-naya.cho"
   },
   {
+    "id": "kya-din-khushi-ka-aaya",
+    "title": "Kya Din Khushi Ka Aaya",
+    "romanTitle": "क्या दिन खुशी का आया",
+    "normalizedTitles": [
+      "kya din khushi ka aaya",
+      "क्या दिन खुशी का आया"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "A",
+    "filePath": "hindi/kya-din-khushi-ka-aaya.cho"
+  },
+  {
     "id": "le-chal-muje",
     "title": "Le Chal Muje",
     "normalizedTitles": [
@@ -951,6 +1005,19 @@
     "category": "Worship",
     "originalKey": "F",
     "filePath": "hindi/mahan-tu-hai-mahan.cho"
+  },
+  {
+    "id": "mahima-ho-prashansa-ho",
+    "title": "Mahima Ho Prashansa Ho",
+    "romanTitle": "महिमा हो प्रशंसा हो",
+    "normalizedTitles": [
+      "mahima ho prashansa ho",
+      "महिमा हो प्रशंसा हो"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/mahima-ho-prashansa-ho.cho"
   },
   {
     "id": "mahima-mahima-ho-teri",
@@ -1253,6 +1320,32 @@
     "filePath": "hindi/pavitra-aatma-aa.cho"
   },
   {
+    "id": "pavitra-pavitra-hai-tu-prabhu",
+    "title": "Pavitra Pavitra Hai Tu Prabhu",
+    "romanTitle": "पवित्र पवित्र है तू प्रभु",
+    "normalizedTitles": [
+      "pavitra pavitra hai tu prabhu",
+      "पवित्र पवित्र है तू प्रभु"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/pavitra-pavitra-hai-tu-prabhu.cho"
+  },
+  {
+    "id": "phir-ek-baar",
+    "title": "Phir Ek Baar",
+    "romanTitle": "फिर एक बार",
+    "normalizedTitles": [
+      "phir ek baar",
+      "फिर एक बार"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "hindi/phir-ek-baar.cho"
+  },
+  {
     "id": "prabhu-ka-dhanyawad-karunga",
     "title": "Prabhu Ka Dhanyawad Karunga",
     "romanTitle": "प्रभु का धन्यवाद करूँगा",
@@ -1377,6 +1470,19 @@
     "category": "Worship",
     "originalKey": "A",
     "filePath": "hindi/rooh-e-paak-khudawanda.cho"
+  },
+  {
+    "id": "saari-shristi-ke-malik",
+    "title": "Saari Shristi Ke Malik",
+    "romanTitle": "सारी सृष्टि के मालिक",
+    "normalizedTitles": [
+      "saari shristi ke malik",
+      "सारी सृष्टि के मालिक"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "E",
+    "filePath": "hindi/saari-shristi-ke-malik.cho"
   },
   {
     "id": "sada-main-stuti-karunga",
@@ -1625,6 +1731,19 @@
     "category": "Praise",
     "originalKey": "G",
     "filePath": "hindi/tere-bina-yeshua.cho"
+  },
+  {
+    "id": "tere-chhune-se-yeshu",
+    "title": "Tere Chhune Se Yeshu",
+    "romanTitle": "तेरे छूने से यीशु",
+    "normalizedTitles": [
+      "tere chhune se yeshu",
+      "तेरे छूने से यीशु"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "Em",
+    "filePath": "hindi/tere-chhune-se-yeshu.cho"
   },
   {
     "id": "tere-jaisa-kaun-hai",
@@ -2905,6 +3024,17 @@
     "category": "Worship",
     "originalKey": "E",
     "filePath": "english/i-speak-jesus.cho"
+  },
+  {
+    "id": "i-stand-in-awe-of-you",
+    "title": "I Stand in Awe of You",
+    "normalizedTitles": [
+      "i stand in awe of you"
+    ],
+    "language": "English",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "english/i-stand-in-awe-of-you.cho"
   },
   {
     "id": "i-surrender-all",

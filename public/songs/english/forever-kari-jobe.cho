@@ -3,7 +3,7 @@
 {category: Worship}
 {key: G}
 
-[Verse 1]
+{comment: Verse 1}
 [G]The moon and stars they [D]wept
 [Em7]The morning sun was dead
 [C]The Savior of the world was fallen
@@ -11,7 +11,7 @@
 [Em7]His blood poured out for us
 [C]The weight of every curse upon Him
 
-[Verse 2]
+{comment: Verse 2}
 [G]One final breath He [D]gave
 [Em7]As Heaven looked away
 [C]The Son of God was laid in darkness
@@ -19,7 +19,7 @@
 [Em7]The war on death was waged
 [C]The power of hell forever broken
 
-[Pre-Chorus]
+{comment: Pre-Chorus}
 [G]The ground began to [D]shake
 [Em7]The stone was rolled away
 [C]His perfect love could not be overcome
@@ -27,13 +27,13 @@
 [Em7]Our resurrected King
 [C]Has rendered you defeated
 
-[Chorus]
+{comment: Chorus}
 [G]Forever, He is [D]glorified
 [Em7]Forever, He is [C]lifted high
 [G]Forever, He is [D]risen
 [Em7]He is alive; [C]He is alive
 
-[Bridge]
+{comment: Bridge}
 [G]We sing halle[D]lujah
 [Em7]We sing halle[C]lujah
 [G]We sing halle[D]lujah

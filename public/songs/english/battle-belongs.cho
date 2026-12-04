@@ -3,13 +3,13 @@
 {category: Praise}
 {key: C}
 
-[Verse 1]
+{comment: Verse 1}
 [C]When all I see is the battle, [F]You see my victory
 [Am]When all I see is the [G]mountain, You see a [F]mountain moved
 [C]And as I walk through the shadow, [F]Your love surrounds me
 [Am]There's nothing to [G]fear now for I am [C]safe with You
 
-[Chorus]
+{comment: Chorus}
 [F]So when I [C]fight, I'll [G]fight on my knees
 [Am]With my hands lifted [F]high
 [C]Oh God, the [G]battle belongs to [Am]You
@@ -17,13 +17,13 @@
 [Am]I'll sing through the [F]night
 [C]Oh God, the [G]battle belongs to [C]You
 
-[Verse 2]
+{comment: Verse 2}
 [C]And if You are for me, who can be against me?
 [F]For Jesus, there's nothing impossible for You
 [Am]When all I see are the [G]ashes, You see the [F]beauty
 [C]When all I see is a cross, [F]God, You see the empty tomb
 
-[Bridge]
+{comment: Bridge}
 [F]Almighty [C]fortress, You [G]go before us
 [Am]Nothing can [G]stand against the [F]power of our God
 [C]You shine in the shadow, You [G]win every battle

@@ -3,19 +3,19 @@
 {category: Worship}
 {key: E}
 
-[Verse]
+{comment: Verse}
 [E]Open the eyes of my heart, Lord
 Open the eyes of my [B/D#]heart
 [A]I want to see You
 [E]I want to see You
 
-[Chorus]
+{comment: Chorus}
 To see You [B]high and lifted [C#m]up
 [A]Shining in the light of Your [B]glory
 Pour out Your [B]power and [C#m]love
 As we sing [A]holy, [B]holy, [E]holy
 
-[Bridge]
+{comment: Bridge}
 [E]Holy, holy, holy
 [C#m]Holy, holy, holy
 [A]Holy, holy, holy

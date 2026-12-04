@@ -3,7 +3,7 @@
 {category: Worship}
 {key: C}
 
-[Verse 1]
+{comment: Verse 1}
 [C]What a Friend we [F]have in [C]Jesus, [G]
 [C]All our [F]sins and [C]griefs to [G]bear! [C]
 [G]What a [C]privilege to [F]carry [C]everything to God in [G]prayer!
@@ -11,7 +11,7 @@
 [C]O what [F]needless [C]pain we [G]bear, [C]
 [G]All be[C]cause we [F]do not [C]carry everything to [G]God in [C]prayer!
 
-[Verse 2]
+{comment: Verse 2}
 [C]Have we [F]trials and temp[C]tations? [G]
 [C]Is there [F]trouble [C]any[G]where? [C]
 [G]We should [C]never be dis[F]couraged, [C]take it to the Lord in [G]prayer.
@@ -19,7 +19,7 @@
 [C]Who will [F]all our [C]sorrows [G]share? [C]
 [G]Jesus [C]knows our [F]every [C]weakness, take it to the [G]God in [C]prayer.
 
-[Verse 3]
+{comment: Verse 3}
 [C]Are we [F]weak and heavy [C]laden, [G]
 [C]Cumbered [F]with a [C]load of [G]care? [C]
 [G]Precious [C]Savior, still our [F]refuge, [C]take it to the Lord in [G]prayer.

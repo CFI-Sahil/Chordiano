@@ -3,24 +3,24 @@
 {category: Praise}
 {key: G}
 
-[Verse 1]
+{comment: Verse 1}
 [G]The splendor of the King, [Em7]clothed in majesty
 Let all the earth re[C]joice, all the earth rejoice
 [G]He wraps Himself in light, [Em7]and darkness tries to hide
 And trembles at His [C]voice, and trembles at His voice
 
-[Chorus]
+{comment: Chorus}
 [G]How great is our God, sing with me
 [Em7]How great is our God, and all will see
 How [C]great, how [D]great is our [G]God
 
-[Verse 2]
+{comment: Verse 2}
 [G]And age to age He stands, [Em7]and time is in His hands
 Beginning and the [C]end, beginning and the end
 [G]The Godhead, three in one: [Em7]Father, Spirit, Son
 The Lion and the [C]Lamb, the Lion and the Lamb
 
-[Bridge]
+{comment: Bridge}
 [G]Name above all [D/F#]names
 [Em7]Worthy of all [D/F#]praise
 [C]My heart will sing

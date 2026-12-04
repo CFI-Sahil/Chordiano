@@ -3,27 +3,27 @@
 {category: Praise}
 {key: A}
 
-[Intro]
+{comment: Intro}
 [A]Let everything that has [D/A]breath
 [A]Praise the Lord, [E]praise the Lord
 
-[Verse 1]
+{comment: Verse 1}
 [A]I'll praise in the valley, [D/A]praise on the mountain
 [A]I'll praise when I'm sure, [E]praise when I'm doubting
 [A]I'll praise when outnumbered, [D/A]praise when surrounded
 [A]'Cause praise is the waters my [E]enemies drown in
 
-[Chorus]
+{comment: Chorus}
 I'm gonna [A]praise, [D]praise the [F#m]Lord, oh my [E]soul
 I'm gonna [A]praise, [D]praise the [F#m]Lord, oh my [E]soul
 
-[Verse 2]
+{comment: Verse 2}
 [A]I'll praise when I feel it, [D/A]and I'll praise when I don't
 [A]I'll praise 'cause I know You're [E]still in control
 [A]'Cause my praise is a weapon, it's [D/A]more than a sound
 [A]My praise is the shout that brings [E]Jericho down
 
-[Bridge]
+{comment: Bridge}
 [F#m]I won't be quiet, my [D]God is alive
 [A]How could I keep it in[E]side?
 Praise the Lord, oh my soul
