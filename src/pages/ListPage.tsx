@@ -409,16 +409,24 @@ export function ListPage() {
                     : undefined
                 }
                 onPointerDown={(e) => {
-                  if ((e.target as HTMLElement).closest('button, a')) return;
+                  if ((e.target as HTMLElement).closest('button')) return;
                   const startY = e.clientY;
                   const targetEl = e.currentTarget;
                   const pointerId = e.pointerId;
+                  const isHandle = Boolean((e.target as HTMLElement).closest('[data-drag-handle]'));
                   dragStartYRef.current = startY;
-                  dragHoldTimerRef.current = window.setTimeout(() => {
+                  if (isHandle) {
+                    e.preventDefault();
                     targetEl.setPointerCapture(pointerId);
                     setActiveDragId(songId);
                     setDragOffsetY(0);
-                  }, 180);
+                  } else {
+                    dragHoldTimerRef.current = window.setTimeout(() => {
+                      targetEl.setPointerCapture(pointerId);
+                      setActiveDragId(songId);
+                      setDragOffsetY(0);
+                    }, 180);
+                  }
                 }}
                 onPointerMove={(e) => {
                   if (activeDragId !== songId) {
@@ -484,11 +492,25 @@ export function ListPage() {
                   openSongMenuId === songId ? 'z-30' : ''
                 } ${
                   isDragging
-                    ? 'border-primary/60 shadow-xl ring-2 ring-primary/20'
+                    ? 'touch-none border-primary/60 shadow-xl ring-2 ring-primary/20'
                     : 'border-outline-variant transition-colors hover:bg-surface-container-low'
                 }`}
               >
-                <div className="flex min-w-0 flex-1 items-center gap-3">
+                <div className="flex min-w-0 flex-1 items-center gap-2">
+                  <span
+                    data-drag-handle
+                    aria-label={`Drag to reorder ${song?.title ?? songId}`}
+                    className="-ml-1.5 -mr-1 inline-flex h-7 w-4 shrink-0 touch-none cursor-grab items-center justify-center text-outline hover:text-on-surface active:cursor-grabbing"
+                  >
+                    <svg className="h-4 w-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="9" cy="6" r="1.5" />
+                      <circle cx="15" cy="6" r="1.5" />
+                      <circle cx="9" cy="12" r="1.5" />
+                      <circle cx="15" cy="12" r="1.5" />
+                      <circle cx="9" cy="18" r="1.5" />
+                      <circle cx="15" cy="18" r="1.5" />
+                    </svg>
+                  </span>
                   <span className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-surface-container font-mono text-xs font-bold tabular-nums text-on-surface">
                     {sequenceNumber}
                   </span>
@@ -498,7 +520,7 @@ export function ListPage() {
                       <p className="truncate text-base font-semibold text-on-surface hover:text-primary">
                         {song.title}
                       </p>
-                      <p className="text-xs text-on-surface-variant">
+                      <p className="text-[11px] text-on-surface-variant">
                         {song.language} · Key {song.originalKey}
                       </p>
                     </Link>
