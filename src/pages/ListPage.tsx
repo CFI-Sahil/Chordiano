@@ -104,6 +104,7 @@ export function ListPage() {
   const [dragOffsetY, setDragOffsetY] = useState(0);
   const dragHoldTimerRef = useRef<number | null>(null);
   const dragStartYRef = useRef<number>(0);
+  const dragPointerYRef = useRef<number>(0);
   const itemRefs = useRef<Map<string, HTMLLIElement>>(new Map());
   const prevTopsRef = useRef<Map<string, number>>(new Map());
 
@@ -141,9 +142,43 @@ export function ListPage() {
     prevTopsRef.current = newTops;
   }, [list?.songIds, activeDragId]);
 
-  // Guarantee drag state resets even if pointer is released outside the row
+  // Guarantee drag state resets even if pointer is released outside the row,
+  // and auto-scroll the page when dragging near the top or bottom edge.
   useEffect(() => {
     if (!activeDragId) return;
+    let rafId = 0;
+
+    function tickAutoScroll() {
+      const y = dragPointerYRef.current;
+      const edgeThreshold = 90;
+      let scrollDelta = 0;
+
+      if (y < edgeThreshold) {
+        const intensity = Math.max(0.25, (edgeThreshold - y) / edgeThreshold);
+        scrollDelta = -Math.round(12 * intensity);
+      } else if (y > window.innerHeight - edgeThreshold) {
+        const intensity = Math.max(
+          0.25,
+          (y - (window.innerHeight - edgeThreshold)) / edgeThreshold,
+        );
+        scrollDelta = Math.round(12 * intensity);
+      }
+
+      if (scrollDelta !== 0) {
+        const prevScrollY = window.scrollY;
+        window.scrollBy(0, scrollDelta);
+        const actualDelta = window.scrollY - prevScrollY;
+        if (actualDelta !== 0) {
+          dragStartYRef.current -= actualDelta;
+          setDragOffsetY(dragPointerYRef.current - dragStartYRef.current);
+        }
+      }
+
+      rafId = requestAnimationFrame(tickAutoScroll);
+    }
+
+    rafId = requestAnimationFrame(tickAutoScroll);
+
     function handleGlobalPointerEnd() {
       if (dragHoldTimerRef.current !== null) {
         clearTimeout(dragHoldTimerRef.current);
@@ -155,6 +190,7 @@ export function ListPage() {
     window.addEventListener('pointerup', handleGlobalPointerEnd);
     window.addEventListener('pointercancel', handleGlobalPointerEnd);
     return () => {
+      cancelAnimationFrame(rafId);
       window.removeEventListener('pointerup', handleGlobalPointerEnd);
       window.removeEventListener('pointercancel', handleGlobalPointerEnd);
     };
@@ -434,20 +470,30 @@ export function ListPage() {
                   const pointerId = e.pointerId;
                   const isHandle = Boolean((e.target as HTMLElement).closest('[data-drag-handle]'));
                   dragStartYRef.current = startY;
+                  dragPointerYRef.current = startY;
                   if (isHandle) {
                     e.preventDefault();
-                    targetEl.setPointerCapture(pointerId);
+                    try {
+                      targetEl.setPointerCapture(pointerId);
+                    } catch {
+                      // Ignore if pointer capture is unavailable
+                    }
                     setActiveDragId(songId);
                     setDragOffsetY(0);
                   } else {
                     dragHoldTimerRef.current = window.setTimeout(() => {
-                      targetEl.setPointerCapture(pointerId);
+                      try {
+                        targetEl.setPointerCapture(pointerId);
+                      } catch {
+                        // Ignore if pointer capture is unavailable
+                      }
                       setActiveDragId(songId);
                       setDragOffsetY(0);
                     }, 180);
                   }
                 }}
                 onPointerMove={(e) => {
+                  dragPointerYRef.current = e.clientY;
                   if (activeDragId !== songId) {
                     if (
                       dragHoldTimerRef.current !== null &&
@@ -461,36 +507,30 @@ export function ListPage() {
                   const deltaY = e.clientY - dragStartYRef.current;
                   setDragOffsetY(deltaY);
 
-                  // Swap across one or more items if dragging fast
-                  let currentIdx = list.songIds.indexOf(songId);
-                  let steps = 0;
-                  while (currentIdx > 0 && steps < list.songIds.length) {
-                    const prevEl = itemRefs.current.get(list.songIds[currentIdx - 1]);
-                    if (!prevEl) break;
-                    const prevRect = prevEl.getBoundingClientRect();
-                    if (e.clientY < prevRect.top + prevRect.height / 2) {
-                      dragStartYRef.current -= prevRect.height + 8;
-                      setDragOffsetY(e.clientY - dragStartYRef.current);
-                      moveSongInList(list.id, currentIdx, currentIdx - 1);
-                      currentIdx -= 1;
-                      steps += 1;
-                    } else {
-                      break;
+                  // Find target index directly from pointer Y across all rows (handles fast drags cleanly)
+                  const currentIdx = list.songIds.indexOf(songId);
+                  let targetIdx = currentIdx;
+                  for (let i = 0; i < list.songIds.length; i++) {
+                    if (i === currentIdx) continue;
+                    const rowEl = itemRefs.current.get(list.songIds[i]);
+                    if (!rowEl) continue;
+                    const rect = rowEl.getBoundingClientRect();
+                    const midY = rect.top + rect.height / 2;
+                    if (i < currentIdx && e.clientY < midY) {
+                      targetIdx = Math.min(targetIdx, i);
+                    } else if (i > currentIdx && e.clientY > midY) {
+                      targetIdx = Math.max(targetIdx, i);
                     }
                   }
-                  while (currentIdx < list.songIds.length - 1 && steps < list.songIds.length) {
-                    const nextEl = itemRefs.current.get(list.songIds[currentIdx + 1]);
-                    if (!nextEl) break;
-                    const nextRect = nextEl.getBoundingClientRect();
-                    if (e.clientY > nextRect.top + nextRect.height / 2) {
-                      dragStartYRef.current += nextRect.height + 8;
+                  if (targetIdx !== currentIdx) {
+                    const targetEl = itemRefs.current.get(list.songIds[targetIdx]);
+                    const curEl = itemRefs.current.get(songId);
+                    if (targetEl && curEl) {
+                      const diff = targetEl.getBoundingClientRect().top - curEl.getBoundingClientRect().top;
+                      dragStartYRef.current += diff;
                       setDragOffsetY(e.clientY - dragStartYRef.current);
-                      moveSongInList(list.id, currentIdx, currentIdx + 1);
-                      currentIdx += 1;
-                      steps += 1;
-                    } else {
-                      break;
                     }
+                    moveSongInList(list.id, currentIdx, targetIdx);
                   }
                 }}
                 onPointerUp={() => {
