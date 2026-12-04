@@ -195,29 +195,39 @@ export function ListPage() {
           </Link>
 
           {isRenaming ? (
-            <form onSubmit={handleRenameSubmit} className="flex items-center gap-2">
-              <input
-                type="text"
-                value={nameDraft}
-                onChange={(e) => setNameDraft(e.target.value)}
-                aria-label="List name"
-                autoFocus
-                className="rounded-lg border border-outline-variant bg-surface px-3 py-1 text-base font-semibold text-on-surface focus:border-primary focus:outline-none"
-              />
-              <button
-                type="submit"
-                className="rounded-lg bg-primary px-3 py-1.5 text-xs font-semibold text-on-primary"
-              >
-                Save
-              </button>
-              <button
-                type="button"
+            <>
+              <div
+                className="fixed inset-0 z-10"
+                aria-hidden="true"
                 onClick={() => setIsRenaming(false)}
-                className="rounded-lg bg-surface-container px-2.5 py-1.5 text-xs text-on-surface-variant"
+              />
+              <form
+                onSubmit={handleRenameSubmit}
+                className="relative z-20 flex min-w-0 flex-1 items-center gap-1.5"
               >
-                Cancel
-              </button>
-            </form>
+                <input
+                  type="text"
+                  value={nameDraft}
+                  onChange={(e) => setNameDraft(e.target.value)}
+                  aria-label="List name"
+                  autoFocus
+                  className="min-w-0 flex-1 rounded-lg border border-outline-variant bg-surface px-3 py-1 text-base font-semibold text-on-surface focus:border-primary focus:outline-none"
+                />
+                <button
+                  type="submit"
+                  className="shrink-0 rounded-lg bg-primary px-3 py-1.5 text-xs font-semibold text-on-primary"
+                >
+                  Save
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setIsRenaming(false)}
+                  className="shrink-0 rounded-lg bg-surface-container px-2.5 py-1.5 text-xs text-on-surface-variant"
+                >
+                  Cancel
+                </button>
+              </form>
+            </>
           ) : (
             <div className="min-w-0">
               <h1 className="truncate font-headline text-2xl font-semibold text-on-surface">

@@ -1,5 +1,6 @@
 import { Capacitor } from '@capacitor/core';
 import { Directory, Filesystem } from '@capacitor/filesystem';
+import { Share } from '@capacitor/share';
 import { jsPDF } from 'jspdf';
 import type { ParsedSong } from '../types/song';
 import { transposeChord, transposeKey } from './transpose';
@@ -248,7 +249,12 @@ export async function downloadPdfBlob(
     const result = await Filesystem.writeFile({
       path: filename,
       data: base64,
-      directory: Directory.Documents,
+      directory: Directory.Cache,
+    });
+    await Share.share({
+      title: filename,
+      files: [result.uri],
+      dialogTitle: `Save ${filename}`,
     });
     return result.uri;
   }
