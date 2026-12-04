@@ -77,6 +77,11 @@ export function SongListsProvider({ children }: { children: React.ReactNode }) {
     (rawName: string, initialSongId?: string): SongList | null => {
       const trimmed = rawName.trim();
       if (!trimmed) return null;
+      const normalized = trimmed.toLowerCase();
+      if (lists.some((l) => l.name.trim().toLowerCase() === normalized)) {
+        showToast('A list with this name already exists. Please choose another name.');
+        return null;
+      }
       const now = new Date().toISOString();
       const newList: SongList = {
         id: generateListId(),
@@ -93,13 +98,18 @@ export function SongListsProvider({ children }: { children: React.ReactNode }) {
       );
       return newList;
     },
-    [showToast, updateAndPersist],
+    [lists, showToast, updateAndPersist],
   );
 
   const renameList = useCallback(
     (listId: string, newName: string) => {
       const trimmed = newName.trim();
       if (!trimmed) return;
+      const normalized = trimmed.toLowerCase();
+      if (lists.some((l) => l.id !== listId && l.name.trim().toLowerCase() === normalized)) {
+        showToast('A list with this name already exists. Please choose another name.');
+        return;
+      }
       updateAndPersist((prev) =>
         prev.map((l) =>
           l.id === listId ? { ...l, name: trimmed, updatedAt: new Date().toISOString() } : l,
@@ -107,7 +117,7 @@ export function SongListsProvider({ children }: { children: React.ReactNode }) {
       );
       showToast(`Renamed list to "${trimmed}"`);
     },
-    [showToast, updateAndPersist],
+    [lists, showToast, updateAndPersist],
   );
 
   const deleteList = useCallback(
