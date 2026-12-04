@@ -507,30 +507,30 @@ export function ListPage() {
                   const deltaY = e.clientY - dragStartYRef.current;
                   setDragOffsetY(deltaY);
 
-                  // Find target index directly from pointer Y across all rows (handles fast drags cleanly)
+                  // Swap immediately when crossing the midpoint of adjacent items
                   const currentIdx = list.songIds.indexOf(songId);
-                  let targetIdx = currentIdx;
-                  for (let i = 0; i < list.songIds.length; i++) {
-                    if (i === currentIdx) continue;
-                    const rowEl = itemRefs.current.get(list.songIds[i]);
-                    if (!rowEl) continue;
-                    const rect = rowEl.getBoundingClientRect();
-                    const midY = rect.top + rect.height / 2;
-                    if (i < currentIdx && e.clientY < midY) {
-                      targetIdx = Math.min(targetIdx, i);
-                    } else if (i > currentIdx && e.clientY > midY) {
-                      targetIdx = Math.max(targetIdx, i);
+                  if (currentIdx > 0) {
+                    const prevEl = itemRefs.current.get(list.songIds[currentIdx - 1]);
+                    if (prevEl) {
+                      const prevRect = prevEl.getBoundingClientRect();
+                      if (e.clientY < prevRect.top + prevRect.height / 2) {
+                        dragStartYRef.current -= prevRect.height + 8;
+                        setDragOffsetY(e.clientY - dragStartYRef.current);
+                        moveSongInList(list.id, currentIdx, currentIdx - 1);
+                        return;
+                      }
                     }
                   }
-                  if (targetIdx !== currentIdx) {
-                    const targetEl = itemRefs.current.get(list.songIds[targetIdx]);
-                    const curEl = itemRefs.current.get(songId);
-                    if (targetEl && curEl) {
-                      const diff = targetEl.getBoundingClientRect().top - curEl.getBoundingClientRect().top;
-                      dragStartYRef.current += diff;
-                      setDragOffsetY(e.clientY - dragStartYRef.current);
+                  if (currentIdx < list.songIds.length - 1) {
+                    const nextEl = itemRefs.current.get(list.songIds[currentIdx + 1]);
+                    if (nextEl) {
+                      const nextRect = nextEl.getBoundingClientRect();
+                      if (e.clientY > nextRect.top + nextRect.height / 2) {
+                        dragStartYRef.current += nextRect.height + 8;
+                        setDragOffsetY(e.clientY - dragStartYRef.current);
+                        moveSongInList(list.id, currentIdx, currentIdx + 1);
+                      }
                     }
-                    moveSongInList(list.id, currentIdx, targetIdx);
                   }
                 }}
                 onPointerUp={() => {
