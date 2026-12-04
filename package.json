@@ -13,9 +13,13 @@
     "test": "vitest run"
   },
   "dependencies": {
+    "@capacitor-community/keep-awake": "^8.0.1",
+    "@capacitor/app": "^8.1.2",
     "@capacitor/core": "^9.0.0",
     "@capacitor/filesystem": "^8.1.6",
     "@capacitor/network": "^9.0.2",
+    "@capacitor/share": "^9.0.2",
+    "jspdf": "^4.2.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-router-dom": "^7.1.0"

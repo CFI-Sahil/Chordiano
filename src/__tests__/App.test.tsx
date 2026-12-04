@@ -1,6 +1,7 @@
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { describe, expect, it } from 'vitest';
+import { SongListsProvider } from '../context/SongListsContext';
 import { HomePage } from '../pages/HomePage';
 import { NotFoundPage } from '../pages/NotFoundPage';
 import { SongPage } from '../pages/SongPage';
@@ -8,13 +9,15 @@ import { loadSongById, songIndex } from '../utils/songLoader';
 
 function renderWithRoute(initialEntry: string) {
   return render(
-    <MemoryRouter initialEntries={[initialEntry]}>
-      <Routes>
-        <Route path="/" element={<HomePage />} />
-        <Route path="/song/:id" element={<SongPage />} />
-        <Route path="*" element={<NotFoundPage />} />
-      </Routes>
-    </MemoryRouter>
+    <SongListsProvider>
+      <MemoryRouter initialEntries={[initialEntry]}>
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/song/:id" element={<SongPage />} />
+          <Route path="*" element={<NotFoundPage />} />
+        </Routes>
+      </MemoryRouter>
+    </SongListsProvider>
   );
 }
 

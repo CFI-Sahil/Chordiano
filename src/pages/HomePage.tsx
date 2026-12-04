@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Header } from '../components/Header';
+import { MyListsSection } from '../components/MyListsSection';
 import { SearchBar } from '../components/SearchBar';
 import { SongCard } from '../components/SongCard';
 import { UpdateBanner } from '../components/UpdateBanner';
@@ -91,6 +92,8 @@ export function HomePage() {
 
         <UpdateBanner onCatalogueUpdated={() => setSongs(getSongIndex())} />
       </section>
+
+      <MyListsSection />
 
       {/* Songs Directory */}
       <section aria-label="Browse songs" className="flex flex-col gap-2">

@@ -1,8 +1,12 @@
-import { useEffect, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { useEffect, useRef, useState } from 'react';
+import { Link, useNavigate, useParams } from 'react-router-dom';
 import { ChordSheet } from '../components/ChordSheet';
+import { SongListButton } from '../components/SongListButton';
 import { TransposeControls } from '../components/TransposeControls';
+import { useKeepAwake } from '../hooks/useKeepAwake';
 import type { ParsedSong } from '../types/song';
+import { downloadPdfBlob, generateSongPdfBlob } from '../utils/pdfGenerator';
+import { sharePdfFile, shareSongLink } from '../utils/shareUtils';
 import { loadSongById } from '../utils/songLoader';
 import { transposeKey } from '../utils/transpose';
 import { NotFoundPage } from './NotFoundPage';
@@ -11,6 +15,7 @@ type ScriptMode = 'primary' | 'roman';
 
 export function SongPage() {
   const { id } = useParams<{ id: string }>();
+  const navigate = useNavigate();
   const [song, setSong] = useState<ParsedSong | null>(null);
   const [loading, setLoading] = useState(true);
   const [notFound, setNotFound] = useState(false);
@@ -20,6 +25,61 @@ export function SongPage() {
   const [scriptMode, setScriptMode] = useState<ScriptMode>('roman');
   const [isScrolling, setIsScrolling] = useState(false);
   const [scrollSpeed, setScrollSpeed] = useState(0.2);
+  const [pdfBusy, setPdfBusy] = useState(false);
+  const [actionToast, setActionToast] = useState<string | null>(null);
+  const contentRef = useRef<HTMLElement | null>(null);
+  const { isAwake, statusMessage: wakeStatus, toggleKeepAwake } = useKeepAwake();
+
+  function showActionToast(msg: string) {
+    setActionToast(msg);
+    window.setTimeout(() => {
+      setActionToast((prev) => (prev === msg ? null : prev));
+    }, 2600);
+  }
+
+  async function handleDownloadPdf() {
+    if (!song || pdfBusy) return;
+    setPdfBusy(true);
+    try {
+      const { blob, filename } = await generateSongPdfBlob(song, transposeOffset);
+      await downloadPdfBlob(blob, filename);
+      showActionToast(`Saved ${filename}`);
+    } catch {
+      showActionToast('Failed to generate PDF.');
+    } finally {
+      setPdfBusy(false);
+    }
+  }
+
+  async function handleShareLink() {
+    if (!song) return;
+    try {
+      const { method } = await shareSongLink(song);
+      if (method === 'copied') {
+        showActionToast('Song link copied to clipboard');
+      }
+    } catch (err) {
+      if (err instanceof Error && err.name === 'AbortError') return;
+      showActionToast('Unable to share song link.');
+    }
+  }
+
+  async function handleSharePdf() {
+    if (!song || pdfBusy) return;
+    setPdfBusy(true);
+    try {
+      const { blob, filename } = await generateSongPdfBlob(song, transposeOffset);
+      const { method } = await sharePdfFile(blob, filename, song.title);
+      if (method === 'downloaded-fallback') {
+        showActionToast('PDF downloaded — share the file from your device');
+      }
+    } catch (err) {
+      if (err instanceof Error && err.name === 'AbortError') return;
+      showActionToast('Unable to share PDF.');
+    } finally {
+      setPdfBusy(false);
+    }
+  }
 
   useEffect(() => {
     let active = true;
@@ -58,12 +118,69 @@ export function SongPage() {
   }, [id]);
 
   useEffect(() => {
-    if (!isScrolling) return;
-    const intervalMs = Math.max(20, Math.round(36 / scrollSpeed));
-    const timer = window.setInterval(() => {
-      window.scrollBy(0, 1);
-    }, intervalMs);
-    return () => window.clearInterval(timer);
+    const contentEl = contentRef.current;
+    if (!isScrolling) {
+      if (contentEl) {
+        contentEl.style.transform = '';
+        contentEl.style.willChange = '';
+      }
+      return;
+    }
+
+    if (contentEl) {
+      contentEl.style.willChange = 'transform';
+    }
+
+    const pxPerSecond = (scrollSpeed * 1000) / 36;
+    let exactY = window.scrollY;
+    let lastIntY = Math.floor(exactY);
+    let lastTime = performance.now();
+    let rafId = 0;
+
+    const step = (now: number) => {
+      const dt = Math.min((now - lastTime) / 1000, 0.1);
+      lastTime = now;
+
+      // Keep in sync if user manually scrolled/touched the screen
+      if (Math.abs(window.scrollY - lastIntY) > 2) {
+        exactY = window.scrollY;
+        lastIntY = Math.floor(exactY);
+      }
+
+      exactY += pxPerSecond * dt;
+      const nextIntY = Math.floor(exactY);
+      const subPixel = exactY - nextIntY;
+
+      if (nextIntY !== lastIntY) {
+        window.scrollTo({ top: nextIntY, behavior: 'auto' });
+        lastIntY = nextIntY;
+      }
+
+      if (contentEl) {
+        contentEl.style.transform = `translate3d(0, ${-subPixel.toFixed(3)}px, 0)`;
+      }
+
+      const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+      if (exactY >= maxScroll && maxScroll > 0) {
+        if (contentEl) {
+          contentEl.style.transform = '';
+          contentEl.style.willChange = '';
+        }
+        setIsScrolling(false);
+        return;
+      }
+
+      rafId = window.requestAnimationFrame(step);
+    };
+
+    rafId = window.requestAnimationFrame(step);
+    return () => {
+      window.cancelAnimationFrame(rafId);
+      if (contentEl) {
+        contentEl.style.transform = '';
+        contentEl.style.willChange = '';
+      }
+    };
   }, [isScrolling, scrollSpeed]);
 
   if (loading) {
@@ -94,9 +211,10 @@ export function SongPage() {
       <header className="sticky top-0 z-20 flex flex-col gap-2 border-b border-outline-variant bg-surface px-4 py-2.5">
         <div className="flex items-center justify-between gap-2">
           <div className="flex min-w-0 items-center gap-2.5">
-            <Link
-              to="/"
-              aria-label="Back to song search"
+            <button
+              type="button"
+              onClick={() => (window.history.length > 1 ? navigate(-1) : navigate('/'))}
+              aria-label="Go back"
               className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface transition-colors hover:bg-surface-container"
             >
               <svg
@@ -113,7 +231,7 @@ export function SongPage() {
                   d="M15 19l-7-7 7-7"
                 />
               </svg>
-            </Link>
+            </button>
             <div className="min-w-0">
               <h1 className="truncate font-headline text-[20px] font-semibold leading-7 text-on-surface sm:text-[22px]">
                 {song.title}
@@ -122,31 +240,94 @@ export function SongPage() {
             </div>
           </div>
 
-          <Link
-            to="/"
-            aria-label="Search another song"
-            className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface transition-colors hover:bg-surface-container"
-          >
-            <svg
-              className="h-4 w-4"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
+          <div className="flex shrink-0 items-center gap-2">
+            <SongListButton songId={song.id} songTitle={song.title} />
+            <Link
+              to="/"
+              aria-label="Search another song"
+              className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface transition-colors hover:bg-surface-container"
             >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z"
-              />
-            </svg>
-          </Link>
+              <svg
+                className="h-4 w-4"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z"
+                />
+              </svg>
+            </Link>
+          </div>
         </div>
+
+        {/* Utility Actions: Keep Awake, Download PDF, Share Link, Share PDF */}
+        <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
+          <button
+            type="button"
+            onClick={() => void toggleKeepAwake()}
+            aria-pressed={isAwake}
+            className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
+              isAwake
+                ? 'border-primary bg-primary text-on-primary'
+                : 'border-outline-variant bg-surface-container-lowest text-on-surface hover:bg-surface-container'
+            }`}
+          >
+            <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z" />
+            </svg>
+            <span>{isAwake ? 'Screen Awake: On' : 'Keep Awake'}</span>
+          </button>
+
+          <button
+            type="button"
+            disabled={pdfBusy}
+            onClick={() => void handleDownloadPdf()}
+            className="inline-flex items-center gap-1.5 rounded-full border border-outline-variant bg-surface-container-lowest px-3 py-1 text-xs font-semibold text-on-surface transition-colors hover:bg-surface-container disabled:opacity-50"
+          >
+            <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" />
+            </svg>
+            <span>{pdfBusy ? 'Preparing…' : 'PDF'}</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => void handleShareLink()}
+            className="inline-flex items-center gap-1.5 rounded-full border border-outline-variant bg-surface-container-lowest px-3 py-1 text-xs font-semibold text-on-surface transition-colors hover:bg-surface-container"
+          >
+            <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
+            </svg>
+            <span>Share Link</span>
+          </button>
+
+          <button
+            type="button"
+            disabled={pdfBusy}
+            onClick={() => void handleSharePdf()}
+            className="inline-flex items-center gap-1.5 rounded-full border border-outline-variant bg-surface-container-lowest px-3 py-1 text-xs font-semibold text-on-surface transition-colors hover:bg-surface-container disabled:opacity-50"
+          >
+            <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+            </svg>
+            <span>Share PDF</span>
+          </button>
+        </div>
+
+        {(wakeStatus || actionToast) && (
+          <p role="status" aria-live="polite" className="text-xs font-medium text-primary">
+            {actionToast ?? wakeStatus}
+          </p>
+        )}
       </header>
 
       {/* Main Chord Sheet Content */}
-      <main className="flex flex-1 flex-col gap-4 px-4 pt-4 pb-36">
+      <main ref={contentRef} className="flex flex-1 flex-col gap-4 px-4 pt-4 pb-36">
         {/* Metadata Strip */}
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1 rounded-xl border border-outline-variant bg-surface-container-low px-4 py-2 text-xs text-on-surface-variant tabular-nums">
           <span>

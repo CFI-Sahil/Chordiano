@@ -105,8 +105,9 @@ export function SearchBar({ songs }: SearchBarProps) {
         <div
           role="listbox"
           aria-label="Song suggestions"
-          className="absolute left-0 right-0 z-20 mt-1.5 max-h-80 overflow-y-auto rounded-xl border border-outline-variant bg-surface-container-lowest shadow-lg"
+          className="absolute left-0 right-0 z-30 mt-1.5 overflow-hidden rounded-2xl border border-outline-variant bg-surface-container-lowest shadow-lg"
         >
+          <div className="max-h-80 overflow-y-auto">
           {suggestions.length === 0 ? (
             <div className="px-4 py-3.5 text-sm text-on-surface-variant">
               No matching song titles found.
@@ -143,6 +144,7 @@ export function SearchBar({ songs }: SearchBarProps) {
               ))}
             </ul>
           )}
+          </div>
         </div>
       )}
     </div>
