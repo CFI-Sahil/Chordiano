@@ -1,4 +1,4 @@
-import { useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { useSongLists } from '../context/SongListsContext';
 import type { ParsedSong } from '../types/song';
@@ -140,6 +140,25 @@ export function ListPage() {
 
     prevTopsRef.current = newTops;
   }, [list?.songIds, activeDragId]);
+
+  // Guarantee drag state resets even if pointer is released outside the row
+  useEffect(() => {
+    if (!activeDragId) return;
+    function handleGlobalPointerEnd() {
+      if (dragHoldTimerRef.current !== null) {
+        clearTimeout(dragHoldTimerRef.current);
+        dragHoldTimerRef.current = null;
+      }
+      setActiveDragId(null);
+      setDragOffsetY(0);
+    }
+    window.addEventListener('pointerup', handleGlobalPointerEnd);
+    window.addEventListener('pointercancel', handleGlobalPointerEnd);
+    return () => {
+      window.removeEventListener('pointerup', handleGlobalPointerEnd);
+      window.removeEventListener('pointercancel', handleGlobalPointerEnd);
+    };
+  }, [activeDragId]);
 
   if (!list) {
     return (
@@ -442,29 +461,35 @@ export function ListPage() {
                   const deltaY = e.clientY - dragStartYRef.current;
                   setDragOffsetY(deltaY);
 
-                  // Swap immediately when crossing the midpoint of adjacent items
-                  const currentIdx = list.songIds.indexOf(songId);
-                  if (currentIdx > 0) {
+                  // Swap across one or more items if dragging fast
+                  let currentIdx = list.songIds.indexOf(songId);
+                  let steps = 0;
+                  while (currentIdx > 0 && steps < list.songIds.length) {
                     const prevEl = itemRefs.current.get(list.songIds[currentIdx - 1]);
-                    if (prevEl) {
-                      const prevRect = prevEl.getBoundingClientRect();
-                      if (e.clientY < prevRect.top + prevRect.height / 2) {
-                        dragStartYRef.current -= prevRect.height + 8;
-                        setDragOffsetY(e.clientY - dragStartYRef.current);
-                        moveSongInList(list.id, currentIdx, currentIdx - 1);
-                        return;
-                      }
+                    if (!prevEl) break;
+                    const prevRect = prevEl.getBoundingClientRect();
+                    if (e.clientY < prevRect.top + prevRect.height / 2) {
+                      dragStartYRef.current -= prevRect.height + 8;
+                      setDragOffsetY(e.clientY - dragStartYRef.current);
+                      moveSongInList(list.id, currentIdx, currentIdx - 1);
+                      currentIdx -= 1;
+                      steps += 1;
+                    } else {
+                      break;
                     }
                   }
-                  if (currentIdx < list.songIds.length - 1) {
+                  while (currentIdx < list.songIds.length - 1 && steps < list.songIds.length) {
                     const nextEl = itemRefs.current.get(list.songIds[currentIdx + 1]);
-                    if (nextEl) {
-                      const nextRect = nextEl.getBoundingClientRect();
-                      if (e.clientY > nextRect.top + nextRect.height / 2) {
-                        dragStartYRef.current += nextRect.height + 8;
-                        setDragOffsetY(e.clientY - dragStartYRef.current);
-                        moveSongInList(list.id, currentIdx, currentIdx + 1);
-                      }
+                    if (!nextEl) break;
+                    const nextRect = nextEl.getBoundingClientRect();
+                    if (e.clientY > nextRect.top + nextRect.height / 2) {
+                      dragStartYRef.current += nextRect.height + 8;
+                      setDragOffsetY(e.clientY - dragStartYRef.current);
+                      moveSongInList(list.id, currentIdx, currentIdx + 1);
+                      currentIdx += 1;
+                      steps += 1;
+                    } else {
+                      break;
                     }
                   }
                 }}
