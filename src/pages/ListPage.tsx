@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { useSongLists } from '../context/SongListsContext';
+import { useKeepAwake } from '../hooks/useKeepAwake';
 import type { ParsedSong } from '../types/song';
 import { downloadPdfBlob, generateListPdfBlob } from '../utils/pdfGenerator';
 import { searchSongsByTitle } from '../utils/search';
@@ -35,6 +36,7 @@ export function ListPage() {
   const [searchQuery, setSearchQuery] = useState('');
   const [listPdfBusy, setListPdfBusy] = useState(false);
   const [listActionStatus, setListActionStatus] = useState<string | null>(null);
+  const { isAwake, statusMessage: wakeStatus, toggleKeepAwake } = useKeepAwake();
 
   function showListStatus(msg: string) {
     setListActionStatus(msg);
@@ -161,34 +163,42 @@ export function ListPage() {
     };
   }, [activeDragId]);
 
-  // Auto-scroll page when dragging near top or bottom of the viewport
+  // Smooth, gentle auto-scroll when dragging near top or bottom of the viewport
   useEffect(() => {
     if (!activeDragId) return;
     let rafId = 0;
-    const EDGE_PX = 90;
-    const MAX_SPEED = 12;
+    let accum = 0;
+    const EDGE_PX = 100;
+    const MAX_SPEED = 4.5;
 
     function step() {
       const y = lastPointerYRef.current;
       const vh = window.innerHeight;
-      let scrollDelta = 0;
+      let speed = 0;
 
       if (y < EDGE_PX) {
         const ratio = Math.max(0, (EDGE_PX - y) / EDGE_PX);
-        scrollDelta = -Math.ceil(ratio * MAX_SPEED);
+        speed = -(ratio * ratio * MAX_SPEED);
       } else if (y > vh - EDGE_PX) {
         const ratio = Math.max(0, (y - (vh - EDGE_PX)) / EDGE_PX);
-        scrollDelta = Math.ceil(ratio * MAX_SPEED);
+        speed = ratio * ratio * MAX_SPEED;
       }
 
-      if (scrollDelta !== 0) {
-        const prevY = window.scrollY;
-        window.scrollBy(0, scrollDelta);
-        const actualDelta = window.scrollY - prevY;
-        if (actualDelta !== 0) {
-          dragStartYRef.current -= actualDelta;
-          setDragOffsetY(lastPointerYRef.current - dragStartYRef.current);
+      if (speed !== 0) {
+        accum += speed;
+        const intDelta = accum > 0 ? Math.floor(accum) : Math.ceil(accum);
+        if (intDelta !== 0) {
+          accum -= intDelta;
+          const prevY = window.scrollY;
+          window.scrollBy(0, intDelta);
+          const actualDelta = window.scrollY - prevY;
+          if (actualDelta !== 0) {
+            dragStartYRef.current -= actualDelta;
+            setDragOffsetY(lastPointerYRef.current - dragStartYRef.current);
+          }
         }
+      } else {
+        accum = 0;
       }
 
       rafId = requestAnimationFrame(step);
@@ -307,6 +317,21 @@ export function ListPage() {
           </button>
           <button
             type="button"
+            onClick={() => void toggleKeepAwake()}
+            aria-pressed={isAwake}
+            className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold transition-colors ${
+              isAwake
+                ? 'bg-primary text-on-primary'
+                : 'bg-surface-container text-on-surface hover:bg-surface-container-high'
+            }`}
+          >
+            <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z" />
+            </svg>
+            <span>{isAwake ? 'Screen Awake: On' : 'Keep Awake'}</span>
+          </button>
+          <button
+            type="button"
             disabled={listPdfBusy || list.songIds.length === 0}
             onClick={() => void handleDownloadListPdf()}
             className="rounded-full bg-surface-container px-3 py-1.5 text-xs font-semibold text-on-surface hover:bg-surface-container-high disabled:opacity-40"
@@ -339,9 +364,9 @@ export function ListPage() {
             Delete
           </button>
         </div>
-        {listActionStatus && (
+        {(listActionStatus || wakeStatus) && (
           <p role="status" aria-live="polite" className="text-xs font-medium text-primary">
-            {listActionStatus}
+            {listActionStatus ?? wakeStatus}
           </p>
         )}
       </header>
