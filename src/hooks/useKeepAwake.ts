@@ -1,39 +1,24 @@
 import { Capacitor } from '@capacitor/core';
 import { KeepAwake } from '@capacitor-community/keep-awake';
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef } from 'react';
 
 interface WakeLockSentinelLike {
   released: boolean;
   release: () => Promise<void>;
-  addEventListener?: (type: string, listener: () => void) => void;
-}
-
-export interface UseKeepAwakeResult {
-  isAwake: boolean;
-  isSupported: boolean;
-  statusMessage: string | null;
-  toggleKeepAwake: () => Promise<void>;
 }
 
 /**
- * Keeps the device screen awake while viewing a song.
+ * Automatically keeps the device screen awake while the app is open.
  * Uses @capacitor-community/keep-awake on native Android/iOS and the
  * Screen Wake Lock API on supported web browsers.
- * Automatically releases the lock on unmount or when toggled off.
  */
-export function useKeepAwake(): UseKeepAwakeResult {
+export function useKeepAwake(): void {
   const isNative = Capacitor.isNativePlatform();
   const hasWebWakeLock =
     typeof navigator !== 'undefined' && 'wakeLock' in navigator;
-  const isSupported = isNative || hasWebWakeLock;
-
-  const [isAwake, setIsAwake] = useState(false);
-  const [statusMessage, setStatusMessage] = useState<string | null>(null);
   const sentinelRef = useRef<WakeLockSentinelLike | null>(null);
-  const wantAwakeRef = useRef(false);
 
   const releaseLock = useCallback(async () => {
-    wantAwakeRef.current = false;
     try {
       if (isNative) {
         await KeepAwake.allowSleep();
@@ -41,63 +26,38 @@ export function useKeepAwake(): UseKeepAwakeResult {
         await sentinelRef.current.release();
       }
     } catch {
-      // Ignore release errors on unmount/cleanup
+      // Ignore release errors on cleanup
     } finally {
       sentinelRef.current = null;
-      setIsAwake(false);
     }
   }, [isNative]);
 
   const acquireLock = useCallback(async () => {
-    if (!isSupported) {
-      setStatusMessage('Keep Screen Awake is not supported on this browser.');
-      setIsAwake(false);
-      return;
-    }
-
-    wantAwakeRef.current = true;
     try {
       if (isNative) {
         await KeepAwake.keepAwake();
-        setIsAwake(true);
-        setStatusMessage(null);
-      } else {
+      } else if (hasWebWakeLock) {
         const nav = navigator as Navigator & {
           wakeLock: { request: (type: 'screen') => Promise<WakeLockSentinelLike> };
         };
-        const sentinel = await nav.wakeLock.request('screen');
-        sentinelRef.current = sentinel;
-        setIsAwake(true);
-        setStatusMessage(null);
-
-        sentinel.addEventListener?.('release', () => {
-          if (!wantAwakeRef.current) {
-            setIsAwake(false);
-          }
-        });
+        sentinelRef.current = await nav.wakeLock.request('screen');
       }
     } catch {
-      wantAwakeRef.current = false;
-      setIsAwake(false);
-      setStatusMessage('Unable to keep screen awake on this device.');
+      // Gracefully ignore unsupported/restricted wake lock environments
     }
-  }, [isNative, isSupported]);
+  }, [hasWebWakeLock, isNative]);
 
-  const toggleKeepAwake = useCallback(async () => {
-    if (isAwake) {
-      await releaseLock();
-      setStatusMessage(null);
-    } else {
-      await acquireLock();
-    }
-  }, [acquireLock, isAwake, releaseLock]);
-
-  // Re-acquire web wake lock when returning to the tab if still enabled
   useEffect(() => {
-    if (isNative || !hasWebWakeLock) return;
+    void acquireLock();
+
+    if (isNative || !hasWebWakeLock) {
+      return () => {
+        void releaseLock();
+      };
+    }
 
     function handleVisibilityChange() {
-      if (document.visibilityState === 'visible' && wantAwakeRef.current) {
+      if (document.visibilityState === 'visible') {
         void acquireLock();
       }
     }
@@ -105,20 +65,7 @@ export function useKeepAwake(): UseKeepAwakeResult {
     document.addEventListener('visibilitychange', handleVisibilityChange);
     return () => {
       document.removeEventListener('visibilitychange', handleVisibilityChange);
-    };
-  }, [acquireLock, hasWebWakeLock, isNative]);
-
-  // Always release wake lock when leaving the song page
-  useEffect(() => {
-    return () => {
       void releaseLock();
     };
-  }, [releaseLock]);
-
-  return {
-    isAwake,
-    isSupported,
-    statusMessage,
-    toggleKeepAwake,
-  };
+  }, [acquireLock, hasWebWakeLock, isNative, releaseLock]);
 }

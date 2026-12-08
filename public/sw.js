@@ -1,4 +1,4 @@
-const CACHE_NAME = 'chordkey-v1';
+const CACHE_NAME = 'chordkey-v2';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();

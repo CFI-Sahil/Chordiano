@@ -4,6 +4,7 @@ import { useEffect } from 'react';
 import { BrowserRouter, Route, Routes, useLocation, useNavigate } from 'react-router-dom';
 import { SongListActionModal } from './components/SongListActionModal';
 import { SongListsProvider } from './context/SongListsContext';
+import { useKeepAwake } from './hooks/useKeepAwake';
 import { HomePage } from './pages/HomePage';
 import { ListPage } from './pages/ListPage';
 import { NotFoundPage } from './pages/NotFoundPage';
@@ -37,6 +38,7 @@ function BackButtonHandler() {
 }
 
 export function App() {
+  useKeepAwake();
   return (
     <SongListsProvider>
       <BrowserRouter>

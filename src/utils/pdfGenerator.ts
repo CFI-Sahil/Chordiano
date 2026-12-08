@@ -1,9 +1,13 @@
-import { Capacitor } from '@capacitor/core';
-import { Directory, Filesystem } from '@capacitor/filesystem';
-import { Share } from '@capacitor/share';
+import { Capacitor, registerPlugin } from '@capacitor/core';
 import { jsPDF } from 'jspdf';
 import type { ParsedSong } from '../types/song';
 import { transposeChord, transposeKey } from './transpose';
+
+interface SaveToDownloadsPlugin {
+  savePdf(options: { filename: string; base64: string }): Promise<{ uri: string }>;
+}
+
+const SaveToDownloads = registerPlugin<SaveToDownloadsPlugin>('SaveToDownloads');
 
 const DEVANAGARI_REGEX = /[\u0900-\u097F]/;
 const FONT_NAME = 'NotoSansDevanagari';
@@ -246,16 +250,7 @@ export async function downloadPdfBlob(
 ): Promise<string> {
   if (Capacitor.isNativePlatform()) {
     const base64 = await blobToBase64(blob);
-    const result = await Filesystem.writeFile({
-      path: filename,
-      data: base64,
-      directory: Directory.Cache,
-    });
-    await Share.share({
-      title: filename,
-      files: [result.uri],
-      dialogTitle: `Save ${filename}`,
-    });
+    const result = await SaveToDownloads.savePdf({ filename, base64 });
     return result.uri;
   }
 

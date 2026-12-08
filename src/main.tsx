@@ -15,4 +15,8 @@ if ('serviceWorker' in navigator && import.meta.env.PROD) {
       // Service worker registration failed silently
     });
   });
+} else if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.getRegistrations().then((regs) => {
+    regs.forEach((reg) => void reg.unregister());
+  });
 }

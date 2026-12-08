@@ -1,6 +1,6 @@
 {
-  "catalogueVersion": "d8ee15772312",
-  "generatedAt": "2026-12-05T07:34:28.007Z",
+  "catalogueVersion": "16495329cd65",
+  "generatedAt": "2026-12-08T10:03:11.453Z",
   "totalSongs": 337,
   "songs": [
     {
@@ -663,11 +663,11 @@
       ],
       "language": "Hindi",
       "category": "Praise",
-      "originalKey": "G",
+      "originalKey": "E",
       "filePath": "hindi/gao-hallelujah.cho",
       "url": "/songs/hindi/gao-hallelujah.cho",
       "version": 1,
-      "checksum": "f5c9b6eaec7fde02fcba7c7a932907fea7704e6c33099dd2e3b09e3f861eda9f"
+      "checksum": "24497a1df1d4e6ce16bdfe5bae0d5b223e63857f1b29af671c3829b3b75f09a0"
     },
     {
       "id": "gawahi",
@@ -2121,7 +2121,7 @@
       "filePath": "hindi/tera-pyar-hai-mahan.cho",
       "url": "/songs/hindi/tera-pyar-hai-mahan.cho",
       "version": 1,
-      "checksum": "20cee62bb6bfd72c40813a8ef5cce24677647ad2ba5a6110cc8b8d89c93779e8"
+      "checksum": "e4e259b9249564030402970a5c7697da49f649c4c24f600c39657205d25bea35"
     },
     {
       "id": "tere-bin",
@@ -2757,7 +2757,7 @@
       "filePath": "hindi/yeshu-hai-sachcha-gadariya.cho",
       "url": "/songs/hindi/yeshu-hai-sachcha-gadariya.cho",
       "version": 1,
-      "checksum": "c40a70ebada7e7b21b12d8d2bac75b0765ee2306600452b126122d27218937fa"
+      "checksum": "55e2b47fc75e0bdbbe7116c49a8b063dfd7162a019865a9e9ba124c9fa4fdfef"
     },
     {
       "id": "yeshu-ka-darbaar",

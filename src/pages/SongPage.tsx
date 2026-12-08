@@ -1,14 +1,14 @@
 import { Capacitor } from '@capacitor/core';
-import { useEffect, useRef, useState } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { ChordSheet } from '../components/ChordSheet';
 import { SongListButton } from '../components/SongListButton';
 import { TransposeControls } from '../components/TransposeControls';
-import { useKeepAwake } from '../hooks/useKeepAwake';
+import { useSongLists } from '../context/SongListsContext';
 import type { ParsedSong } from '../types/song';
 import { downloadPdfBlob, generateSongPdfBlob } from '../utils/pdfGenerator';
 import { sharePdfFile, shareSongLink } from '../utils/shareUtils';
-import { loadSongById } from '../utils/songLoader';
+import { getSongIndex, loadSongById } from '../utils/songLoader';
 import { transposeKey } from '../utils/transpose';
 import { NotFoundPage } from './NotFoundPage';
 
@@ -17,6 +17,27 @@ type ScriptMode = 'primary' | 'roman';
 export function SongPage() {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
+  const location = useLocation();
+  const { lists } = useSongLists();
+  const fromListId =
+    new URLSearchParams(location.search).get('list') ??
+    (location.state as { fromListId?: string } | null)?.fromListId;
+  const activeList = useMemo(
+    () => (fromListId ? lists.find((l) => l.id === fromListId) ?? null : null),
+    [fromListId, lists],
+  );
+  const listSongs = useMemo(() => {
+    if (!activeList) return [];
+    const indexMap = new Map(getSongIndex().map((s) => [s.id, s]));
+    return activeList.songIds.map((sid) => ({
+      id: sid,
+      title: indexMap.get(sid)?.title ?? sid,
+    }));
+  }, [activeList]);
+  const currentListIndex = useMemo(
+    () => (id ? listSongs.findIndex((s) => s.id === id) : -1),
+    [id, listSongs],
+  );
   const [song, setSong] = useState<ParsedSong | null>(null);
   const [loading, setLoading] = useState(true);
   const [notFound, setNotFound] = useState(false);
@@ -29,7 +50,6 @@ export function SongPage() {
   const [pdfBusy, setPdfBusy] = useState(false);
   const [actionToast, setActionToast] = useState<string | null>(null);
   const contentRef = useRef<HTMLElement | null>(null);
-  const { isAwake, statusMessage: wakeStatus, toggleKeepAwake } = useKeepAwake();
 
   function showActionToast(msg: string) {
     setActionToast(msg);
@@ -266,24 +286,8 @@ export function SongPage() {
           </div>
         </div>
 
-        {/* Utility Actions: Keep Awake, Download PDF, Share Link, Share PDF */}
+        {/* Utility Actions: Download PDF, Share Link (web), Share PDF */}
         <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
-          <button
-            type="button"
-            onClick={() => void toggleKeepAwake()}
-            aria-pressed={isAwake}
-            className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
-              isAwake
-                ? 'border-primary bg-primary text-on-primary'
-                : 'border-outline-variant bg-surface-container-lowest text-on-surface hover:bg-surface-container'
-            }`}
-          >
-            <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z" />
-            </svg>
-            <span>{isAwake ? 'Screen Awake: On' : 'Keep Awake'}</span>
-          </button>
-
           <button
             type="button"
             disabled={pdfBusy}
@@ -322,9 +326,95 @@ export function SongPage() {
           </button>
         </div>
 
-        {(wakeStatus || actionToast) && (
+        {activeList && listSongs.length > 0 && (
+          <div
+            aria-label={`Songs in ${activeList.name}`}
+            className="mt-1 flex items-center gap-1.5 rounded-xl border border-outline-variant/70 bg-surface-container-low/80 p-1"
+          >
+            <button
+              type="button"
+              disabled={currentListIndex <= 0}
+              onClick={() => {
+                const prev = listSongs[currentListIndex - 1];
+                if (prev) {
+                  navigate(`/song/${prev.id}`, {
+                    replace: true,
+                    state: { fromListId: activeList.id },
+                  });
+                }
+              }}
+              aria-label="Previous song in list"
+              className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-outline-variant/60 bg-surface-container-lowest text-on-surface transition-colors hover:bg-surface-container disabled:opacity-35"
+            >
+              <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M15 19l-7-7 7-7" />
+              </svg>
+            </button>
+            <div className="flex min-w-0 flex-1 items-center gap-1.5 overflow-x-auto px-0.5 py-0.5">
+              {listSongs.map((item, idx) => {
+                const isCurrent = item.id === id;
+                return (
+                  <button
+                    key={item.id}
+                    type="button"
+                    ref={(el) => {
+                      if (isCurrent && el) {
+                        el.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+                      }
+                    }}
+                    onClick={() => {
+                      if (!isCurrent) {
+                        navigate(`/song/${item.id}`, {
+                          replace: true,
+                          state: { fromListId: activeList.id },
+                        });
+                      }
+                    }}
+                    className={`inline-flex shrink-0 items-center gap-1.5 rounded-lg px-2.5 py-1 text-xs font-semibold transition-colors ${
+                      isCurrent
+                        ? 'bg-primary text-on-primary shadow-sm'
+                        : 'border border-outline-variant/60 bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container hover:text-on-surface'
+                    }`}
+                  >
+                    <span
+                      className={`inline-flex h-4 w-4 items-center justify-center rounded-full text-[10px] font-bold tabular-nums ${
+                        isCurrent
+                          ? 'bg-on-primary/20 text-on-primary'
+                          : 'bg-surface-container text-on-surface-variant'
+                      }`}
+                    >
+                      {idx + 1}
+                    </span>
+                    <span className="max-w-[140px] truncate">{item.title}</span>
+                  </button>
+                );
+              })}
+            </div>
+            <button
+              type="button"
+              disabled={currentListIndex === -1 || currentListIndex >= listSongs.length - 1}
+              onClick={() => {
+                const next = listSongs[currentListIndex + 1];
+                if (next) {
+                  navigate(`/song/${next.id}`, {
+                    replace: true,
+                    state: { fromListId: activeList.id },
+                  });
+                }
+              }}
+              aria-label="Next song in list"
+              className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-outline-variant/60 bg-surface-container-lowest text-on-surface transition-colors hover:bg-surface-container disabled:opacity-35"
+            >
+              <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        )}
+
+        {actionToast && (
           <p role="status" aria-live="polite" className="text-xs font-medium text-primary">
-            {actionToast ?? wakeStatus}
+            {actionToast}
           </p>
         )}
       </header>

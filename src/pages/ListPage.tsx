@@ -1,7 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { useSongLists } from '../context/SongListsContext';
-import { useKeepAwake } from '../hooks/useKeepAwake';
 import type { ParsedSong } from '../types/song';
 import { downloadPdfBlob, generateListPdfBlob } from '../utils/pdfGenerator';
 import { searchSongsByTitle } from '../utils/search';
@@ -36,7 +35,6 @@ export function ListPage() {
   const [searchQuery, setSearchQuery] = useState('');
   const [listPdfBusy, setListPdfBusy] = useState(false);
   const [listActionStatus, setListActionStatus] = useState<string | null>(null);
-  const { isAwake, statusMessage: wakeStatus, toggleKeepAwake } = useKeepAwake();
 
   function showListStatus(msg: string) {
     setListActionStatus(msg);
@@ -317,21 +315,6 @@ export function ListPage() {
           </button>
           <button
             type="button"
-            onClick={() => void toggleKeepAwake()}
-            aria-pressed={isAwake}
-            className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold transition-colors ${
-              isAwake
-                ? 'bg-primary text-on-primary'
-                : 'bg-surface-container text-on-surface hover:bg-surface-container-high'
-            }`}
-          >
-            <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M12 8a4 4 0 100 8 4 4 0 000-8z" />
-            </svg>
-            <span>{isAwake ? 'Screen Awake: On' : 'Keep Awake'}</span>
-          </button>
-          <button
-            type="button"
             disabled={listPdfBusy || list.songIds.length === 0}
             onClick={() => void handleDownloadListPdf()}
             className="rounded-full bg-surface-container px-3 py-1.5 text-xs font-semibold text-on-surface hover:bg-surface-container-high disabled:opacity-40"
@@ -364,9 +347,9 @@ export function ListPage() {
             Delete
           </button>
         </div>
-        {(listActionStatus || wakeStatus) && (
+        {listActionStatus && (
           <p role="status" aria-live="polite" className="text-xs font-medium text-primary">
-            {listActionStatus ?? wakeStatus}
+            {listActionStatus}
           </p>
         )}
       </header>
@@ -606,7 +589,11 @@ export function ListPage() {
                   </span>
 
                   {song ? (
-                    <Link to={`/song/${song.id}`} className="min-w-0 flex-1">
+                    <Link
+                      to={`/song/${song.id}?list=${encodeURIComponent(list.id)}`}
+                      state={{ fromListId: list.id }}
+                      className="min-w-0 flex-1"
+                    >
                       <p className="truncate text-base font-semibold text-on-surface hover:text-primary">
                         {song.title}
                       </p>

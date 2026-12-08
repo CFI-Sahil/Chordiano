@@ -2,34 +2,50 @@
 {devanagari_title: गाओ हालेलुयाह}
 {language: Hindi}
 {category: Praise}
-{key: G}
+{key: E}
 
-1) [G]यीशु ने हमें [C]छुड़ाया है
-[D]पापों के जाल [G]से
-[G]यीशु ने हमें [C]बचाया है
-[D]शैतान की चाल [G]से
+{comment: Verse 1}
+[E]यीशु ने हमें छु[A]ड़ाया है
+[B]पापों के जाल [E]से
+[E]यीशु ने हमें बचा[A]या है
+[B]शैतान की चाल [E]से
 
-[G]तो गाओ हाल्ले[D]लू[G]याह
-[C]तो गाओ हाल्ले[D]लू[G]याह
+{comment: Chorus}
+तो गाओ हाल्ले[A]लू[B]याह [E]
+तो गाओ हाल्ले[A]लू[B]याह [E]
 
-2) [G]हमने शांति [C]पायी है, [D]यीशु के नाम [G]से
-[G]हमने पायी [C]है क्षमा, [D]मुक्ति श्रापों [G]से
+{comment: Verse 2}
+[E]हमने शांति [A]पायी है, [B]यीशु के नाम [E]से
+[E]हमने पायी [A]है क्षमा, [B]मुक्ति श्रापों [E]से
 
-3) [G]अब हम ना [C]डरेंगे, [D]यीशु जो साथ [G]है
-[G]शैतान से हम [C]लड़ेंगे, [D]यीशु के नाम [G]से
+{comment: Verse 3}
+[E]अब हम ना [A]डरेंगे, [B]यीशु जो साथ [E]है
+[E]शैतान से हम [A]लड़ेंगे, [B]यीशु के नाम [E]से
+
+{comment: Bridge}
+[E]शालोम शांति और [A]सलाम, [B]लाए हैं आपके [E]नाम
+[E]शालोम शांति और [A]सलाम, [B]ये है यीशु का [E]पैगाम
 
 {start_of_roman}
-1) [G]Yeshu ne hame [C]chhudaya hai
-[D]Paapon key jaal [G]se
-[G]Yeshu ne hame [C]bachaya hai
-[D]Shaitan ki chal [G]se
+{comment: Verse 1}
+[E]Yeshu ne hame chhu[A]daya hai
+[B]Paapon key jaal [E]se
+[E]Yeshu ne hame bacha[A]ya hai
+[B]Shaitan ki chal [E]se
 
-[G]To gao Halle[D]lu[G]jah
-[C]To gao Halle[D]lu[G]jah
+{comment: Chorus}
+To gao Halle[A]lu[B]jah [E]
+To gao Halle[A]lu[B]jah [E]
 
-2) [G]Hum ne shanti [C]payi hai, [D]Yeshu ke naam [G]se
-[G]Hum ne payi [C]hai shama, [D]mukti shrapon [G]se
+{comment: Verse 2}
+[E]Hum ne shanti [A]payi hai, [B]Yeshu ke naam [E]se
+[E]Hum ne payi [A]hai shama, [B]mukti shrapon [E]se
 
-3) [G]Ab hum na [C]darenge, [D]Yeshu jo saat [G]hai
-[G]Shaitan se hum [C]ladenge, [D]Yeshu ke naam [G]se
+{comment: Verse 3}
+[E]Ab hum na [A]darenge, [B]Yeshu jo saat [E]hai
+[E]Shaitan se hum [A]ladenge, [B]Yeshu ke naam [E]se
+
+{comment: Bridge}
+[E]Shalom Shanti aur [A]Salaam, [B]laye hai apke [E]naam
+[E]Shalom Shanti aur [A]Salaam, [B]ye hai Yeshu ka [E]paigaam
 {end_of_roman}
