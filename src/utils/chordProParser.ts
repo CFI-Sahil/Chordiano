@@ -105,6 +105,31 @@ export function parseChordPro(rawContent: string, id = 'unknown'): ParsedSong {
           }
           break;
         }
+        case 'start_of_chorus':
+        case 'soc': {
+          const target = inRomanBlock ? romanLines : primaryLines;
+          target.push({ type: 'heading', headingText: directiveValue || 'Chorus' });
+          break;
+        }
+        case 'start_of_verse':
+        case 'sov': {
+          const target = inRomanBlock ? romanLines : primaryLines;
+          target.push({ type: 'heading', headingText: directiveValue || 'Verse' });
+          break;
+        }
+        case 'start_of_bridge':
+        case 'sob': {
+          const target = inRomanBlock ? romanLines : primaryLines;
+          target.push({ type: 'heading', headingText: directiveValue || 'Bridge' });
+          break;
+        }
+        case 'end_of_chorus':
+        case 'eoc':
+        case 'end_of_verse':
+        case 'eov':
+        case 'end_of_bridge':
+        case 'eob':
+          break;
         default:
           // Ignore unknown directives without crashing
           break;

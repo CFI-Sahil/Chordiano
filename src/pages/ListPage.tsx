@@ -1,3 +1,4 @@
+import { Capacitor } from '@capacitor/core';
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { useSongLists } from '../context/SongListsContext';
@@ -74,7 +75,11 @@ export function ListPage() {
       if (!songs) return;
       const { blob, filename } = await generateListPdfBlob(list.name, songs);
       await downloadPdfBlob(blob, filename);
-      showListStatus(`Saved ${filename}`);
+      showListStatus(
+        Capacitor.isNativePlatform()
+          ? `Saved ${filename} in your mobile Downloads folder`
+          : `Saved ${filename}`,
+      );
     } catch {
       showListStatus('Failed to generate combined PDF.');
     } finally {

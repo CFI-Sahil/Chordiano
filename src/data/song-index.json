@@ -248,6 +248,19 @@
     "filePath": "hindi/anand-ki-bharpuri.cho"
   },
   {
+    "id": "anand-manao-yeshu-aaya-hai",
+    "title": "आनंद मनाओ, यीशु आया है",
+    "romanTitle": "Anand Manao Yeshu Aaya Hai",
+    "normalizedTitles": [
+      "आनंद मनाओ, यीशु आया है",
+      "anand manao yeshu aaya hai"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/anand-manao-yeshu-aaya-hai.cho"
+  },
+  {
     "id": "apne-haathon-se",
     "title": "Apne Haathon Se",
     "romanTitle": "अपने हाथों से",
@@ -357,6 +370,17 @@
     "category": "Worship",
     "originalKey": "G",
     "filePath": "hindi/chala-main-tha.cho"
+  },
+  {
+    "id": "chamka-charni-me-tara",
+    "title": "Chamka Charni Mein Tara",
+    "normalizedTitles": [
+      "chamka charni mein tara"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/chamka-charni-me-tara.cho"
   },
   {
     "id": "changa-tu-changa-karta-hai",
@@ -574,6 +598,17 @@
     "filePath": "hindi/gin-gin-ke-stuti-karu.cho"
   },
   {
+    "id": "hai-di-aawaz",
+    "title": "Hai Di Aawaz",
+    "normalizedTitles": [
+      "hai di aawaz"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "D",
+    "filePath": "hindi/hai-di-aawaz.cho"
+  },
+  {
     "id": "hai-javeda",
     "title": "Hai Javeda",
     "normalizedTitles": [
@@ -722,6 +757,17 @@
     "filePath": "hindi/ibadat-karo.cho"
   },
   {
+    "id": "jab-saath-hai-masiha",
+    "title": "Jab Saath Hai Masiha",
+    "normalizedTitles": [
+      "jab saath hai masiha"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "Am",
+    "filePath": "hindi/jab-saath-hai-masiha.cho"
+  },
+  {
     "id": "jai-bolo",
     "title": "Jai Bolo",
     "normalizedTitles": [
@@ -783,6 +829,17 @@
     "filePath": "hindi/jaise-paani-prithvi-ko-ghere.cho"
   },
   {
+    "id": "janam-liyo-janam-liyo",
+    "title": "Janam Liyo, Janam Liyo",
+    "normalizedTitles": [
+      "janam liyo, janam liyo"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "G",
+    "filePath": "hindi/janam-liyo-janam-liyo.cho"
+  },
+  {
     "id": "jeetenge-hum",
     "title": "Jeetenge Hum",
     "normalizedTitles": [
@@ -792,6 +849,17 @@
     "category": "Praise",
     "originalKey": "F#m",
     "filePath": "hindi/jeetenge-hum.cho"
+  },
+  {
+    "id": "jeevan-mileya-mileya",
+    "title": "Jeevan Mileya Mileya",
+    "normalizedTitles": [
+      "jeevan mileya mileya"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "Em",
+    "filePath": "hindi/jeevan-mileya-mileya.cho"
   },
   {
     "id": "jeevan-se-bhi-uttam-teri-karuna",
@@ -805,6 +873,17 @@
     "category": "Worship",
     "originalKey": "C",
     "filePath": "hindi/jeevan-se-bhi-uttam-teri-karuna.cho"
+  },
+  {
+    "id": "jhoom-jhoom-jhoommare-jhooma",
+    "title": "Jhoom Jhoom Jhoommare Jhooma",
+    "normalizedTitles": [
+      "jhoom jhoom jhoommare jhooma"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "D",
+    "filePath": "hindi/jhoom-jhoom-jhoommare-jhooma.cho"
   },
   {
     "id": "jhoomo-nacho-khushi-se-aaj",
@@ -1611,10 +1690,8 @@
   {
     "id": "shor-duniya-mein",
     "title": "Shor Duniya Mein",
-    "romanTitle": "शोर दुनिया में",
     "normalizedTitles": [
-      "shor duniya mein",
-      "शोर दुनिया में"
+      "shor duniya mein"
     ],
     "language": "Hindi",
     "category": "Praise",
@@ -2372,6 +2449,17 @@
     "category": "Worship",
     "originalKey": "C",
     "filePath": "hindi/yeshu-tera-pyaar-kitna-mahaan.cho"
+  },
+  {
+    "id": "yeshu-tere-kareeb-aane-se",
+    "title": "YESHU Tere Kareeb Aane Se",
+    "normalizedTitles": [
+      "yeshu tere kareeb aane se"
+    ],
+    "language": "Hindi",
+    "category": "Praise",
+    "originalKey": "D",
+    "filePath": "hindi/yeshu-tere-kareeb-aane-se.cho"
   },
   {
     "id": "yeshu-tu-achha-hai",

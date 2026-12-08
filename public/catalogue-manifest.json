@@ -1,7 +1,7 @@
 {
-  "catalogueVersion": "16495329cd65",
-  "generatedAt": "2026-12-08T10:03:11.453Z",
-  "totalSongs": 337,
+  "catalogueVersion": "603ac594a9ea",
+  "generatedAt": "2026-12-08T11:10:52.280Z",
+  "totalSongs": 345,
   "songs": [
     {
       "id": "aa-prabhu-yeshu-aa",
@@ -312,6 +312,22 @@
       "checksum": "3c91248b5c823947692a04584507f6712ad2bf19e209787b81d5b7c564619794"
     },
     {
+      "id": "anand-manao-yeshu-aaya-hai",
+      "title": "आनंद मनाओ, यीशु आया है",
+      "romanTitle": "Anand Manao Yeshu Aaya Hai",
+      "normalizedTitles": [
+        "आनंद मनाओ, यीशु आया है",
+        "anand manao yeshu aaya hai"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/anand-manao-yeshu-aaya-hai.cho",
+      "url": "/songs/hindi/anand-manao-yeshu-aaya-hai.cho",
+      "version": 1,
+      "checksum": "a2bb3d1474f3c9446c8d01643b73ff5dcddf7839e8ae2debfc9666258940a07f"
+    },
+    {
       "id": "apne-haathon-se",
       "title": "Apne Haathon Se",
       "romanTitle": "अपने हाथों से",
@@ -448,6 +464,20 @@
       "url": "/songs/hindi/chala-main-tha.cho",
       "version": 1,
       "checksum": "9bedd2d4c268f20fa76144807d1985a6d069ed38f0695090578e410a5e85d8a0"
+    },
+    {
+      "id": "chamka-charni-me-tara",
+      "title": "Chamka Charni Mein Tara",
+      "normalizedTitles": [
+        "chamka charni mein tara"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/chamka-charni-me-tara.cho",
+      "url": "/songs/hindi/chamka-charni-me-tara.cho",
+      "version": 1,
+      "checksum": "2b71ed987de3e958c788ee673459bc1fe5903b9e4baf23a0b53824f08e4dc89e"
     },
     {
       "id": "changa-tu-changa-karta-hai",
@@ -716,6 +746,20 @@
       "checksum": "e1d8a83f287820c4ad1b689467e053f088f94cde56ef0d1b7ccd6f4dfeaccdba"
     },
     {
+      "id": "hai-di-aawaz",
+      "title": "Hai Di Aawaz",
+      "normalizedTitles": [
+        "hai di aawaz"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "D",
+      "filePath": "hindi/hai-di-aawaz.cho",
+      "url": "/songs/hindi/hai-di-aawaz.cho",
+      "version": 1,
+      "checksum": "53edef15088ae387ba24f8f4d3c9c558823516545bc59c5bc8299bbb21084d65"
+    },
+    {
       "id": "hai-javeda",
       "title": "Hai Javeda",
       "normalizedTitles": [
@@ -900,6 +944,20 @@
       "checksum": "f269ae7633ed54c5fd11ccc0d015046e9c5563b5e834c2e00f57bccf9ad28512"
     },
     {
+      "id": "jab-saath-hai-masiha",
+      "title": "Jab Saath Hai Masiha",
+      "normalizedTitles": [
+        "jab saath hai masiha"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "Am",
+      "filePath": "hindi/jab-saath-hai-masiha.cho",
+      "url": "/songs/hindi/jab-saath-hai-masiha.cho",
+      "version": 1,
+      "checksum": "fda620e3a5e3fe84090201b7ba313c63b2f0b6adfef421b661a5fd31bfb982cb"
+    },
+    {
       "id": "jai-bolo",
       "title": "Jai Bolo",
       "normalizedTitles": [
@@ -976,6 +1034,20 @@
       "checksum": "541f4ee0f0ae3e342847431372bb372c3bb39b320cde03ab749085192e59d661"
     },
     {
+      "id": "janam-liyo-janam-liyo",
+      "title": "Janam Liyo, Janam Liyo",
+      "normalizedTitles": [
+        "janam liyo, janam liyo"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "G",
+      "filePath": "hindi/janam-liyo-janam-liyo.cho",
+      "url": "/songs/hindi/janam-liyo-janam-liyo.cho",
+      "version": 1,
+      "checksum": "4aae87ccd902cef97dab6c375aeb90af7d11da83a707e30a86a8ccb036a36994"
+    },
+    {
       "id": "jeetenge-hum",
       "title": "Jeetenge Hum",
       "normalizedTitles": [
@@ -988,6 +1060,20 @@
       "url": "/songs/hindi/jeetenge-hum.cho",
       "version": 1,
       "checksum": "437e574b90d19b5674c1b5f8511d656c89ad1d8aabe28722dbca2611321fdc26"
+    },
+    {
+      "id": "jeevan-mileya-mileya",
+      "title": "Jeevan Mileya Mileya",
+      "normalizedTitles": [
+        "jeevan mileya mileya"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "Em",
+      "filePath": "hindi/jeevan-mileya-mileya.cho",
+      "url": "/songs/hindi/jeevan-mileya-mileya.cho",
+      "version": 1,
+      "checksum": "36c8261fb11c65df173dfd7bc21952cd95ee32ed8c74953d322e00677a09d7d5"
     },
     {
       "id": "jeevan-se-bhi-uttam-teri-karuna",
@@ -1004,6 +1090,20 @@
       "url": "/songs/hindi/jeevan-se-bhi-uttam-teri-karuna.cho",
       "version": 1,
       "checksum": "f1753f49e2a83efd4ffd2c48cff4072d3968320e7673a558445f975c37b7da83"
+    },
+    {
+      "id": "jhoom-jhoom-jhoommare-jhooma",
+      "title": "Jhoom Jhoom Jhoommare Jhooma",
+      "normalizedTitles": [
+        "jhoom jhoom jhoommare jhooma"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "D",
+      "filePath": "hindi/jhoom-jhoom-jhoommare-jhooma.cho",
+      "url": "/songs/hindi/jhoom-jhoom-jhoommare-jhooma.cho",
+      "version": 1,
+      "checksum": "89b82b7a7fdfec0cfd1c10000e6428819e75889c61d372a42f525c992218cb4c"
     },
     {
       "id": "jhoomo-nacho-khushi-se-aaj",
@@ -2002,10 +2102,8 @@
     {
       "id": "shor-duniya-mein",
       "title": "Shor Duniya Mein",
-      "romanTitle": "शोर दुनिया में",
       "normalizedTitles": [
-        "shor duniya mein",
-        "शोर दुनिया में"
+        "shor duniya mein"
       ],
       "language": "Hindi",
       "category": "Praise",
@@ -2013,7 +2111,7 @@
       "filePath": "hindi/shor-duniya-mein.cho",
       "url": "/songs/hindi/shor-duniya-mein.cho",
       "version": 1,
-      "checksum": "9c58834cf4ad246cc61b06741b8d1d269f9fedce096ca75b7486fa466ee80cd1"
+      "checksum": "54267950ed97bdc184faa8c6a3e14ebf9e27762b4ec67297e0ecfffa6ed8521c"
     },
     {
       "id": "shukriya",
@@ -2946,6 +3044,20 @@
       "url": "/songs/hindi/yeshu-tera-pyaar-kitna-mahaan.cho",
       "version": 1,
       "checksum": "2f8620c1f16a283aabe4ce51d81f2c83ba584110e294b6a3c13fa3152c8a09c6"
+    },
+    {
+      "id": "yeshu-tere-kareeb-aane-se",
+      "title": "YESHU Tere Kareeb Aane Se",
+      "normalizedTitles": [
+        "yeshu tere kareeb aane se"
+      ],
+      "language": "Hindi",
+      "category": "Praise",
+      "originalKey": "D",
+      "filePath": "hindi/yeshu-tere-kareeb-aane-se.cho",
+      "url": "/songs/hindi/yeshu-tere-kareeb-aane-se.cho",
+      "version": 1,
+      "checksum": "49099ce93558c8ddd6817c45da83569452c01cf56209ed53aad2cddfbac6d276"
     },
     {
       "id": "yeshu-tu-achha-hai",

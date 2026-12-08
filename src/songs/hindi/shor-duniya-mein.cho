@@ -1,39 +1,46 @@
 {title: Shor Duniya Mein}
-{devanagari_title: शोर दुनिया में}
 {language: Hindi}
 {category: Praise}
 {key: Em}
 
-{comment: Chorus}
-[Em]शोर दुनिया में, शोर दुनिया में यह [C]हो [D]गया [Em]
-[Em]आज पैदा, म[D]सीह हो[Em]गया ([C] [D] [Em])
+{start_of_chorus: Chorus}
+[Em]Shor Duniya Mein....(X2)
+[Em]Shor Duniya Mein Yeh [C]Hogaya..aa [D] [Em]
+[Em]Shor Duniya Mein Yeh [C]Hogaya..aa [D] [Em]
 
-{comment: Verse 1}
-[Em]गड़रियों रात में भे[C]ड़ों को चरा[Em]ते थे (4)
-[Em]दूत सन्देश उन्हें [C]दे ग[D]या [Em] (2)
+[Em]Aaj Paida [D]Masih [Em]Hogaya
+[Em]Aaj Paida [D]Masih [Em]Hogaya
+{end_of_chorus}
 
-{comment: Verse 2}
-[Em]स्वर्गदूत झूम झूम [C]करके ये गाते [Em]थे
-सारा [Em]दुनिया का नूर [C]आ [D]ग[Em]या
+{start_of_verse: Verse 1}
+[Em]Ghadariyon Raath Mein [C]Bhedon Ko [Em]Charathe The .....(X4)
+{end_of_verse}
 
-{comment: Verse 3}
-[Em]मजूसी सोना मर्रह और [C]लोबान लेके आये [Em]थे
-माता [Em]मरयिम का लाल [C]आ [D]ग[Em]या
+{start_of_chorus: Chorus}
+[Em]Dhuth Sandesh Unhe [C]Degaya..aa [D] [Em]
+[Em]Dhuth Sandesh Unhe [C]Degaya..aa [D] [Em]
+[Em]Aaj Paida [D]Masih [Em]Hogaya
+[Em]Aaj Paida [D]Masih [Em]Hogaya
+{end_of_chorus}
 
-{start_of_roman}
-{comment: Chorus}
-[Em]Shor duniya mein, shor duniya mein yeh [C]ho [D]gaya [Em]
-[Em]Aaj paida, Ma[D]sih ho[Em]gaya ([C] [D] [Em])
+{start_of_verse: Verse 2}
+[Em]Swarg Jhum Jhum [C]Karke Yeh [Em]Gatha Tha...(X4)
+{end_of_verse}
 
-{comment: Verse 1}
-[Em]Gadariyon raat mein bhe[C]don ko chara[Em]te the (4)
-[Em]Doot sandesh unhein [C]de ga[D]ya [Em] (2)
+{start_of_chorus: Chorus}
+[Em]Sara Duniya Ka Nur [C]Aagaya..aa [D] [Em]
+[Em]Sara Duniya Ka Nur [C]Aagaya..aa [D] [Em]
+[Em]Aaj Paida [D]Masih [Em]Hogaya
+[Em]Aaj Paida [D]Masih [Em]Hogaya
+{end_of_chorus}
 
-{comment: Verse 2}
-[Em]Swargdoot jhoom jhoom [C]karke ye gaate [Em]the
-Saara [Em]duniya ka noor [C]aa [D]ga[Em]ya
+{start_of_verse: Verse 4}
+[Em]Majhusi Sona Murr [C]Loban Leke [Em]Aye The......(X4)
+{end_of_verse}
 
-{comment: Verse 3}
-[Em]Majusi sona marrah aur [C]loban leke aaye [Em]the
-Mata [Em]Maryam ka laal [C]aa [D]ga[Em]ya
-{end_of_roman}
+{start_of_chorus: Chorus}
+[Em]Dekho Mariyam Ka Lal [C]Aagaya..aa [D] [Em]
+[Em]Dekho Mariyam Ka Lal [C]Aagaya..aa [D] [Em]
+[Em]Aaj Paida [D]Masih [Em]Hogaya
+[Em]Aaj Paida [D]Masih [Em]Hogaya
+{end_of_chorus}

@@ -64,7 +64,11 @@ export function SongPage() {
     try {
       const { blob, filename } = await generateSongPdfBlob(song, transposeOffset);
       await downloadPdfBlob(blob, filename);
-      showActionToast(`Saved ${filename}`);
+      showActionToast(
+        Capacitor.isNativePlatform()
+          ? `Saved ${filename} in your mobile Downloads folder`
+          : `Saved ${filename}`,
+      );
     } catch {
       showActionToast('Failed to generate PDF.');
     } finally {
