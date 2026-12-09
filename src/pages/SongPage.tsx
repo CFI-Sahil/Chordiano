@@ -311,16 +311,6 @@ export function SongPage() {
                 </button>
               </>
             )}
-            <button
-              type="button"
-              onClick={exitFullScreen}
-              aria-label="Exit full screen"
-              className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary text-on-primary shadow-xs transition-colors hover:bg-primary/90"
-            >
-              <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 9V4.5M9 9H4.5M9 9L3.75 3.75M9 15v4.5M9 15H4.5M9 15l-5.25 5.25M15 9h4.5M15 9V4.5M15 9l5.25-5.25M15 15h4.5M15 15v4.5m0-4.5l5.25 5.25" />
-              </svg>
-            </button>
           </div>
         </header>
       ) : (
@@ -580,8 +570,20 @@ export function SongPage() {
         )}
 
         <div key={scriptMode} className="animate-[fadeSlideIn_220ms_ease-out]">
-          {!isFullScreen && (
-            <div className="mb-2 flex justify-end">
+          <div className="mb-2 flex justify-end">
+            {isFullScreen ? (
+              <button
+                type="button"
+                onClick={exitFullScreen}
+                aria-label="Exit screen"
+                className="inline-flex items-center gap-1.5 rounded-full bg-primary px-3 py-1.5 text-xs font-semibold text-on-primary shadow-xs transition-colors hover:bg-primary/90"
+              >
+                <svg className="h-3.5 w-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 9V4.5M9 9H4.5M9 9L3.75 3.75M9 15v4.5M9 15H4.5M9 15l-5.25 5.25M15 9h4.5M15 9V4.5M15 9l5.25-5.25M15 15h4.5M15 15v4.5m0-4.5l5.25 5.25" />
+                </svg>
+                <span>Exit Screen</span>
+              </button>
+            ) : (
               <button
                 type="button"
                 onClick={enterFullScreen}
@@ -593,8 +595,8 @@ export function SongPage() {
                 </svg>
                 <span>Full Screen</span>
               </button>
-            </div>
-          )}
+            )}
+          </div>
           <ChordSheet
             lines={activeLines}
             transposeOffset={effectiveOffset}
