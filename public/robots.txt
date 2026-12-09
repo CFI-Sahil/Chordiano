@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /list/
+Disallow: /*?*
+
+Sitemap: https://chordiano.vercel.app/sitemap.xml

@@ -51,6 +51,28 @@ export function SongPage() {
   const [pdfBusy, setPdfBusy] = useState(false);
   const [isFullScreen, setIsFullScreen] = useState(false);
   const [actionToast, setActionToast] = useState<string | null>(null);
+
+  function enterFullScreen() {
+    window.history.pushState({ ...(window.history.state ?? {}), fullScreen: true }, '');
+    setIsFullScreen(true);
+  }
+
+  function exitFullScreen() {
+    if (window.history.state?.fullScreen) {
+      window.history.back();
+    } else {
+      setIsFullScreen(false);
+    }
+  }
+
+  useEffect(() => {
+    if (!isFullScreen) return;
+    const onPopState = () => {
+      setIsFullScreen(false);
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, [isFullScreen]);
   const contentRef = useRef<HTMLElement | null>(null);
 
   function showActionToast(msg: string) {
@@ -291,7 +313,7 @@ export function SongPage() {
             )}
             <button
               type="button"
-              onClick={() => setIsFullScreen(false)}
+              onClick={exitFullScreen}
               aria-label="Exit full screen"
               className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface transition-colors hover:bg-surface-container"
             >
@@ -561,7 +583,7 @@ export function SongPage() {
           {!isFullScreen && (
             <button
               type="button"
-              onClick={() => setIsFullScreen(true)}
+              onClick={enterFullScreen}
               aria-label="Full screen"
               title="Full screen"
               className="absolute top-3 right-3 z-10 inline-flex h-8 w-8 items-center justify-center rounded-full border border-outline-variant bg-surface-container-lowest/90 text-on-surface shadow-xs transition-colors hover:bg-surface-container"

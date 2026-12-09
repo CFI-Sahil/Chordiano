@@ -1,5 +1,5 @@
 import { Capacitor, registerPlugin } from '@capacitor/core';
-import { jsPDF } from 'jspdf';
+import type { jsPDF } from 'jspdf';
 import type { ParsedSong } from '../types/song';
 import { transposeChord, transposeKey } from './transpose';
 
@@ -191,6 +191,7 @@ async function createDocWithFonts(): Promise<{
   doc: jsPDF;
   hasDevanagariFont: boolean;
 }> {
+  const { jsPDF } = await import('jspdf');
   const doc = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
   const fontBase64 = await loadDevanagariFontBase64();
   let hasDevanagariFont = false;
