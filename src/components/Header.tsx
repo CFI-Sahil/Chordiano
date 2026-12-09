@@ -50,8 +50,12 @@ export function Header() {
               try {
                 const res = await fetch('https://api.github.com/repos/CFI-Sahil/Chordkey/releases/latest');
                 if (res.ok) {
-                  const data = (await res.json()) as { assets?: Array<{ name?: string; browser_download_url?: string }> };
-                  const apk = data.assets?.find((a) => a.name?.endsWith('.apk'));
+                  const data = (await res.json()) as {
+                    assets?: Array<{ name?: string; browser_download_url?: string; updated_at?: string }>;
+                  };
+                  const apks = (data.assets ?? []).filter((a) => a.name?.endsWith('.apk'));
+                  apks.sort((a, b) => (b.updated_at ?? '').localeCompare(a.updated_at ?? ''));
+                  const apk = apks[0];
                   if (apk?.browser_download_url) {
                     window.location.href = apk.browser_download_url;
                     return;
