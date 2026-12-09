@@ -45,8 +45,23 @@ export function Header() {
         {!Capacitor.isNativePlatform() && (
           <a
             href="https://github.com/CFI-Sahil/Chordkey/releases/latest"
-            target="_blank"
-            rel="noopener noreferrer"
+            onClick={async (e) => {
+              e.preventDefault();
+              try {
+                const res = await fetch('https://api.github.com/repos/CFI-Sahil/Chordkey/releases/latest');
+                if (res.ok) {
+                  const data = (await res.json()) as { assets?: Array<{ name?: string; browser_download_url?: string }> };
+                  const apk = data.assets?.find((a) => a.name?.endsWith('.apk'));
+                  if (apk?.browser_download_url) {
+                    window.location.href = apk.browser_download_url;
+                    return;
+                  }
+                }
+              } catch {
+                // Fallback to releases page
+              }
+              window.open('https://github.com/CFI-Sahil/Chordkey/releases/latest', '_blank', 'noopener,noreferrer');
+            }}
             className="inline-flex items-center gap-1.5 rounded-sm bg-primary px-2 py-2.5 text-xs font-semibold text-on-primary shadow-sm transition-all duration-200 hover:bg-primary-container active:scale-95"
           >
             <svg
