@@ -10,12 +10,12 @@ export function Header() {
       >
         <img
           src="/logo.png"
-          alt="Chordkey logo"
+          alt="Chordiano logo"
           className="h-13 w-13 shrink-0 object-contain"
         />
         <div className="flex flex-col">
           <span className="font-headline text-[21px] font-semibold leading-none tracking-normal text-on-surface">
-            Chordkey
+            Chordiano
           </span>
           <span className="mt-0.5 text-[11px] font-medium text-on-surface-variant">
             Worship Chords
@@ -44,7 +44,7 @@ export function Header() {
 
         {!Capacitor.isNativePlatform() && (
           <a
-            href="https://github.com/CFI-Sahil/Chordkey/releases/latest/download/Chordkey.apk"
+            href="https://github.com/CFI-Sahil/Chordkey/releases/latest"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 rounded-sm bg-primary px-2 py-2.5 text-xs font-semibold text-on-primary shadow-sm transition-all duration-200 hover:bg-primary-container active:scale-95"

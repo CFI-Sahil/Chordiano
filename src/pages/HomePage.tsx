@@ -59,7 +59,7 @@ export function HomePage() {
       <section className="flex flex-col gap-3">
         <div className="flex flex-col gap-1">
           <h1 className="font-headline text-[26px] font-semibold leading-8 tracking-tight text-on-surface md:text-[34px] md:leading-10">
-            Worship songs &amp; chords
+            Your worship chord library
           </h1>
           <p className="text-sm text-on-surface-variant">
             Built for live worship — transpose keys, set your capo, and play hands-free.

@@ -43,17 +43,17 @@ jobs:
           cd android
           chmod +x gradlew
           ./gradlew assembleDebug --max-workers=2
-          cp app/build/outputs/apk/debug/app-debug.apk ../Chordkey.apk
+          cp app/build/outputs/apk/debug/app-debug.apk "../chordiano(v${{ github.run_number }}).apk"
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: Chordkey-apk
-          path: Chordkey.apk
+          name: Chordiano-apk
+          path: chordiano(v${{ github.run_number }}).apk
 
       - name: Publish Latest Release APK
         uses: softprops/action-gh-release@v2
         with:
           tag_name: latest
-          name: Chordkey Android APK (Latest)
-          files: Chordkey.apk
+          name: Chordiano Android APK (Latest)
+          files: chordiano(v${{ github.run_number }}).apk

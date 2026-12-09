@@ -39,7 +39,7 @@ export function sanitizePdfFilename(name: string): string {
     .trim()
     .replace(/[<>:"/\\|?*\x00-\x1F]/g, '')
     .replace(/\s+/g, '-');
-  return `${cleaned || 'Chordkey-Song'}.pdf`;
+  return `${cleaned || 'Chordiano-Song'}.pdf`;
 }
 
 function setFontForText(

@@ -9,6 +9,7 @@ import type { ParsedSong } from '../types/song';
 import { downloadPdfBlob, generateSongPdfBlob } from '../utils/pdfGenerator';
 import { sharePdfFile, shareSongLink } from '../utils/shareUtils';
 import { getSongIndex, loadSongById } from '../utils/songLoader';
+import { getListSongTranspose, setListSongTranspose } from '../utils/listTranspose';
 import { transposeKey } from '../utils/transpose';
 import { NotFoundPage } from './NotFoundPage';
 
@@ -48,6 +49,7 @@ export function SongPage() {
   const [isScrolling, setIsScrolling] = useState(false);
   const [scrollSpeed, setScrollSpeed] = useState(0.2);
   const [pdfBusy, setPdfBusy] = useState(false);
+  const [isFullScreen, setIsFullScreen] = useState(false);
   const [actionToast, setActionToast] = useState<string | null>(null);
   const contentRef = useRef<HTMLElement | null>(null);
 
@@ -55,7 +57,7 @@ export function SongPage() {
     setActionToast(msg);
     window.setTimeout(() => {
       setActionToast((prev) => (prev === msg ? null : prev));
-    }, 2600);
+    }, 6000);
   }
 
   async function handleDownloadPdf() {
@@ -110,7 +112,7 @@ export function SongPage() {
     let active = true;
     setLoading(true);
     setNotFound(false);
-    setTransposeOffset(0);
+    setTransposeOffset(activeList && id ? getListSongTranspose(activeList.id, id) : 0);
     setCapoFret(0);
     setScriptMode('roman');
     setIsScrolling(false);
@@ -208,6 +210,12 @@ export function SongPage() {
     };
   }, [isScrolling, scrollSpeed]);
 
+  useEffect(() => {
+    if (activeList && song?.id) {
+      setListSongTranspose(activeList.id, song.id, transposeOffset);
+    }
+  }, [activeList, song?.id, transposeOffset]);
+
   if (loading) {
     return (
       <main className="mx-auto max-w-3xl px-4 py-8">
@@ -233,6 +241,67 @@ export function SongPage() {
   return (
     <div className="mx-auto flex min-h-screen w-full max-w-3xl flex-col">
       {/* Sticky Contextual Header */}
+      {isFullScreen ? (
+        <header className="sticky top-0 z-20 flex items-center justify-between gap-3 border-b border-outline-variant bg-surface px-4 py-2.5">
+          <h1 className="min-w-0 truncate font-headline text-[20px] font-semibold leading-7 text-on-surface sm:text-[22px]">
+            {song.title}
+          </h1>
+          <div className="flex shrink-0 items-center gap-1.5">
+            {activeList && listSongs.length > 0 && (
+              <>
+                <button
+                  type="button"
+                  disabled={currentListIndex <= 0}
+                  onClick={() => {
+                    const prev = listSongs[currentListIndex - 1];
+                    if (prev) {
+                      navigate(`/song/${prev.id}`, {
+                        replace: true,
+                        state: { fromListId: activeList.id },
+                      });
+                    }
+                  }}
+                  aria-label="Previous song in list"
+                  className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface transition-colors hover:bg-surface-container disabled:opacity-35"
+                >
+                  <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M15 19l-7-7 7-7" />
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  disabled={currentListIndex === -1 || currentListIndex >= listSongs.length - 1}
+                  onClick={() => {
+                    const next = listSongs[currentListIndex + 1];
+                    if (next) {
+                      navigate(`/song/${next.id}`, {
+                        replace: true,
+                        state: { fromListId: activeList.id },
+                      });
+                    }
+                  }}
+                  aria-label="Next song in list"
+                  className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface transition-colors hover:bg-surface-container disabled:opacity-35"
+                >
+                  <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M9 5l7 7-7 7" />
+                  </svg>
+                </button>
+              </>
+            )}
+            <button
+              type="button"
+              onClick={() => setIsFullScreen(false)}
+              aria-label="Exit full screen"
+              className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface transition-colors hover:bg-surface-container"
+            >
+              <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 9V4.5M9 9H4.5M9 9L3.75 3.75M9 15v4.5M9 15H4.5M9 15l-5.25 5.25M15 9h4.5M15 9V4.5M15 9l5.25-5.25M15 15h4.5M15 15v4.5m0-4.5l5.25 5.25" />
+              </svg>
+            </button>
+          </div>
+        </header>
+      ) : (
       <header className="sticky top-0 z-20 flex flex-col gap-2 border-b border-outline-variant bg-surface px-4 py-2.5">
         <div className="flex items-center justify-between gap-2">
           <div className="flex min-w-0 items-center gap-2.5">
@@ -422,10 +491,12 @@ export function SongPage() {
           </p>
         )}
       </header>
+      )}
 
       {/* Main Chord Sheet Content */}
-      <main ref={contentRef} className="flex flex-1 flex-col gap-4 px-4 pt-4 pb-36">
+      <main ref={contentRef} className={`flex flex-1 flex-col gap-4 px-4 pt-4 ${isFullScreen ? 'pb-8' : 'pb-36'}`}>
         {/* Metadata Strip */}
+        {!isFullScreen && (
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1 rounded-xl border border-outline-variant bg-surface-container-low px-4 py-2 text-xs text-on-surface-variant tabular-nums">
           <span>
             Original Key: <strong className="font-semibold text-on-surface">{song.originalKey}</strong>
@@ -445,9 +516,10 @@ export function SongPage() {
             </strong>
           </span>
         </div>
+        )}
 
         {/* Script Selector (when Devanagari + Romanized both exist) */}
-        {hasRomanTrack && (
+        {!isFullScreen && hasRomanTrack && (
           <div
             className="flex items-center justify-between gap-3 rounded-xl border border-outline-variant bg-surface-container-lowest px-3.5 py-2"
             role="group"
@@ -485,7 +557,20 @@ export function SongPage() {
           </div>
         )}
 
-        <div key={scriptMode} className="animate-[fadeSlideIn_220ms_ease-out]">
+        <div key={scriptMode} className="relative animate-[fadeSlideIn_220ms_ease-out]">
+          {!isFullScreen && (
+            <button
+              type="button"
+              onClick={() => setIsFullScreen(true)}
+              aria-label="Full screen"
+              title="Full screen"
+              className="absolute top-3 right-3 z-10 inline-flex h-8 w-8 items-center justify-center rounded-full border border-outline-variant bg-surface-container-lowest/90 text-on-surface shadow-xs transition-colors hover:bg-surface-container"
+            >
+              <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3.75 3.75v4.5m0-4.5h4.5m-4.5 0L9 9M3.75 20.25v-4.5m0 4.5h4.5m-4.5 0L9 15M20.25 3.75h-4.5m4.5 0v4.5m0-4.5L15 9m5.25 11.25h-4.5m4.5 0v-4.5m0 4.5L15 15" />
+              </svg>
+            </button>
+          )}
           <ChordSheet
             lines={activeLines}
             transposeOffset={effectiveOffset}
@@ -494,6 +579,7 @@ export function SongPage() {
         </div>
       </main>
 
+      {!isFullScreen && (
       <TransposeControls
         offset={transposeOffset}
         capoFret={capoFret}
@@ -515,6 +601,7 @@ export function SongPage() {
           setScrollSpeed((prev) => Math.min(2.0, Math.round((prev + 0.2) * 10) / 10))
         }
       />
+      )}
     </div>
   );
 }

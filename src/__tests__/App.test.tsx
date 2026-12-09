@@ -35,7 +35,7 @@ describe('Chordkey App UI & Integration', () => {
   it('renders homepage with Songbook, song count, and search suggestions', async () => {
     renderWithRoute('/');
 
-    expect(screen.getByText('Worship songs & chords')).toBeInTheDocument();
+    expect(screen.getByText('Your worship chord library')).toBeInTheDocument();
     expect(screen.getByText(`${songIndex.length} songs`)).toBeInTheDocument();
     expect(screen.getByText('Songbook')).toBeInTheDocument();
 

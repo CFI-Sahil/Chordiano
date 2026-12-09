@@ -6,7 +6,7 @@ export function NotFoundPage() {
       <div className="rounded-xl border border-outline-variant bg-surface-container-lowest p-8">
         <h1 className="font-headline text-2xl font-bold text-on-surface">Song Not Found</h1>
         <p className="mt-2 text-sm text-on-surface-variant">
-          The requested song could not be found in the Chordkey library.
+          The requested song could not be found in the Chordiano library.
         </p>
         <Link
           to="/"

@@ -7,6 +7,8 @@ import { downloadPdfBlob, generateListPdfBlob } from '../utils/pdfGenerator';
 import { searchSongsByTitle } from '../utils/search';
 import { sharePdfFile } from '../utils/shareUtils';
 import { getSongIndex, loadSongById } from '../utils/songLoader';
+import { getListSongTranspose } from '../utils/listTranspose';
+import { transposeKey } from '../utils/transpose';
 
 export function ListPage() {
   const { id } = useParams<{ id: string }>();
@@ -362,7 +364,7 @@ export function ListPage() {
       {confirmDelete && (
         <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-secondary/30 bg-surface-container-low px-4 py-3 text-xs">
           <span className="font-medium text-on-surface">
-            Delete &ldquo;{list.name}&rdquo;? Original songs in Chordkey will not be affected.
+            Delete &ldquo;{list.name}&rdquo;? Original songs in Chordiano will not be affected.
           </span>
           <div className="flex gap-2">
             <button
@@ -604,6 +606,17 @@ export function ListPage() {
                       </p>
                       <p className="text-[11px] text-on-surface-variant">
                         {song.language} · Key {song.originalKey}
+                        {(() => {
+                          const offset = getListSongTranspose(list.id, song.id);
+                          if (offset === 0) return null;
+                          const nextKey = transposeKey(song.originalKey, offset);
+                          const signed = offset > 0 ? `+${offset}` : `${offset}`;
+                          return (
+                            <span className="ml-1.5 font-semibold text-primary">
+                              ({song.originalKey}→{nextKey}) {signed} transpose
+                            </span>
+                          );
+                        })()}
                       </p>
                     </Link>
                   ) : (

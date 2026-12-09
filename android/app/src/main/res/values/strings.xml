@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Chordkey</string>
-    <string name="title_activity_main">Chordkey</string>
+    <string name="app_name">Chordiano</string>
+    <string name="title_activity_main">Chordiano</string>
     <string name="package_name">com.chordkey.app</string>
     <string name="custom_url_scheme">com.chordkey.app</string>
 </resources>
