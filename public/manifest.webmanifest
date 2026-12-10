@@ -7,29 +7,23 @@
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "theme_color": "#00652C",
-  "background_color": "#00652C",
+  "theme_color": "#045625",
+  "background_color": "#045625",
   "icons": [
     {
-      "src": "/icon-192.png",
+      "src": "/icon-gold-192.png",
       "type": "image/png",
       "sizes": "192x192",
       "purpose": "any"
     },
     {
-      "src": "/icon-192.png",
-      "type": "image/png",
-      "sizes": "192x192",
-      "purpose": "maskable"
-    },
-    {
-      "src": "/icon-512.png",
+      "src": "/pick-logo.png",
       "type": "image/png",
       "sizes": "512x512",
       "purpose": "any"
     },
     {
-      "src": "/icon-512.png",
+      "src": "/icon-gold-512.png",
       "type": "image/png",
       "sizes": "512x512",
       "purpose": "maskable"

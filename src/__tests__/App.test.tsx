@@ -21,7 +21,7 @@ function renderWithRoute(initialEntry: string) {
   );
 }
 
-describe('Chordkey App UI & Integration', () => {
+describe('Chordiano App UI & Integration', () => {
   it('loads all verified songs via loadSongById', async () => {
     expect(songIndex.length).toBeGreaterThan(0);
     for (const entry of songIndex) {

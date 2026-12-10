@@ -9,7 +9,7 @@ export function Header() {
         className="flex min-h-[44px] items-center gap-2.5 text-on-surface focus:outline-none"
       >
         <img
-          src="/logo.png"
+          src="/pick-logo.png"
           alt="Chordiano logo"
           className="h-13 w-13 shrink-0 object-contain"
         />
