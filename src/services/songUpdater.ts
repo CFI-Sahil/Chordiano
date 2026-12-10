@@ -49,6 +49,8 @@ export interface UpdateCheckResult {
   updatesAvailable: number;
   manifest?: CatalogueManifest;
   songsToUpdate: ManifestSongEntry[];
+  newSongs?: ManifestSongEntry[];
+  updatedSongs?: ManifestSongEntry[];
   errorMessage?: string;
 }
 
@@ -83,11 +85,23 @@ export async function checkForUpdates(): Promise<UpdateCheckResult> {
       return !bundledIds.has(song.id);
     });
 
+    const newSongs: ManifestSongEntry[] = [];
+    const updatedSongs: ManifestSongEntry[] = [];
+    for (const song of songsToUpdate) {
+      if (localChecksums[song.id] || bundledIds.has(song.id)) {
+        updatedSongs.push(song);
+      } else {
+        newSongs.push(song);
+      }
+    }
+
     return {
       status: 'ok',
       updatesAvailable: songsToUpdate.length,
       manifest,
       songsToUpdate,
+      newSongs,
+      updatedSongs,
     };
   } catch (err) {
     return {

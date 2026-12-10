@@ -102,24 +102,48 @@ export function UpdateBanner({ onCatalogueUpdated }: UpdateBannerProps) {
         </button>
       </div>
 
-      {checkResult?.status === 'ok' && checkResult.updatesAvailable > 0 && (
-        <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-surface-container-lowest px-3 py-2">
-          <span className="font-medium text-on-surface">
-            {checkResult.updatesAvailable}{' '}
-            {checkResult.updatesAvailable === 1 ? 'song' : 'songs'} available to download
-          </span>
-          <button
-            type="button"
-            onClick={handleDownloadUpdates}
-            disabled={downloading}
-            className="rounded-full bg-primary px-3 py-1 font-semibold text-on-primary shadow-sm transition-all duration-200 hover:bg-primary-container active:scale-95 disabled:opacity-50"
-          >
-            {downloading && progress
-              ? `Downloading ${progress.completed}/${progress.total}...`
-              : 'Download Updates'}
-          </button>
-        </div>
-      )}
+      {checkResult?.status === 'ok' && checkResult.updatesAvailable > 0 && (() => {
+        const updated = checkResult.updatedSongs ?? [];
+        const added = checkResult.newSongs ?? [];
+        const actionLabel =
+          updated.length > 0 && added.length > 0
+            ? 'Download & Update'
+            : updated.length > 0
+              ? 'Update'
+              : 'Download';
+        return (
+          <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-surface-container-lowest px-3 py-2">
+            <div className="flex flex-col gap-0.5 text-on-surface">
+              {updated.length > 0 && (
+                <span className="font-medium">
+                  Updated: {updated.map((s) => s.title).join(', ')}
+                </span>
+              )}
+              {added.length > 0 && (
+                <span className="font-medium">
+                  New: {added.map((s) => s.title).join(', ')}
+                </span>
+              )}
+              {updated.length === 0 && added.length === 0 && (
+                <span className="font-medium">
+                  {checkResult.updatesAvailable}{' '}
+                  {checkResult.updatesAvailable === 1 ? 'song' : 'songs'} available to download
+                </span>
+              )}
+            </div>
+            <button
+              type="button"
+              onClick={handleDownloadUpdates}
+              disabled={downloading}
+              className="rounded-full bg-primary px-3 py-1 font-semibold text-on-primary shadow-sm transition-all duration-200 hover:bg-primary-container active:scale-95 disabled:opacity-50"
+            >
+              {downloading && progress
+                ? `Downloading ${progress.completed}/${progress.total}...`
+                : actionLabel}
+            </button>
+          </div>
+        );
+      })()}
 
       {statusMessage && (
         <p className="text-[11px] font-medium text-on-surface-variant">{statusMessage}</p>
