@@ -7,7 +7,7 @@
   </url>
   <url>
     <loc>https://chordiano.vercel.app/song/aa-prabhu-yeshu-aa</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -19,12 +19,6 @@
   </url>
   <url>
     <loc>https://chordiano.vercel.app/song/aaj-ka-din-yahovah-ne-banaya</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://chordiano.vercel.app/song/aaj-ka-ye-din</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -49,12 +43,6 @@
   </url>
   <url>
     <loc>https://chordiano.vercel.app/song/aaradhana-ke-yogya-hai</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://chordiano.vercel.app/song/aaradhana-mein-hai-chhutkara</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -439,7 +427,7 @@
   </url>
   <url>
     <loc>https://chordiano.vercel.app/song/jhoomo-nacho-khushi-se-aaj</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -720,6 +708,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://chordiano.vercel.app/song/prarthna-kare-aradhana-kare</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://chordiano.vercel.app/song/prarthna-kare-aradhna-kare</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
@@ -740,6 +734,12 @@
   <url>
     <loc>https://chordiano.vercel.app/song/rajaon-ka-raja-yeshu-raja</loc>
     <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chordiano.vercel.app/song/rajaon-ke-raja-ho-tum</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -870,8 +870,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://chordiano.vercel.app/song/tere-bin</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://chordiano.vercel.app/song/tere-bin-main-kuch-bhi-nahi</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

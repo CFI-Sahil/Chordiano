@@ -1,6 +1,6 @@
 {
-  "catalogueVersion": "69023968eb68",
-  "generatedAt": "2026-12-10T09:06:56.934Z",
+  "catalogueVersion": "935371d84035",
+  "generatedAt": "2026-12-10T10:13:50.641Z",
   "totalSongs": 345,
   "songs": [
     {
@@ -48,22 +48,6 @@
       "url": "/songs/hindi/aaj-ka-din-yahovah-ne-banaya.cho",
       "version": 1,
       "checksum": "635cb1f45aa2e6ab4cf520e336095e959237f0c34e0ba10aa62c752bece40850"
-    },
-    {
-      "id": "aaj-ka-ye-din",
-      "title": "Aaj Ka Ye Din",
-      "romanTitle": "आज का ये दिन",
-      "normalizedTitles": [
-        "aaj ka ye din",
-        "आज का ये दिन"
-      ],
-      "language": "Hindi",
-      "category": "Praise",
-      "originalKey": "G",
-      "filePath": "hindi/aaj-ka-ye-din.cho",
-      "url": "/songs/hindi/aaj-ka-ye-din.cho",
-      "version": 1,
-      "checksum": "e70be2bbfe4ea0f115249b8eeab0a6e9f50ac16251bbff0e6b7bb0ce055434c6"
     },
     {
       "id": "aao-hum-milke-karein-aradhana",
@@ -126,22 +110,6 @@
       "url": "/songs/hindi/aaradhana-ke-yogya-hai.cho",
       "version": 1,
       "checksum": "04c6139f50088d3c0164cc5687eb6c1964cb9dd52559f491eeb6d81ce0785352"
-    },
-    {
-      "id": "aaradhana-mein-hai-chhutkara",
-      "title": "Aaradhana Mein Hai Chhutkara",
-      "romanTitle": "आराधना में है छुटकारा",
-      "normalizedTitles": [
-        "aaradhana mein hai chhutkara",
-        "आराधना में है छुटकारा"
-      ],
-      "language": "Hindi",
-      "category": "Worship",
-      "originalKey": "D",
-      "filePath": "hindi/aaradhana-mein-hai-chhutkara.cho",
-      "url": "/songs/hindi/aaradhana-mein-hai-chhutkara.cho",
-      "version": 1,
-      "checksum": "f41b5e38ef8e50f369f83f191cf373b83afac98dcc4caa4476e9920abd920ebd"
     },
     {
       "id": "aaradhana-teri-aaradhana",
@@ -1114,12 +1082,12 @@
         "झूमो नाचो खुशी से आज"
       ],
       "language": "Hindi",
-      "category": "Praise",
+      "category": "Other",
       "originalKey": "Em",
       "filePath": "hindi/jhoomo-nacho-khushi-se-aaj.cho",
       "url": "/songs/hindi/jhoomo-nacho-khushi-se-aaj.cho",
       "version": 1,
-      "checksum": "b8cde6b7ea677aba09295846104a1e2bcf1783cda453c8d0540b4501a0134de9"
+      "checksum": "1f18e8a1a2c521c891874df7a5e95108fb6afc1aafda41fcaf3b40fe7addadd1"
     },
     {
       "id": "kaisa-anokha-tera-pyar-hai",
@@ -1838,6 +1806,22 @@
       "checksum": "ff267a0a3f3457cbe5ad27671aecc353403b45f0807a8547f9fd7ff1ad451849"
     },
     {
+      "id": "prarthna-kare-aradhana-kare",
+      "title": "Prarthna Kare Aradhana Kare",
+      "romanTitle": "प्रार्थना करें आराधना करें",
+      "normalizedTitles": [
+        "prarthna kare aradhana kare",
+        "प्रार्थना करें आराधना करें"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "D",
+      "filePath": "hindi/prarthna-kare-aradhana-kare.cho",
+      "url": "/songs/hindi/prarthna-kare-aradhana-kare.cho",
+      "version": 1,
+      "checksum": "a2b288794bba7fbf40668c9d6bd554c6ef649698cbd8a554cdd679a7570ce3cc"
+    },
+    {
       "id": "prarthna-kare-aradhna-kare",
       "title": "Prarthna Kare Aradhna Kare",
       "normalizedTitles": [
@@ -1896,6 +1880,22 @@
       "url": "/songs/hindi/rajaon-ka-raja-yeshu-raja.cho",
       "version": 1,
       "checksum": "4f941076e52a212644316f105c636e56f3c91d733bcbb689c78cb9ee2e5d3ce4"
+    },
+    {
+      "id": "rajaon-ke-raja-ho-tum",
+      "title": "Rajaon Ke Raja Ho Tum",
+      "romanTitle": "राजाओं के राजा हो तुम",
+      "normalizedTitles": [
+        "rajaon ke raja ho tum",
+        "राजाओं के राजा हो तुम"
+      ],
+      "language": "Hindi",
+      "category": "Worship",
+      "originalKey": "G",
+      "filePath": "hindi/rajaon-ke-raja-ho-tum.cho",
+      "url": "/songs/hindi/rajaon-ke-raja-ho-tum.cho",
+      "version": 1,
+      "checksum": "1f5cc1ccf35bc9160d1e951a543c55717e6a679abeeebbf736a66e4425eb7c3f"
     },
     {
       "id": "raktam-jayam",
@@ -2222,18 +2222,20 @@
       "checksum": "e4e259b9249564030402970a5c7697da49f649c4c24f600c39657205d25bea35"
     },
     {
-      "id": "tere-bin",
-      "title": "Tere Bin",
+      "id": "tere-bin-main-kuch-bhi-nahi",
+      "title": "Tere Bin Main Kuch Bhi Nahi",
+      "romanTitle": "तेरे बिन मैं कुछ भी नहीं",
       "normalizedTitles": [
-        "tere bin"
+        "tere bin main kuch bhi nahi",
+        "तेरे बिन मैं कुछ भी नहीं"
       ],
       "language": "Hindi",
       "category": "Worship",
       "originalKey": "G",
-      "filePath": "hindi/tere-bin.cho",
-      "url": "/songs/hindi/tere-bin.cho",
+      "filePath": "hindi/tere-bin-main-kuch-bhi-nahi.cho",
+      "url": "/songs/hindi/tere-bin-main-kuch-bhi-nahi.cho",
       "version": 1,
-      "checksum": "f50f4357b788e68f212a436a5a1fb969051f921c3ac3c9d3cb7c7d4384c559c8"
+      "checksum": "5b7f78fd9cf9f391b4050585d65160065e4a1bc70043268284884067a9a33eb7"
     },
     {
       "id": "tere-bina-yeshua",

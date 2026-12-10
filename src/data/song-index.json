@@ -37,19 +37,6 @@
     "filePath": "hindi/aaj-ka-din-yahovah-ne-banaya.cho"
   },
   {
-    "id": "aaj-ka-ye-din",
-    "title": "Aaj Ka Ye Din",
-    "romanTitle": "आज का ये दिन",
-    "normalizedTitles": [
-      "aaj ka ye din",
-      "आज का ये दिन"
-    ],
-    "language": "Hindi",
-    "category": "Praise",
-    "originalKey": "G",
-    "filePath": "hindi/aaj-ka-ye-din.cho"
-  },
-  {
     "id": "aao-hum-milke-karein-aradhana",
     "title": "Aao Hum Milke Karein Aradhana",
     "romanTitle": "आओ हम मिलके करें आराधना",
@@ -98,19 +85,6 @@
     "category": "Worship",
     "originalKey": "G",
     "filePath": "hindi/aaradhana-ke-yogya-hai.cho"
-  },
-  {
-    "id": "aaradhana-mein-hai-chhutkara",
-    "title": "Aaradhana Mein Hai Chhutkara",
-    "romanTitle": "आराधना में है छुटकारा",
-    "normalizedTitles": [
-      "aaradhana mein hai chhutkara",
-      "आराधना में है छुटकारा"
-    ],
-    "language": "Hindi",
-    "category": "Worship",
-    "originalKey": "D",
-    "filePath": "hindi/aaradhana-mein-hai-chhutkara.cho"
   },
   {
     "id": "aaradhana-teri-aaradhana",
@@ -894,7 +868,7 @@
       "झूमो नाचो खुशी से आज"
     ],
     "language": "Hindi",
-    "category": "Praise",
+    "category": "Other",
     "originalKey": "Em",
     "filePath": "hindi/jhoomo-nacho-khushi-se-aaj.cho"
   },
@@ -1477,6 +1451,19 @@
     "filePath": "hindi/prabhu-tu-hai-mahan.cho"
   },
   {
+    "id": "prarthna-kare-aradhana-kare",
+    "title": "Prarthna Kare Aradhana Kare",
+    "romanTitle": "प्रार्थना करें आराधना करें",
+    "normalizedTitles": [
+      "prarthna kare aradhana kare",
+      "प्रार्थना करें आराधना करें"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "D",
+    "filePath": "hindi/prarthna-kare-aradhana-kare.cho"
+  },
+  {
     "id": "prarthna-kare-aradhna-kare",
     "title": "Prarthna Kare Aradhna Kare",
     "normalizedTitles": [
@@ -1523,6 +1510,19 @@
     "category": "Praise",
     "originalKey": "G",
     "filePath": "hindi/rajaon-ka-raja-yeshu-raja.cho"
+  },
+  {
+    "id": "rajaon-ke-raja-ho-tum",
+    "title": "Rajaon Ke Raja Ho Tum",
+    "romanTitle": "राजाओं के राजा हो तुम",
+    "normalizedTitles": [
+      "rajaon ke raja ho tum",
+      "राजाओं के राजा हो तुम"
+    ],
+    "language": "Hindi",
+    "category": "Worship",
+    "originalKey": "G",
+    "filePath": "hindi/rajaon-ke-raja-ho-tum.cho"
   },
   {
     "id": "raktam-jayam",
@@ -1786,15 +1786,17 @@
     "filePath": "hindi/tera-pyar-hai-mahan.cho"
   },
   {
-    "id": "tere-bin",
-    "title": "Tere Bin",
+    "id": "tere-bin-main-kuch-bhi-nahi",
+    "title": "Tere Bin Main Kuch Bhi Nahi",
+    "romanTitle": "तेरे बिन मैं कुछ भी नहीं",
     "normalizedTitles": [
-      "tere bin"
+      "tere bin main kuch bhi nahi",
+      "तेरे बिन मैं कुछ भी नहीं"
     ],
     "language": "Hindi",
     "category": "Worship",
     "originalKey": "G",
-    "filePath": "hindi/tere-bin.cho"
+    "filePath": "hindi/tere-bin-main-kuch-bhi-nahi.cho"
   },
   {
     "id": "tere-bina-yeshua",
