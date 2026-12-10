@@ -66,8 +66,12 @@ jobs:
           path: chordiano(v${{ github.run_number }}).apk
 
       - name: Publish Latest Release APK
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: latest
-          name: Chordiano Android APK (Latest)
-          files: chordiano(v${{ github.run_number }}).apk
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          APK="chordiano(v${{ github.run_number }}).apk"
+          if gh release view latest >/dev/null 2>&1; then
+            gh release upload latest "$APK" --clobber
+          else
+            gh release create latest "$APK" --title "Chordiano Android APK (Latest)" --notes "Latest Android APK build"
+          fi
