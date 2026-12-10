@@ -3,7 +3,7 @@ const CACHE_NAME = 'chordiano-v2';
 self.addEventListener('install', (event) => {
   self.skipWaiting();
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(['/', '/index.html', '/manifest.webmanifest', '/pick-logo.png']))
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(['/', '/index.html', '/manifest.webmanifest', '/pick-logo3.png']))
   );
 });
 
