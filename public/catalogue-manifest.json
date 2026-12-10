@@ -1,6 +1,6 @@
 {
-  "catalogueVersion": "603ac594a9ea",
-  "generatedAt": "2026-12-10T04:54:40.521Z",
+  "catalogueVersion": "69023968eb68",
+  "generatedAt": "2026-12-10T09:06:56.934Z",
   "totalSongs": 345,
   "songs": [
     {
@@ -17,7 +17,7 @@
       "filePath": "hindi/aa-prabhu-yeshu-aa.cho",
       "url": "/songs/hindi/aa-prabhu-yeshu-aa.cho",
       "version": 1,
-      "checksum": "f52ea96426ee225494dcd5f0b7d873e840349e7b50e68de3740a829f62e28329"
+      "checksum": "a309d71230f25fdef9c78461556fb3e4f021f701e1461e6dfcde5f4e3c993281"
     },
     {
       "id": "aadi-aur-ant-tu-hi-hai",
