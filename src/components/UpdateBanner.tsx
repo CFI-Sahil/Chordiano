@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { Capacitor } from '@capacitor/core';
 import { getLastUpdatedAt } from '../services/songStorage';
 import {
   checkForUpdates,
@@ -19,10 +20,54 @@ export function UpdateBanner({ onCatalogueUpdated }: UpdateBannerProps) {
   const [checkResult, setCheckResult] = useState<UpdateCheckResult | null>(null);
   const [statusMessage, setStatusMessage] = useState<string | null>(null);
   const [lastUpdated, setLastUpdated] = useState<string | null>(() => getLastUpdatedAt());
+  const [toast, setToast] = useState<string | null>(null);
+
+  function showToast(msg: string) {
+    setToast(msg);
+    window.setTimeout(() => {
+      setToast((prev) => (prev === msg ? null : prev));
+    }, 4000);
+  }
 
   useEffect(() => {
-    void isOnline().then(setOnline);
-    const handleOnline = () => setOnline(true);
+    async function silentNativeCheck() {
+      if (!Capacitor.isNativePlatform()) return;
+      const connected = await isOnline();
+      setOnline(connected);
+      if (!connected) return;
+      const result = await checkForUpdates();
+      if (result.status === 'ok' && result.updatesAvailable > 0 && result.manifest) {
+        setDownloading(true);
+        const dl = await downloadUpdates(result.manifest, result.songsToUpdate);
+        setDownloading(false);
+        if (dl.success) {
+          setCheckResult(null);
+          setLastUpdated(getLastUpdatedAt());
+          window.dispatchEvent(new CustomEvent('chordiano:catalogue-updated'));
+          onCatalogueUpdated();
+
+          const addedCount = result.newSongs?.length ?? 0;
+          const updatedCount = result.updatedSongs?.length ?? 0;
+          const msg =
+            addedCount > 0 && updatedCount === 0
+              ? addedCount === 1
+                ? 'New song downloaded'
+                : `${addedCount} new songs downloaded`
+              : updatedCount > 0 && addedCount === 0
+                ? updatedCount === 1
+                  ? 'Song updated'
+                  : `${updatedCount} songs updated`
+                : `${dl.downloadedCount} song(s) updated`;
+          showToast(msg);
+        }
+      }
+    }
+
+    void silentNativeCheck();
+    const handleOnline = () => {
+      setOnline(true);
+      void silentNativeCheck();
+    };
     const handleOffline = () => setOnline(false);
     window.addEventListener('online', handleOnline);
     window.addEventListener('offline', handleOffline);
@@ -75,7 +120,17 @@ export function UpdateBanner({ onCatalogueUpdated }: UpdateBannerProps) {
   }
 
   return (
-    <div className="flex flex-col gap-2 rounded-2xl border border-outline-variant/60 bg-surface-container-low px-3.5 py-2.5 text-xs">
+    <>
+      {toast && (
+        <div
+          role="status"
+          className="fixed left-4 top-4 z-50 flex items-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-xs font-semibold text-on-primary shadow-lg"
+        >
+          <span>✓</span>
+          <span>{toast}</span>
+        </div>
+      )}
+      <div className="flex flex-col gap-2 rounded-2xl border border-outline-variant/60 bg-surface-container-low px-3.5 py-2.5 text-xs">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2 text-on-surface-variant">
           <span
@@ -149,5 +204,6 @@ export function UpdateBanner({ onCatalogueUpdated }: UpdateBannerProps) {
         <p className="text-[11px] font-medium text-on-surface-variant">{statusMessage}</p>
       )}
     </div>
+    </>
   );
 }

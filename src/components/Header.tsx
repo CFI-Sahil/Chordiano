@@ -1,7 +1,32 @@
+import { useEffect, useState } from 'react';
 import { Capacitor } from '@capacitor/core';
 import { Link } from 'react-router-dom';
+import { getLastUpdatedAt } from '../services/songStorage';
+
+function formatIstTimestamp(iso: string): string {
+  try {
+    return new Intl.DateTimeFormat('en-IN', {
+      timeZone: 'Asia/Kolkata',
+      day: 'numeric',
+      month: 'short',
+      year: 'numeric',
+      hour: 'numeric',
+      minute: '2-digit',
+      hour12: true,
+    }).format(new Date(iso));
+  } catch {
+    return new Date(iso).toLocaleString();
+  }
+}
 
 export function Header() {
+  const [lastUpdated, setLastUpdated] = useState<string | null>(() => getLastUpdatedAt());
+
+  useEffect(() => {
+    const refresh = () => setLastUpdated(getLastUpdatedAt());
+    window.addEventListener('chordiano:catalogue-updated', refresh);
+    return () => window.removeEventListener('chordiano:catalogue-updated', refresh);
+  }, []);
   return (
     <header className="flex items-center justify-between gap-4">
       <Link
@@ -41,6 +66,12 @@ export function Header() {
           </svg>
           <span>Guitar · Piano</span>
         </span>
+
+        {Capacitor.isNativePlatform() && lastUpdated && (
+          <span className="rounded-full bg-surface-container px-2.5 py-1 text-[10px] font-medium text-on-surface-variant">
+            Updated {formatIstTimestamp(lastUpdated)}
+          </span>
+        )}
 
         {!Capacitor.isNativePlatform() && (
           <a
